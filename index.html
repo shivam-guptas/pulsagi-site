@@ -1023,6 +1023,61 @@
       letter-spacing: 0.04em;
     }
 
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.7rem;
+    }
+
+    .article-link-card {
+      display: block;
+      padding: 1.35rem;
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
+        radial-gradient(circle at top right, rgba(79, 209, 197, 0.14), transparent 34%);
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .article-link-card strong,
+    .article-link-card span,
+    .article-link-card em {
+      display: block;
+    }
+
+    .article-link-card strong {
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+      color: #f4f7ff;
+    }
+
+    .article-link-card span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .article-link-meta {
+      margin-bottom: 0.7rem;
+      color: #9fdad4;
+      font-size: 0.78rem;
+      font-family: var(--mono);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .article-link-card em {
+      display: inline-flex;
+      margin-top: 1rem;
+      color: #dbe2ff;
+      font-style: normal;
+      font-size: 0.8rem;
+      font-family: var(--mono);
+      letter-spacing: 0.04em;
+    }
+
     .privacy-layout {
       display: grid;
       grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.85fr);
@@ -1383,7 +1438,8 @@
       }
 
       .feature-grid,
-      .tools-grid {
+      .tools-grid,
+      .articles-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
@@ -1429,7 +1485,8 @@
       .hero-grid,
       .timeline,
       .feature-grid,
-      .tools-grid {
+      .tools-grid,
+      .articles-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1864,6 +1921,44 @@
         <div class="hero-actions" data-reveal style="--delay: 220ms;">
           <a class="button button-secondary" href="/tools/">Browse Pulsagi Tools</a>
           <a class="button button-secondary" href="/articles/">Read Articles</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="latest-articles" aria-labelledby="latest-articles-title">
+      <div class="container">
+        <p class="section-label" data-reveal>Latest Articles</p>
+        <h2 id="latest-articles-title" class="section-title" data-reveal>Latest guides for AI builders and Salesforce teams.</h2>
+        <p class="section-copy" data-reveal style="--delay: 80ms;">Browse recent articles on AI workflows, Salesforce architecture, release updates, and practical delivery guidance.</p>
+        <div class="articles-grid">
+          <a class="article-link-card" href="/articles/salesforce-headless-360-security-risks.html" data-reveal style="--delay: 30ms;">
+            <em class="article-link-meta">May 19, 2026 · Salesforce Security</em>
+            <strong>Salesforce Headless 360 Security Risks and Controls</strong>
+            <span>Security review of tokens, prompts, MCP access, data exposure, and rollout guardrails for Headless 360 deployments.</span>
+            <em>Read article</em>
+          </a>
+          <a class="article-link-card" href="/articles/salesforce-summer-26-release-key-features.html" data-reveal style="--delay: 60ms;">
+            <em class="article-link-meta">May 18, 2026 · Salesforce Release</em>
+            <strong>Salesforce Summer '26 Release: Key Features That Matter</strong>
+            <span>Practical breakdown of the Summer '26 release for admins, architects, and developers, with rollout guidance instead of raw notes.</span>
+            <em>Read article</em>
+          </a>
+          <a class="article-link-card" href="/articles/agentic-ai-tools-next-wave.html" data-reveal style="--delay: 90ms;">
+            <em class="article-link-meta">May 4, 2026 · Agentic AI</em>
+            <strong>Agentic AI Tools: The Next Wave of Work Automation</strong>
+            <span>Guide to agentic AI tools, workflow execution patterns, platform examples, limitations, and safe adoption principles.</span>
+            <em>Read article</em>
+          </a>
+          <a class="article-link-card" href="/articles/generative-ai-adoption-statistics-2026-guide.html" data-reveal style="--delay: 120ms;">
+            <em class="article-link-meta">May 4, 2026 · AI Trends</em>
+            <strong>Generative AI Adoption Statistics 2026</strong>
+            <span>Data-backed overview of usage growth, business drivers, risks, and what the 2026 adoption curve means for real teams.</span>
+            <em>Read article</em>
+          </a>
+        </div>
+        <div class="hero-actions" data-reveal style="--delay: 160ms;">
+          <a class="button button-secondary" href="/articles/">Browse All Articles</a>
+          <a class="button button-secondary" href="/articles/feed.xml">Open Articles Feed</a>
         </div>
       </div>
     </section>

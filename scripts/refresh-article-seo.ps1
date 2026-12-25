@@ -100,6 +100,36 @@ function Get-ImageAltText {
   return "Illustration for $Headline"
 }
 
+function Resolve-LocalPathForSitemapUrl {
+  param(
+    [string]$RootPath,
+    [string]$Url
+  )
+
+  if ([string]::IsNullOrWhiteSpace($Url)) {
+    return $null
+  }
+
+  if ($Url -eq "https://pulsagi.com/") {
+    return Join-Path $RootPath "index.html"
+  }
+
+  if ($Url -notmatch '^https://pulsagi\.com(/.*)$') {
+    return $null
+  }
+
+  $relativeUrl = $Matches[1].Trim("/")
+  if ([string]::IsNullOrWhiteSpace($relativeUrl)) {
+    return Join-Path $RootPath "index.html"
+  }
+
+  if ($relativeUrl.EndsWith(".html")) {
+    return Join-Path $RootPath ($relativeUrl -replace '/', '\')
+  }
+
+  return Join-Path $RootPath (($relativeUrl -replace '/', '\') + "\index.html")
+}
+
 $root = Split-Path -Parent $PSScriptRoot
 $articlesDir = Join-Path $root "articles"
 $feedPath = Join-Path $articlesDir "feed.xml"
@@ -107,6 +137,7 @@ $sitemapPath = Join-Path $root "sitemap.xml"
 $today = Get-Date -Format "yyyy-MM-dd"
 $updatedIso = $today + "T00:00:00+05:30"
 $feedEntries = @()
+$articleLastModByCanonical = @{}
 
 $canonicalArticles = Get-ChildItem $articlesDir -File -Filter *.html |
   Where-Object {
@@ -212,6 +243,10 @@ foreach ($file in $canonicalArticles) {
     Published = $datePublished
     Modified = $dateModified
   }
+
+  if (-not [string]::IsNullOrWhiteSpace($canonical) -and -not [string]::IsNullOrWhiteSpace($dateModified)) {
+    $articleLastModByCanonical[$canonical] = $dateModified
+  }
 }
 
 $sortedEntries = $feedEntries | Sort-Object Modified, Published -Descending
@@ -259,12 +294,15 @@ foreach ($urlNode in $sitemap.SelectNodes("//sm:url", $ns)) {
     continue
   }
 
-  if (
-    $locNode.InnerText -eq "https://pulsagi.com/" -or
-    $locNode.InnerText -eq "https://pulsagi.com/articles/" -or
-    $locNode.InnerText -like "https://pulsagi.com/articles/*.html"
-  ) {
-    $lastModNode.InnerText = $today
+  $loc = $locNode.InnerText
+  if ($articleLastModByCanonical.ContainsKey($loc)) {
+    $lastModNode.InnerText = $articleLastModByCanonical[$loc]
+    continue
+  }
+
+  $localPath = Resolve-LocalPathForSitemapUrl -RootPath $root -Url $loc
+  if ($localPath -and (Test-Path -LiteralPath $localPath)) {
+    $lastModNode.InnerText = (Get-Item -LiteralPath $localPath).LastWriteTime.ToString("yyyy-MM-dd")
   }
 }
 
