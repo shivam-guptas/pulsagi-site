@@ -94,6 +94,7 @@ The articles directory is sorted newest first and includes search: https://pulsa
 - **Best SaaS Tools by Category in 2026** (Feb 20, 2026): https://pulsagi.com/articles/saas-tools-list-guide.html
 - **Best No-Code Tools in 2026** (Feb 16, 2026): https://pulsagi.com/articles/no-code-tools-guide.html
 - **Best Automation Tools in 2026** (Feb 12, 2026): https://pulsagi.com/articles/automation-tools-guide.html
+- **Is This Another Y2K Opportunity for Indian IT?** (Dec 26, 2026): https://pulsagi.com/articles/is-this-another-y2k-opportunity-for-indian-it.html
 
 ## Crawl Guidance
 

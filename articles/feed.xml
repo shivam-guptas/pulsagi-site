@@ -5,7 +5,15 @@
   <id>https://pulsagi.com/articles/feed.xml</id>
   <link href="https://pulsagi.com/articles/feed.xml" rel="self" />
   <link href="https://pulsagi.com/articles/" rel="alternate" />
-  <updated>2026-05-19T00:00:00+05:30</updated>
+  <updated>2026-12-26T00:00:00+05:30</updated>
+  <entry>
+    <title>Is This Another Y2K Opportunity for Indian IT?</title>
+    <link href="https://pulsagi.com/articles/is-this-another-y2k-opportunity-for-indian-it.html" />
+    <id>https://pulsagi.com/articles/is-this-another-y2k-opportunity-for-indian-it.html</id>
+    <published>2026-12-26T00:00:00+05:30</published>
+    <updated>2026-12-26T00:00:00+05:30</updated>
+    <summary>Post-quantum cryptography could create years of migration work for Indian IT. The real opportunity lies in partner coordination, compatibility testing, release evidence, and managed network readiness.</summary>
+  </entry>
   <entry>
     <title>Salesforce Headless 360 Security Risks and Controls</title>
     <link href="https://pulsagi.com/articles/salesforce-headless-360-security-risks.html" />
