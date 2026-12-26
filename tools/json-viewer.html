@@ -9,8 +9,8 @@
   <meta name="apple-mobile-web-app-title" content="Pulsagi JSON Viewer" />
   <meta name="format-detection" content="telephone=no" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0b1020" />
-  <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
+  <meta name="theme-color" content="#070a11" />
+  <link rel="icon" href="../favicon.svg" sizes="any" type="image/svg+xml" />
   
   <title>Free JSON Viewer and Flow Visualizer Online | Pulsagi</title>
   <meta name="description" content="Free JSON viewer for payload inspection, formatting, and structure review. Browser-based with no login required for fast analysis. Use it free in the browser" />
@@ -96,20 +96,24 @@
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <link rel="stylesheet" href="../assets/workspace.css" />
+  <script defer src="../assets/site.js"></script>
 </head>
-<body>
+<body class="workspace-dark">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJXRZSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/" aria-current="page">Tools</a></li>
-    <li><a href="/articles/">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="./" aria-current="page">Tools</a></li>
+      <li><a href="../articles/">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
   <div class="container">
     <div class="hero">
       <div class="title">
@@ -154,10 +158,10 @@
       </section>
       <section class="card">
         <div class="tabs">
-          <div class="tab active" data-tab="diagram">Diagram</div>
-          <div class="tab" data-tab="tree">Tree</div>
-          <div class="tab" data-tab="json">Formatted JSON</div>
-          <div class="tab" data-tab="insights">Insights</div>
+          <button type="button" class="tab active" data-tab="diagram" aria-pressed="true" aria-controls="diagramPane">Diagram</button>
+          <button type="button" class="tab" data-tab="tree" aria-pressed="false" aria-controls="treePane">Tree</button>
+          <button type="button" class="tab" data-tab="json" aria-pressed="false" aria-controls="jsonPane">Formatted JSON</button>
+          <button type="button" class="tab" data-tab="insights" aria-pressed="false" aria-controls="insightsPane">Insights</button>
         </div>
         <div class="pane active" id="diagramPane">
           <div class="viz-header">
@@ -238,9 +242,9 @@
     <h2>Related articles</h2>
     <p>Explore a few deeper guides that connect with this workflow.</p>
     <ul>
-      <li><a href="/articles/chatgpt-prompts-guide.html">Best ChatGPT Prompts for Work, Writing, and Coding</a></li>
-      <li><a href="/articles/salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
-      <li><a href="/articles/salesforce-headless-360-guide.html">Salesforce Headless 360: Practical Setup Guide</a></li>
+      <li><a href="../articles/chatgpt-prompts-guide.html">Best ChatGPT Prompts for Work, Writing, and Coding</a></li>
+      <li><a href="../articles/salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
+      <li><a href="../articles/salesforce-headless-360-guide.html">Salesforce Headless 360: Practical Setup Guide</a></li>
     </ul>
   </section>
 <footer>
@@ -304,7 +308,17 @@
     function handleFormat(){const parsed=tryParseInput();if(!parsed.success){showError(parsed.message);return}inputEl.value=JSON.stringify(parsed.value,null,2);persistDraft();clearMessages();healthBadge.textContent='Formatted and valid'}
     function handleMinify(){const parsed=tryParseInput();if(!parsed.success){showError(parsed.message);return}inputEl.value=JSON.stringify(parsed.value);persistDraft();clearMessages();healthBadge.textContent='Minified and valid'}
     function handleRender(){clearMessages();const parsed=tryParseInput();if(!parsed.success){showError(parsed.message);currentParsed=null;currentAnalysis=null;resetOutput();profileBadge.textContent='Invalid JSON';healthBadge.textContent='Fix parse error';return}currentParsed=parsed.value;currentAnalysis=analyzeJson(parsed.value);persistDraft();renderFormatted(currentParsed,currentAnalysis);renderTree(currentParsed,currentAnalysis);renderInsights(currentAnalysis);renderDiagram(currentAnalysis.graph,currentAnalysis);profileBadge.textContent=currentAnalysis.profileLabel;healthBadge.textContent=currentAnalysis.healthLabel+(currentAnalysis.stats.treeTruncated?' | Tree trimmed':'');if(currentAnalysis.messages.length)showNotice(currentAnalysis.messages.join(' '))}
-    document.querySelectorAll('.tab').forEach((tab)=>tab.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach((x)=>x.classList.remove('active'));document.querySelectorAll('.pane').forEach((x)=>x.classList.remove('active'));tab.classList.add('active');$(tab.dataset.tab+'Pane').classList.add('active')}));
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(item => {
+          item.classList.toggle('active', item === tab);
+          item.setAttribute('aria-pressed', item === tab);
+        });
+        document.querySelectorAll('.pane').forEach(pane => {
+          pane.classList.toggle('active', pane.id === tab.getAttribute('aria-controls'));
+        });
+      });
+    });
     $('renderBtn').addEventListener('click',handleRender);$('formatBtn').addEventListener('click',handleFormat);$('minifyBtn').addEventListener('click',handleMinify);$('sampleBtn').addEventListener('click',()=>{inputEl.value=JSON.stringify(FLOW_SAMPLE,null,2);persistDraft();handleRender()});$('genericSampleBtn').addEventListener('click',()=>{inputEl.value=JSON.stringify(GENERIC_SAMPLE,null,2);persistDraft();handleRender()});$('clearBtn').addEventListener('click',clearAll);
     $('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(inputEl.value||'');flashButton($('copyBtn'),'Copied')}catch{showError('Unable to copy JSON from the browser clipboard.')}});$('downloadJsonBtn').addEventListener('click',()=>{if(!inputEl.value.trim()){showError('Nothing to download yet.');return}downloadText('payload.json',inputEl.value,'application/json;charset=utf-8')});$('copyFormattedBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(formattedOutput.textContent||'');flashButton($('copyFormattedBtn'),'Copied')}catch{showError('Unable to copy formatted JSON.')}});$('downloadFormattedBtn').addEventListener('click',()=>{if(!currentParsed){showError('Analyze JSON before downloading formatted output.');return}downloadText('formatted.json',JSON.stringify(currentParsed,null,2),'application/json;charset=utf-8')});
     $('fileInput').addEventListener('change',async(e)=>{const file=e.target.files&&e.target.files[0];if(!file)return;try{inputEl.value=await file.text();persistDraft();clearMessages();handleRender()}catch{showError('Unable to read the selected file.')}finally{$('fileInput').value=''}});['dragenter','dragover'].forEach((evt)=>$('dropzone').addEventListener(evt,(e)=>{e.preventDefault();e.stopPropagation();$('dropzone').classList.add('dragover')}));['dragleave','drop'].forEach((evt)=>$('dropzone').addEventListener(evt,(e)=>{e.preventDefault();e.stopPropagation();$('dropzone').classList.remove('dragover')}));$('dropzone').addEventListener('drop',async(e)=>{const file=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];if(!file)return;try{inputEl.value=await file.text();persistDraft();clearMessages();handleRender()}catch{showError('Unable to read the dropped file.')}});

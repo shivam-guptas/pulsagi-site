@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>Apex Sharing Keywords in Salesforce Explained | Pulsagi</title>
   <meta name="description" content="One of the most misunderstood parts of Salesforce security is the difference between with sharing , without sharing , inherited sharing , and writing an Apex" />
@@ -147,13 +147,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -161,14 +162,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -180,7 +183,7 @@
         <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
       </div>
       <div class="article-hero-media article-hero-media--infographic">
-        <img src="assets/images/salesforce/apex-sharing-keywords-guide.png" alt="Salesforce Apex sharing keywords infographic" loading="eager"  width="1536"  height="1024" />
+        <a href="assets/images/salesforce/apex-sharing-keywords-guide.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/apex-sharing-keywords-guide.png" alt="Salesforce Apex sharing keywords infographic" loading="eager"  width="1536"  height="1024" /></a>
         <p>Sharing keywords decide whether Apex respects record-level access, but they do not replace CRUD, field-level security, or thoughtful service boundaries.</p>
       </div>
     </section>
@@ -209,7 +212,7 @@
           <p>One of the most misunderstood parts of Salesforce security is the difference between <code>with sharing</code>, <code>without sharing</code>, <code>inherited sharing</code>, and writing an Apex class with no sharing keyword at all. These four choices look small in code review, but they can completely change what data a user sees and what your Apex transaction can do.</p>
           <p>This matters even more now because many teams use AI code assistants to scaffold controllers, services, and integration classes. AI-generated Apex often compiles, but it does not always make a safe decision about sharing context. If a class boundary is wrong, the code may still pass unit tests while leaking records in production.</p>
           <div class="callout">
-            <strong>Most important idea:</strong> sharing keywords control <strong>record-level access</strong>. They do <strong>not</strong> enforce object permissions or field-level security. For that, you still need patterns such as <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>, <code>Security.stripInaccessible()</code>, or explicit describe checks where appropriate.
+            <strong>Most important idea:</strong> sharing keywords control <strong>record-level access</strong>. They do <strong>not</strong> enforce object permissions or field-level security. For that, you still need patterns such as <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>, <code>Security.stripInaccessible()</code>, or explicit describe checks where appropriate.
           </div>
         </section>
 
@@ -272,7 +275,7 @@
         ];
     }
 }</code></pre>
-          <p>The example above respects record-level visibility, but it still assumes the user can read <code>Amount</code>. If field access is sensitive, pair this with <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> or another CRUD/FLS enforcement pattern.</p>
+          <p>The example above respects record-level visibility, but it still assumes the user can read <code>Amount</code>. If field access is sensitive, pair this with <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> or another CRUD/FLS enforcement pattern.</p>
         </section>
 
         <section id="without-sharing">
@@ -381,7 +384,7 @@
             <li><strong>Prefer explicit sharing declarations.</strong> Even when <code>inherited sharing</code> is the right choice, write it down instead of leaving the class ambiguous.</li>
             <li><strong>Default to with sharing for user-facing logic.</strong> Make privileged behavior the exception, not the baseline.</li>
             <li><strong>Use without sharing only with a documented reason.</strong> The reason should be understandable to admins, reviewers, and future maintainers.</li>
-            <li><strong>Pair sharing with CRUD and FLS enforcement.</strong> Use <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>, <code>Security.stripInaccessible()</code>, or explicit checks as needed.</li>
+            <li><strong>Pair sharing with CRUD and FLS enforcement.</strong> Use <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>, <code>Security.stripInaccessible()</code>, or explicit checks as needed.</li>
             <li><strong>Keep service boundaries clean.</strong> If a utility must behave differently by caller, <code>inherited sharing</code> is usually clearer than no keyword.</li>
             <li><strong>Review entry points carefully.</strong> REST services, controllers, invocable methods, and public selectors deserve extra attention because they define the security boundary others will rely on.</li>
             <li><strong>Test with restricted users.</strong> Do not validate sharing behavior only with admin-level data and assumptions.</li>
@@ -404,15 +407,15 @@
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up selectors, service methods, and review snippets faster.</a></li>
-      <li><a href="/tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer - Review Apex patterns before security and bulk risks combine.</a></li>
+      <li><a href="../tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up selectors, service methods, and review snippets faster.</a></li>
+      <li><a href="../tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer - Review Apex patterns before security and bulk risks combine.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
-      <li><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
-      <li><a href="/articles/permission-set-groups-guide.html">Permission Set Groups in Salesforce</a></li>
+      <li><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
+      <li><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
+      <li><a href="permission-set-groups-guide.html">Permission Set Groups in Salesforce</a></li>
   </ul>
 </section>
 </article>

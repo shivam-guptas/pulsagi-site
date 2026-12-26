@@ -6,16 +6,13 @@
   <meta name="author" content="Shivam Gupta" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
   <meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-  <meta name="theme-color" content="#090d18" />
+  <meta name="theme-color" content="#070a11" />
   <meta name="color-scheme" content="dark" />
   <title>Pulsagi - Private AI Chat and Practical Browser Tools</title>
   <meta name="description" content="Pulsagi offers private AI chat that runs in your browser plus practical tools for JSON, Salesforce, scam checks, and everyday digital work." />
   <link rel="canonical" href="https://pulsagi.com/" />
   <link rel="alternate" type="application/atom+xml" title="Pulsagi Articles Feed" href="https://pulsagi.com/articles/feed.xml" />
-  <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Pulsagi - Private AI Chat and Practical Browser Tools" />
@@ -107,1573 +104,77 @@
   </script>
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does Pulsagi send messages to servers?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Pulsagi Chat is positioned around browser-based, local-first inference, with chat history stored in the browser rather than handled by a cloud chat server."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need an account?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Pulsagi Chat is designed so you can open it and begin without creating an account or adding an API key first."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why does first load take time?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The first session can take longer because the browser needs to download a compatible local model before inference can start. Later sessions are much faster once the model is cached."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does it work on all devices?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Support depends on browser capabilities, available memory, and WebGPU readiness. Pulsagi Chat checks compatibility and helps users choose a sensible model for their setup."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is Pulsagi only for chat?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Pulsagi Chat is the main entry point, but the wider Pulsagi ecosystem also includes browser tools for JSON work, Salesforce workflows, scam checking, and practical online tasks."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What tools does Pulsagi include?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Pulsagi includes practical browser tools and resources for digital work, including JSON utilities, Salesforce helpers, scam-checking workflows, and practical guides."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do the tools run in the browser?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. The Pulsagi tools are presented as browser-based experiences so people can open them directly on the web without setting up a separate desktop app first."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need an account to use Pulsagi tools?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "For the tools highlighted on the site, the experience is designed to be simple to open and use from the browser, without turning basic access into a signup-first workflow."
-        }
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Pulsagi send messages to servers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pulsagi Chat runs the AI model on your device. The browser processes your messages locally and stores your chat history there."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You can start a conversation without an account or API key."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does first load take time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your browser downloads a compatible AI model the first time you use it. Later sessions can reuse the cached model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on all devices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your available memory and browser support for WebGPU. Pulsagi Chat checks compatibility and helps you choose a model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Pulsagi only for chat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pulsagi also offers browser tools and articles about AI, Salesforce, and software development."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tools does Pulsagi include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can check suspicious messages, inspect JSON, convert JSON to TOON, format Apex and SOQL, and analyze Salesforce logs and governor limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the tools run in the browser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The tools open in your browser. Some features, such as domain reputation checks, use online services."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account to use Pulsagi tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Open any tool from the directory to get started."
+      }
+    }
+  ]
+}
   </script>
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
 
-    :root {
-      --bg: #090d18;
-      --bg-soft: #0f1524;
-      --surface: rgba(12, 19, 34, 0.74);
-      --surface-strong: rgba(16, 24, 42, 0.92);
-      --surface-soft: rgba(255, 255, 255, 0.05);
-      --line: rgba(167, 182, 214, 0.18);
-      --line-strong: rgba(255, 255, 255, 0.14);
-      --text: #f5f7ff;
-      --muted: #a5b2cf;
-      --muted-strong: #d6def3;
-      --accent: #7c8cff;
-      --accent-2: #ff8f5c;
-      --accent-3: #58ddb4;
-      --success: #7de5a5;
-      --shadow: 0 28px 80px rgba(2, 6, 23, 0.44);
-      --radius-xl: 32px;
-      --radius-lg: 24px;
-      --radius-md: 18px;
-      --radius-sm: 14px;
-      --container: 1180px;
-      --mono: "IBM Plex Mono", monospace;
-      --display: "Space Grotesk", sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      min-width: 320px;
-      position: relative;
-      isolation: isolate;
-      font-family: var(--display);
-      color: var(--text);
-      background:
-        radial-gradient(circle at 50% -8%, rgba(124, 140, 255, 0.16), transparent 30%),
-        radial-gradient(circle at 12% 18%, rgba(78, 101, 205, 0.12), transparent 24%),
-        radial-gradient(circle at 86% 16%, rgba(255, 143, 92, 0.08), transparent 20%),
-        linear-gradient(180deg, #050913 0%, #09101d 32%, #0b1220 68%, #0f1728 100%);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    body::before,
-    body::after {
-      content: "";
-      position: fixed;
-      inset: auto;
-      width: 34rem;
-      height: 34rem;
-      border-radius: 50%;
-      filter: blur(96px);
-      opacity: 0.2;
-      pointer-events: none;
-      z-index: -1;
-      will-change: transform, opacity;
-    }
-
-    body::before {
-      top: -10rem;
-      left: -14rem;
-      background: rgba(96, 116, 255, 0.18);
-      animation: ambient-body-orb-a 30s ease-in-out infinite alternate;
-    }
-
-    body::after {
-      right: -14rem;
-      top: 22rem;
-      background: rgba(255, 143, 92, 0.08);
-      animation: ambient-body-orb-b 36s ease-in-out infinite alternate;
-    }
-
-    body > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .ambient-stage {
-      position: fixed;
-      inset: -12vmax;
-      overflow: hidden;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.82;
-    }
-
-    .ambient-stage > * {
-      position: absolute;
-      inset: 0;
-    }
-
-    .ambient-mesh {
-      background:
-        radial-gradient(circle at 18% 16%, rgba(124, 140, 255, 0.08), transparent 0 26%),
-        radial-gradient(circle at 80% 14%, rgba(255, 143, 92, 0.07), transparent 0 20%),
-        radial-gradient(circle at 50% 66%, rgba(88, 221, 180, 0.03), transparent 0 18%),
-        radial-gradient(circle at 72% 42%, rgba(124, 140, 255, 0.04), transparent 0 20%);
-      filter: blur(22px) saturate(102%);
-      opacity: 0.4;
-      transform-origin: 50% 50%;
-      animation: ambient-mesh-drift 34s ease-in-out infinite alternate;
-    }
-
-    .ambient-mesh::after {
-      content: "";
-      position: absolute;
-      inset: -6%;
-      background:
-        radial-gradient(circle at 24% 78%, rgba(124, 140, 255, 0.05), transparent 0 20%),
-        radial-gradient(circle at 74% 62%, rgba(255, 143, 92, 0.04), transparent 0 18%),
-        radial-gradient(circle at 54% 18%, rgba(255, 255, 255, 0.02), transparent 0 14%);
-      filter: blur(28px);
-      opacity: 0.56;
-      animation: ambient-mesh-drift-secondary 42s ease-in-out infinite alternate-reverse;
-    }
-
-    .ambient-orb {
-      inset: auto;
-      border-radius: 50%;
-      filter: blur(108px);
-      opacity: 0.1;
-      will-change: transform, opacity;
-    }
-
-    .ambient-orb-a {
-      width: 32rem;
-      height: 32rem;
-      top: 12vh;
-      right: -8rem;
-      background: radial-gradient(circle at 50% 50%, rgba(124, 140, 255, 0.16), transparent 64%);
-      animation: ambient-orb-drift-a 40s ease-in-out infinite alternate;
-    }
-
-    .ambient-orb-b {
-      width: 28rem;
-      height: 28rem;
-      bottom: 8vh;
-      left: -6rem;
-      background: radial-gradient(circle at 50% 50%, rgba(255, 143, 92, 0.12), transparent 64%);
-      animation: ambient-orb-drift-b 46s ease-in-out infinite alternate;
-    }
-
-    .ambient-noise {
-      inset: -12%;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.88'/%3E%3C/svg%3E");
-      background-size: 220px 220px;
-      mix-blend-mode: soft-light;
-      opacity: 0.025;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    button,
-    input,
-    textarea,
-    select {
-      font: inherit;
-    }
-
-    .container {
-      width: min(var(--container), calc(100% - 2rem));
-      margin: 0 auto;
-    }
-
-    .section {
-      position: relative;
-      isolation: isolate;
-      padding: 2.5rem 0;
-    }
-
-    .section::before {
-      content: "";
-      position: absolute;
-      inset: 8% 10% 14%;
-      background:
-        radial-gradient(circle at 50% 32%, rgba(124, 140, 255, 0.06), transparent 0 38%),
-        radial-gradient(circle at 74% 60%, rgba(255, 143, 92, 0.04), transparent 0 28%);
-      filter: blur(42px);
-      opacity: 0.42;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .section:nth-of-type(even)::before {
-      background:
-        radial-gradient(circle at 28% 42%, rgba(124, 140, 255, 0.055), transparent 0 36%),
-        radial-gradient(circle at 78% 30%, rgba(255, 143, 92, 0.04), transparent 0 24%);
-    }
-
-    .section > .container {
-      position: relative;
-      z-index: 1;
-    }
-
-    .top-flow {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.018), rgba(255, 255, 255, 0)),
-        linear-gradient(180deg, rgba(7, 12, 24, 0.94), rgba(9, 15, 27, 0.32));
-    }
-
-    .top-flow::before,
-    .top-flow::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-    }
-
-    .top-flow::before {
-      background:
-        radial-gradient(circle at 50% 7%, rgba(123, 139, 255, 0.1), transparent 28%),
-        radial-gradient(circle at 74% 32%, rgba(255, 147, 95, 0.08), transparent 15%),
-        radial-gradient(circle at 90% 18%, rgba(112, 128, 255, 0.08), transparent 14%);
-      z-index: 0;
-    }
-
-    .top-flow::after {
-      background:
-        linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.014) 1px, transparent 1px);
-      background-size: 144px 144px;
-      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.18), transparent 82%);
-      opacity: 0.12;
-      z-index: 0;
-    }
-
-    .top-flow > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .section-label {
-      margin: 0 0 1rem;
-      color: #c4cff8;
-      font-size: 0.76rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      font-family: var(--mono);
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: clamp(2rem, 5vw, 3.35rem);
-      line-height: 1.04;
-      letter-spacing: -0.05em;
-    }
-
-    .section-copy {
-      margin: 1rem 0 0;
-      max-width: 720px;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    .glass-panel {
-      background: linear-gradient(180deg, rgba(11, 18, 33, 0.82), rgba(8, 13, 25, 0.74));
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-    }
-
-    .site-nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 30;
-      background: rgba(7, 12, 23, 0.72);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-      box-shadow: 0 10px 30px rgba(3, 7, 18, 0.16);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease;
-    }
-
-    .site-nav::after {
-      content: "";
-      position: absolute;
-      left: 50%;
-      bottom: -1px;
-      width: min(1180px, calc(100% - 2rem));
-      height: 1px;
-      transform: translateX(-50%);
-      background: linear-gradient(90deg, rgba(124, 140, 255, 0), rgba(124, 140, 255, 0.36) 24%, rgba(255, 143, 92, 0.34) 76%, rgba(255, 143, 92, 0));
-      opacity: 0.95;
-      pointer-events: none;
-    }
-
-    .site-nav.is-scrolled {
-      background: rgba(7, 11, 20, 0.9);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      box-shadow: 0 16px 44px rgba(3, 7, 18, 0.28);
-    }
-
-    .nav-inner {
-      width: min(var(--container), calc(100% - 2rem));
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1rem 0;
-    }
-
-    .nav-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-    }
-
-    .nav-mark {
-      width: 2.55rem;
-      height: 2.55rem;
-      display: block;
-      flex: none;
-      object-fit: contain;
-      filter: drop-shadow(0 0 12px rgba(255, 143, 92, 0.18)) drop-shadow(0 0 14px rgba(124, 140, 255, 0.18));
-    }
-
-    .nav-brand-text {
-      font-size: 1.1rem;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .nav-links a,
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      color: var(--muted);
-      border-radius: 999px;
-      padding: 0.72rem 1rem;
-      border: 1px solid transparent;
-      transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-      font-size: 0.92rem;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible,
-    .nav-cta:hover,
-    .nav-cta:focus-visible,
-    .button:hover,
-    .button:focus-visible,
-    .tool-link:hover,
-    .tool-link:focus-visible,
-    .footer-link:hover,
-    .footer-link:focus-visible {
-      color: var(--text);
-      border-color: rgba(255, 255, 255, 0.12);
-      background: rgba(255, 255, 255, 0.04);
-      transform: translateY(-1px);
-      outline: none;
-    }
-
-    .nav-cta,
-    .button-primary {
-      color: #08101f;
-      background: linear-gradient(135deg, #8ea0ff 0%, #ff9c6e 100%);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      box-shadow: 0 16px 30px rgba(124, 140, 255, 0.20);
-      font-weight: 700;
-    }
-
-    .nav-cta:hover,
-    .nav-cta:focus-visible,
-    .button-primary:hover,
-    .button-primary:focus-visible {
-      color: #08101f;
-      background: linear-gradient(135deg, #9baaff 0%, #ffa97f 100%);
-      border-color: rgba(255, 255, 255, 0.24);
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-      min-height: 3.25rem;
-      padding: 0.9rem 1.25rem;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      text-decoration: none;
-      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .button-secondary {
-      color: var(--muted-strong);
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .button-secondary:hover,
-    .button-secondary:focus-visible {
-      background: rgba(255, 255, 255, 0.06);
-      box-shadow: 0 12px 28px rgba(4, 8, 18, 0.28);
-    }
-
-    .hero {
-      position: relative;
-      padding-top: 8.6rem;
-      padding-bottom: 3.6rem;
-      overflow: clip;
-    }
-
-    .hero-orb,
-    .hero-orb::after {
-      position: absolute;
-      border-radius: 50%;
-      pointer-events: none;
-      content: "";
-    }
-
-    .hero-orb {
-      width: 48rem;
-      height: 24rem;
-      top: 1rem;
-      left: 50%;
-      transform: translateX(-50%);
-      background: radial-gradient(circle at 50% 42%, rgba(124, 140, 255, 0.12), transparent 58%);
-      filter: blur(20px);
-      animation: float-orb 14s ease-in-out infinite;
-    }
-
-    .hero-orb::after {
-      width: 22rem;
-      height: 22rem;
-      left: auto;
-      right: -3rem;
-      top: 4rem;
-      background: radial-gradient(circle, rgba(255, 143, 92, 0.1), transparent 62%);
-      filter: blur(16px);
-      animation: float-orb 11s ease-in-out infinite reverse;
-    }
-
-    .hero-grid {
-      max-width: 1120px;
-      margin: 0 auto;
-    }
-
-    .hero-copy {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-    }
-
-    .hero-title {
-      margin: 0;
-      max-width: none;
-      font-size: clamp(2.85rem, 3.7vw, 3.5rem);
-      line-height: 1.02;
-      letter-spacing: -0.06em;
-      white-space: nowrap;
-    }
-
-    .hero-title span {
-      background: linear-gradient(135deg, #ffffff 0%, #cfd9ff 42%, #ffbb95 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-subtitle {
-      margin: 1.35rem 0 0;
-      max-width: 48rem;
-      margin-right: auto;
-      margin-left: auto;
-      color: var(--muted-strong);
-      font-size: 1.08rem;
-      line-height: 1.7;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-      margin-top: 2rem;
-      justify-content: center;
-    }
-
-    .positioning-strip {
-      padding-top: 1rem;
-    }
-
-    .strip-card {
-      padding: 1.35rem 1.5rem;
-      border-radius: 28px;
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.7fr);
-      gap: 1.5rem;
-      align-items: center;
-      background:
-        linear-gradient(135deg, rgba(124, 140, 255, 0.16), transparent 34%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 18px 60px rgba(2, 6, 23, 0.22);
-    }
-
-    .strip-card h2 {
-      margin: 0;
-      font-size: clamp(1.8rem, 4vw, 2.7rem);
-      line-height: 1.08;
-      letter-spacing: -0.05em;
-    }
-
-    .strip-card p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .strip-points {
-      display: grid;
-      gap: 0.7rem;
-      padding-left: 0;
-      margin: 0;
-      list-style: none;
-    }
-
-    .strip-points li {
-      padding: 0.85rem 1rem;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      color: var(--muted-strong);
-    }
-
-    .showcase-shell {
-      position: relative;
-      width: min(100%, 1160px);
-      margin: 1.2rem auto 0;
-      padding: 1rem;
-      border-radius: 36px;
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.18);
-      background:
-        radial-gradient(circle at top left, rgba(109, 120, 255, 0.06), transparent 26%),
-        linear-gradient(180deg, rgba(12, 18, 34, 0.38), rgba(8, 12, 23, 0.24));
-    }
-
-    .showcase-section .container {
-      max-width: 1120px;
-    }
-
-    .showcase-section .section-label,
-    .showcase-section .section-title,
-    .showcase-section .section-copy {
-      text-align: center;
-      margin-right: auto;
-      margin-left: auto;
-    }
-
-    .showcase-section .section-copy {
-      max-width: 42rem;
-    }
-
-    .showcase-shell::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), transparent 24%, transparent 76%, rgba(255, 255, 255, 0.02));
-    }
-
-    .showcase-slider {
-      position: relative;
-      z-index: 1;
-      max-width: 1080px;
-      margin: 0 auto;
-    }
-
-    .showcase-viewport {
-      overflow: hidden;
-      border-radius: 28px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      background: rgba(255, 255, 255, 0.04);
-      box-shadow: 0 28px 60px rgba(2, 6, 23, 0.34);
-    }
-
-    .showcase-track {
-      display: flex;
-      transition: transform 0.7s ease;
-    }
-
-    .showcase-slide {
-      position: relative;
-      flex: 0 0 100%;
-      min-width: 100%;
-    }
-
-    .showcase-slide figure {
-      position: relative;
-      display: block;
-      margin: 0;
-      min-height: 0;
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .showcase-slide img {
-      width: 100%;
-      aspect-ratio: 16 / 8.4;
-      max-height: 32rem;
-      object-fit: cover;
-      object-position: top center;
-    }
-
-    .showcase-slide::after {
-      display: none;
-    }
-
-    .showcase-caption {
-      position: static;
-      left: auto;
-      right: auto;
-      bottom: auto;
-      z-index: 1;
-      max-width: none;
-      margin: 0;
-      padding: 0.95rem 1rem 1rem;
-      border-radius: 0 0 22px 22px;
-      background: rgba(8, 12, 23, 0.88);
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .showcase-caption small,
-    .showcase-caption strong,
-    .showcase-caption span {
-      display: block;
-    }
-
-    .showcase-caption small {
-      margin-bottom: 0.45rem;
-      color: rgba(183, 195, 255, 0.8);
-      font-size: 0.66rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-    }
-
-    .showcase-caption strong {
-      margin-bottom: 0.32rem;
-      font-size: 1.08rem;
-      color: #f6f8ff;
-    }
-
-    .showcase-caption span {
-      color: rgba(232, 237, 255, 0.78);
-      font-size: 0.92rem;
-      line-height: 1.5;
-    }
-
-    .showcase-dots {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.7rem;
-      margin-top: 1rem;
-    }
-
-    .showcase-dot {
-      width: 0.82rem;
-      height: 0.82rem;
-      padding: 0;
-      border: none;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.24);
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
-      cursor: pointer;
-      transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .showcase-dot:hover,
-    .showcase-dot:focus-visible {
-      transform: scale(1.08);
-      background: rgba(255, 255, 255, 0.48);
-      outline: none;
-    }
-
-    .showcase-dot.is-active {
-      background: linear-gradient(135deg, #9aa8ff, #ff9a73);
-      box-shadow: 0 0 0 5px rgba(124, 140, 255, 0.14);
-    }
-
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1.7rem;
-    }
-
-    .feature-card {
-      padding: 1.4rem;
-      border-radius: 24px;
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
-        linear-gradient(135deg, rgba(124, 140, 255, 0.10), transparent 45%);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-      min-height: 15rem;
-    }
-
-    .feature-card:hover,
-    .feature-card:focus-within {
-      transform: translateY(-4px);
-      border-color: rgba(255, 255, 255, 0.15);
-      box-shadow: 0 24px 46px rgba(2, 6, 23, 0.22);
-    }
-
-    .feature-icon {
-      width: 3rem;
-      height: 3rem;
-      display: inline-grid;
-      place-items: center;
-      margin-bottom: 1rem;
-      border-radius: 18px;
-      background: linear-gradient(135deg, rgba(124, 140, 255, 0.22), rgba(255, 143, 92, 0.16));
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      color: #eff3ff;
-    }
-
-    .feature-card h3 {
-      margin: 0;
-      font-size: 1.12rem;
-    }
-
-    .feature-card p {
-      margin: 0.7rem 0 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .timeline {
-      position: relative;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1.8rem;
-    }
-
-    .timeline-card {
-      position: relative;
-      z-index: 1;
-      padding: 1.45rem;
-      border-radius: 24px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
-      border: 1px solid rgba(255, 255, 255, 0.09);
-    }
-
-    .timeline-step {
-      width: 4.2rem;
-      height: 4.2rem;
-      display: grid;
-      place-items: center;
-      margin-bottom: 1rem;
-      border-radius: 50%;
-      background: linear-gradient(135deg, rgba(124, 140, 255, 0.26), rgba(255, 143, 92, 0.18));
-      border: 1px solid rgba(255, 255, 255, 0.10);
-      font-family: var(--mono);
-      font-size: 1rem;
-      color: #eef2ff;
-      box-shadow: 0 0 20px rgba(124, 140, 255, 0.18);
-    }
-
-    .timeline-card h3 {
-      margin: 0;
-      font-size: 1.18rem;
-    }
-
-    .timeline-card p {
-      margin: 0.72rem 0 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .tools-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1.7rem;
-    }
-
-    .tool-link {
-      display: block;
-      padding: 1.35rem;
-      border-radius: 22px;
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
-        radial-gradient(circle at top right, rgba(124, 140, 255, 0.12), transparent 32%);
-      text-decoration: none;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-    }
-
-    .tool-link strong,
-    .tool-link span {
-      display: block;
-    }
-
-    .tool-link strong {
-      font-size: 1.02rem;
-      margin-bottom: 0.45rem;
-      color: #f4f7ff;
-    }
-
-    .tool-link span {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .tool-link em {
-      display: inline-flex;
-      margin-top: 1rem;
-      color: #dbe2ff;
-      font-style: normal;
-      font-size: 0.8rem;
-      font-family: var(--mono);
-      letter-spacing: 0.04em;
-    }
-
-    .articles-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1.7rem;
-    }
-
-    .article-link-card {
-      display: block;
-      padding: 1.35rem;
-      border-radius: 22px;
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)),
-        radial-gradient(circle at top right, rgba(79, 209, 197, 0.14), transparent 34%);
-      text-decoration: none;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-    }
-
-    .article-link-card strong,
-    .article-link-card span,
-    .article-link-card em {
-      display: block;
-    }
-
-    .article-link-card strong {
-      font-size: 1.05rem;
-      margin-bottom: 0.45rem;
-      color: #f4f7ff;
-    }
-
-    .article-link-card span {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .article-link-meta {
-      margin-bottom: 0.7rem;
-      color: #9fdad4;
-      font-size: 0.78rem;
-      font-family: var(--mono);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .article-link-card em {
-      display: inline-flex;
-      margin-top: 1rem;
-      color: #dbe2ff;
-      font-style: normal;
-      font-size: 0.8rem;
-      font-family: var(--mono);
-      letter-spacing: 0.04em;
-    }
-
-    .privacy-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 0.95fr) minmax(280px, 0.85fr);
-      gap: 1.5rem;
-      align-items: center;
-      margin-top: 1.7rem;
-    }
-
-    .privacy-list {
-      display: grid;
-      gap: 0.8rem;
-      margin-top: 1.35rem;
-    }
-
-    .privacy-item {
-      padding: 0.95rem 1rem;
-      border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--muted-strong);
-    }
-
-    .privacy-visual {
-      padding: 1.3rem;
-      border-radius: 30px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .privacy-visual::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 18% 24%, rgba(88, 221, 180, 0.18), transparent 20%),
-        radial-gradient(circle at 80% 20%, rgba(124, 140, 255, 0.16), transparent 24%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent 30%);
-      pointer-events: none;
-    }
-
-    .browser-frame {
-      position: relative;
-      padding: 1rem;
-      border-radius: 24px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(5, 10, 20, 0.62);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-    }
-
-    .browser-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1rem;
-      color: var(--muted);
-      font-size: 0.78rem;
-      font-family: var(--mono);
-    }
-
-    .browser-screen {
-      display: grid;
-      gap: 0.85rem;
-    }
-
-    .privacy-pane {
-      padding: 1rem;
-      border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .privacy-pane strong,
-    .privacy-pane span {
-      display: block;
-    }
-
-    .privacy-pane strong {
-      color: #eff3ff;
-      margin-bottom: 0.35rem;
-    }
-
-    .privacy-pane span {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .local-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 0.2rem;
-    }
-
-    .local-badges span {
-      padding: 0.5rem 0.7rem;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.05);
-      color: #e6ecff;
-      font-size: 0.78rem;
-    }
-
-    .comparison-card {
-      margin-top: 1.8rem;
-      border-radius: 30px;
-      overflow: hidden;
-    }
-
-    .comparison-table {
-      display: grid;
-      grid-template-columns: minmax(180px, 1.1fr) minmax(180px, 1fr) minmax(180px, 1fr);
-    }
-
-    .comparison-cell {
-      padding: 1rem 1.15rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      border-right: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    .comparison-cell:last-child,
-    .comparison-table > .comparison-cell:nth-child(3n) {
-      border-right: none;
-    }
-
-    .comparison-header {
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .comparison-highlight {
-      background:
-        linear-gradient(180deg, rgba(124, 140, 255, 0.14), rgba(124, 140, 255, 0.05)),
-        rgba(255, 255, 255, 0.02);
-    }
-
-    .comparison-feature {
-      color: #f6f8ff;
-      font-weight: 500;
-    }
-
-    .comparison-value {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      color: var(--muted-strong);
-    }
-
-    .comparison-value::before {
-      content: "";
-      width: 0.72rem;
-      height: 0.72rem;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.16);
-      box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.05);
-      flex: 0 0 auto;
-    }
-
-    .comparison-value.yes::before {
-      background: var(--accent-3);
-    }
-
-    .comparison-value.partial::before {
-      background: #ffd978;
-    }
-
-    .comparison-value.no::before {
-      background: #ff8a7a;
-    }
-
-    .faq-list {
-      display: grid;
-      gap: 0.9rem;
-      margin-top: 1.8rem;
-    }
-
-    .faq-item {
-      border-radius: 22px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.03);
-      overflow: hidden;
-    }
-
-    .faq-question {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1.1rem 1.2rem;
-      border: 0;
-      color: #f4f7ff;
-      background: transparent;
-      text-align: left;
-      cursor: pointer;
-    }
-
-    .faq-question span:first-child {
-      font-size: 1rem;
-      font-weight: 500;
-    }
-
-    .faq-icon {
-      width: 1.4rem;
-      height: 1.4rem;
-      position: relative;
-      flex: 0 0 auto;
-    }
-
-    .faq-icon::before,
-    .faq-icon::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 1rem;
-      height: 1px;
-      background: var(--muted-strong);
-      transform: translate(-50%, -50%);
-      transition: transform 0.2s ease;
-    }
-
-    .faq-icon::after {
-      transform: translate(-50%, -50%) rotate(90deg);
-    }
-
-    .faq-question[aria-expanded="true"] .faq-icon::after {
-      transform: translate(-50%, -50%) rotate(0deg);
-    }
-
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.28s ease;
-    }
-
-    .faq-answer-inner {
-      padding: 0 1.2rem 1.15rem;
-      color: var(--muted);
-    }
-
-    .cta-panel {
-      padding: 2rem;
-      border-radius: 34px;
-      text-align: center;
-      background:
-        radial-gradient(circle at top center, rgba(124, 140, 255, 0.20), transparent 34%),
-        radial-gradient(circle at bottom left, rgba(255, 143, 92, 0.14), transparent 26%),
-        linear-gradient(180deg, rgba(14, 22, 40, 0.86), rgba(8, 13, 24, 0.84));
-    }
-
-    .cta-panel p {
-      margin: 1rem auto 0;
-      max-width: 44rem;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    .cta-panel .hero-actions {
-      justify-content: center;
-      margin-top: 1.6rem;
-    }
-
-    footer {
-      padding: 1.6rem 0 2.6rem;
-    }
-
-    .footer-shell {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      padding-top: 1.4rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.9rem;
-    }
-
-    .footer-link {
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-
-    [data-reveal] {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
-      transition-delay: var(--delay, 0ms);
-    }
-
-    [data-reveal].is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @keyframes float-orb {
-      0%, 100% { transform: translate3d(0, 0, 0); }
-      50% { transform: translate3d(0, 1rem, 0); }
-    }
-
-    @keyframes ambient-body-orb-a {
-      0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.24; }
-      50% { transform: translate3d(2vw, 3vh, 0) scale(1.04); opacity: 0.28; }
-      100% { transform: translate3d(-1vw, 5vh, 0) scale(1.01); opacity: 0.22; }
-    }
-
-    @keyframes ambient-body-orb-b {
-      0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.14; }
-      50% { transform: translate3d(-2vw, -2vh, 0) scale(1.05); opacity: 0.18; }
-      100% { transform: translate3d(1vw, 3vh, 0) scale(1.02); opacity: 0.12; }
-    }
-
-    @keyframes ambient-mesh-drift {
-      0% { transform: translate3d(-1.5%, -1%, 0) scale(1); }
-      50% { transform: translate3d(1%, 1.5%, 0) scale(1.03); }
-      100% { transform: translate3d(-0.5%, 2%, 0) scale(1.02); }
-    }
-
-    @keyframes ambient-mesh-drift-secondary {
-      0% { transform: translate3d(1%, -1.5%, 0) scale(1.02); }
-      50% { transform: translate3d(-1.5%, 1%, 0) scale(1.05); }
-      100% { transform: translate3d(0.5%, 2%, 0) scale(1.01); }
-    }
-
-    @keyframes ambient-orb-drift-a {
-      0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.12; }
-      50% { transform: translate3d(-3vw, 2vh, 0) scale(1.06); opacity: 0.16; }
-      100% { transform: translate3d(-1vw, 5vh, 0) scale(1.03); opacity: 0.13; }
-    }
-
-    @keyframes ambient-orb-drift-b {
-      0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.1; }
-      50% { transform: translate3d(3vw, -2vh, 0) scale(1.04); opacity: 0.14; }
-      100% { transform: translate3d(2vw, 3vh, 0) scale(1.02); opacity: 0.11; }
-    }
-
-    @media (max-width: 1120px) {
-      .hero-grid,
-      .privacy-layout,
-      .strip-card {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-title {
-        white-space: normal;
-      }
-
-      .feature-grid,
-      .tools-grid,
-      .articles-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 920px) {
-      body {
-        background:
-          radial-gradient(circle at 50% -12%, rgba(124, 140, 255, 0.12), transparent 26%),
-          linear-gradient(180deg, #060a14 0%, #0a1020 48%, #111927 100%);
-      }
-
-      body::before,
-      body::after,
-      .ambient-stage,
-      .hero-orb,
-      .section::before {
-        display: none;
-      }
-
-      .glass-panel,
-      .site-nav {
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-      }
-
-      .glass-panel {
-        background: linear-gradient(180deg, rgba(10, 16, 30, 0.94), rgba(7, 12, 23, 0.9));
-      }
-
-      .top-flow::after {
-        display: none;
-      }
-
-      .nav-inner {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-
-      .hero {
-        padding-top: 10rem;
-      }
-
-      .hero-grid,
-      .timeline,
-      .feature-grid,
-      .tools-grid,
-      .articles-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-copy {
-        text-align: center;
-      }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .timeline::before {
-        display: none;
-      }
-
-      .comparison-table {
-        grid-template-columns: 1fr;
-      }
-
-      .comparison-cell {
-        border-right: none;
-      }
-
-      .comparison-cell.comparison-header {
-        display: none;
-      }
-    }
-
-    @media (max-width: 720px) {
-      .container {
-        width: min(var(--container), calc(100% - 1rem));
-      }
-
-      .site-nav {
-        background: rgba(7, 11, 20, 0.88);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      }
-
-      .site-nav::after {
-        width: calc(100% - 1rem);
-      }
-
-      .nav-inner {
-        width: calc(100% - 1rem);
-        display: grid;
-        grid-template-columns: auto minmax(0, 1fr);
-        align-items: center;
-        gap: 0.45rem 0.6rem;
-        padding: 0.5rem 0 0.6rem;
-      }
-
-      .nav-brand {
-        gap: 0.45rem;
-        justify-self: start;
-      }
-
-      .nav-mark {
-        width: 2rem;
-        height: 2rem;
-      }
-
-      .nav-brand-text {
-        display: none;
-      }
-
-      .nav-links {
-        justify-content: flex-end;
-        gap: 0.02rem;
-        width: 100%;
-        min-width: 0;
-        margin-top: 0;
-      }
-
-      .nav-links a {
-        padding: 0.34rem 0.42rem;
-        font-size: 0.62rem;
-        letter-spacing: 0.01em;
-      }
-
-      .nav-cta {
-        grid-column: 1 / -1;
-        justify-self: stretch;
-        width: 100%;
-        padding: 0.62rem 0.9rem;
-        min-height: auto;
-        min-width: 0;
-        font-size: 0.74rem;
-        white-space: normal;
-        text-align: center;
-      }
-
-      .hero {
-        padding-top: 9.8rem;
-      }
-
-      .hero-title {
-        font-size: clamp(2.75rem, 15vw, 4rem);
-        white-space: normal;
-      }
-
-      .hero-subtitle,
-      .section-copy,
-      .cta-panel p {
-        font-size: 0.98rem;
-      }
-
-      .showcase-shell {
-        padding: 0.85rem;
-      }
-
-      .showcase-viewport {
-        border-radius: 24px;
-      }
-
-      .showcase-slide::after {
-        display: none;
-      }
-
-      .showcase-slide figure {
-        display: block;
-        background: rgba(255, 255, 255, 0.03);
-      }
-
-      .showcase-slide img {
-        display: block;
-        width: 100%;
-        height: auto;
-        max-height: none;
-        aspect-ratio: auto;
-        object-fit: contain;
-        object-position: center top;
-        background: #f7f8fc;
-      }
-
-      .showcase-caption {
-        position: static;
-        left: auto;
-        right: auto;
-        bottom: auto;
-        max-width: none;
-        margin: 0;
-        padding: 0.9rem 0.95rem;
-        border-radius: 0 0 20px 20px;
-        background: rgba(8, 12, 23, 0.88);
-        border-top: none;
-      }
-
-      .showcase-caption strong {
-        font-size: 1rem;
-      }
-
-      .showcase-caption span {
-        font-size: 0.88rem;
-      }
-
-      .footer-shell {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      [data-reveal] {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *,
-      *::before,
-      *::after {
-        animation: none !important;
-        transition-duration: 0.01ms !important;
-        transition-delay: 0ms !important;
-        scroll-behavior: auto !important;
-      }
-
-      [data-reveal] {
-        opacity: 1;
-        transform: none;
-      }
-    }
-  </style>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
@@ -1684,643 +185,169 @@
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-NFJXRZSV");
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
+  <link rel="stylesheet" href="assets/site-nav.css" />
+  <link rel="stylesheet" href="assets/portal.css" />
+  <script defer src="assets/site.js"></script>
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJXRZSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <div class="ambient-stage" aria-hidden="true">
-    <div class="ambient-mesh"></div>
-    <div class="ambient-orb ambient-orb-a"></div>
-    <div class="ambient-orb ambient-orb-b"></div>
-    <div class="ambient-noise"></div>
-  </div>
-
   <nav class="site-nav" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a class="nav-brand" href="/" aria-label="Pulsagi home">
-        <img class="nav-mark" src="/favicon.svg" alt="" width="40" height="43" />
-        <span class="nav-brand-text">Pulsagi</span>
-      </a>
-      <div class="nav-links">
-        <a href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-chat">Chat</a>
-        <a href="/tools/">Tools</a>
-        <a href="#privacy">Privacy</a>
-        <a href="/articles/">Articles</a>
-      </div>
-      <a class="nav-cta" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Pulsagi Chat</a>
-    </div>
+    <a class="nav-brand" href="./">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="./" aria-current="page">Home</a></li>
+      <li><a href="tools/">Tools</a></li>
+      <li><a href="articles/">Articles</a></li>
+      <li><a href="#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
   </nav>
-
   <main>
-    <div class="top-flow">
-      <section class="hero">
-        <div class="hero-orb" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-copy" data-reveal>
-            <h1 class="hero-title"><span>Private AI Chat and Practical Browser Tools</span></h1>
-            <p class="hero-subtitle">Pulsagi combines private AI chat that runs in your browser with practical tools for JSON, Salesforce workflows, scam checks, and everyday digital work.</p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="hero-start-chatting">Start Chatting</a>
-              <a class="button button-secondary" href="#tools-ecosystem">Explore Tools</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section showcase-section" aria-labelledby="showcase-title">
-        <div class="container">
-          <p class="section-label" data-reveal>Product Showcase</p>
-          <h2 id="showcase-title" class="section-title" data-reveal>See Pulsagi in Action</h2>
-          <p class="section-copy" data-reveal style="--delay: 80ms;">Private AI chat, local browser AI, and practical browser tools in one focused workspace for modern digital work.</p>
-          <div class="showcase-shell glass-panel" data-reveal style="--delay: 140ms;">
-            <div class="showcase-slider" data-showcase-slider aria-label="Pulsagi Chat screenshot slider">
-              <div class="showcase-viewport">
-                <div class="showcase-track">
-                  <article class="showcase-slide" data-showcase-slide>
-                    <figure>
-                      <img src="/assets/images/pulsagi-chat/pulsagi-chat-answer.png" alt="Pulsagi Chat answering a Python question with a private browser chat interface." width="1586" height="992" loading="lazy" decoding="async" />
-                      <figcaption class="showcase-caption">
-                        <small>Slide 1</small>
-                        <strong>Readable local answers</strong>
-                        <span>A full-width conversation view makes the interface feel cleaner and easier to scan.</span>
-                      </figcaption>
-                    </figure>
-                  </article>
-                  <article class="showcase-slide" data-showcase-slide>
-                    <figure>
-                      <img src="/assets/images/pulsagi-chat/pulsagi-chat-hero.png" alt="Pulsagi Chat model selection view showing local model recommendations for the browser." width="1536" height="1024" loading="lazy" decoding="async" />
-                      <figcaption class="showcase-caption">
-                        <small>Slide 2</small>
-                        <strong>Smart model selection</strong>
-                        <span>The product guides users toward a sensible local setup instead of making the first screen feel technical.</span>
-                      </figcaption>
-                    </figure>
-                  </article>
-                  <article class="showcase-slide" data-showcase-slide>
-                    <figure>
-                      <img src="/assets/images/pulsagi-chat/pulsagi-chat-conversation.png" alt="Pulsagi Chat conversation view with a local explanation about transformers." width="1536" height="1024" loading="lazy" decoding="async" />
-                      <figcaption class="showcase-caption">
-                        <small>Slide 3</small>
-                        <strong>Focused conversation flow</strong>
-                        <span>Prompts and replies stay visually central, which helps the chat feel calmer and more intentional.</span>
-                      </figcaption>
-                    </figure>
-                  </article>
-                  <article class="showcase-slide" data-showcase-slide>
-                    <figure>
-                      <img src="/assets/images/pulsagi-chat/pulsagi-chat-benefits.png" alt="Pulsagi Chat landing screen highlighting privacy, offline use, transparency, and fast performance." width="1536" height="1024" loading="lazy" decoding="async" />
-                      <figcaption class="showcase-caption">
-                        <small>Slide 4</small>
-                        <strong>Privacy and performance</strong>
-                        <span>The first impression explains local behavior, offline support, and transparency right away.</span>
-                      </figcaption>
-                    </figure>
-                  </article>
-                </div>
-              </div>
-              <div class="showcase-dots" aria-label="Showcase navigation">
-                <button class="showcase-dot" type="button" data-showcase-dot aria-label="Show slide 1"></button>
-                <button class="showcase-dot" type="button" data-showcase-dot aria-label="Show slide 2"></button>
-                <button class="showcase-dot" type="button" data-showcase-dot aria-label="Show slide 3"></button>
-                <button class="showcase-dot" type="button" data-showcase-dot aria-label="Show slide 4"></button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="section positioning-strip">
-      <div class="container">
-        <div class="strip-card glass-panel" data-reveal>
-          <div>
-            <h2>AI chat without sending every message to the cloud.</h2>
-            <p>Most AI chat tools depend on remote servers. Pulsagi is built differently: Pulsagi Chat loads open models into your browser, runs inference locally when supported, and sits alongside a growing library of focused browser tools.</p>
-          </div>
-          <ul class="strip-points" aria-label="Pulsagi Chat highlights">
-            <li>No signup required to get started.</li>
-            <li>Browser-based chat designed for local-first workflows.</li>
-            <li>Powered by WebGPU and WebLLM where supported.</li>
-          </ul>
+    <section class="welcome" id="about">
+      <img class="pulse" srcset="assets/images/pulse-small.webp 800w, assets/images/pulse.webp 2000w" sizes="(max-width: 760px) 104vw, min(57vw, 781px)" src="assets/images/pulse.webp" width="2000" height="1480" fetchpriority="high" alt="" />
+      <div class="intro">
+        <div class="eyeline">Local-first AI</div>
+        <h1>Private AI chat.<br /><span>In your browser.</span></h1>
+        <p>Chat with AI that runs on your device. Explore free browser tools for JSON, Salesforce, and online safety.</p>
+        <div class="actions">
+          <a class="action primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="hero-start-chatting"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/></svg> Start chatting</a>
+          <a class="action" href="#tools-ecosystem"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> Explore tools</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="features-title">
-      <div class="container">
-        <p class="section-label" data-reveal>Why It Feels Different</p>
-        <h2 id="features-title" class="section-title" data-reveal>Built around local-first AI, not cloud-first habits.</h2>
-        <p class="section-copy" data-reveal style="--delay: 80ms;">Pulsagi Chat is designed to feel premium without hiding the fundamentals. It focuses on privacy, clear behavior, and a setup that respects the browser as the runtime.</p>
-        <div class="feature-grid">
-          <article class="feature-card" data-reveal style="--delay: 40ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10V7a6 6 0 1 1 12 0v3"></path><rect x="4" y="10" width="16" height="10" rx="3"></rect></svg>
-            </div>
-            <h3>Private by Design</h3>
-            <p>Your prompts and chat history are meant to stay inside the browser experience instead of being routed through a hosted chat backend.</p>
-          </article>
-          <article class="feature-card" data-reveal style="--delay: 80ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="3"></rect><path d="M8 20h8"></path><path d="M12 18v2"></path></svg>
-            </div>
-            <h3>Runs in the Browser</h3>
-            <p>No desktop install and no server-side workspace needed. Open the app, load a supported model, and start working.</p>
-          </article>
-          <article class="feature-card" data-reveal style="--delay: 120ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c2.5-3.5 5.1-5 8-5s5.5 1.5 8 5"></path><path d="M12 8h.01"></path><circle cx="12" cy="12" r="9"></circle></svg>
-            </div>
-            <h3>Smart Model Selection</h3>
-            <p>Pulsagi checks compatibility and surfaces a model list that makes sense for the current browser and device.</p>
-          </article>
-          <article class="feature-card" data-reveal style="--delay: 160ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L6 14h5l-1 8 7-12h-5z"></path></svg>
-            </div>
-            <h3>Offline-Ready AI</h3>
-            <p>After a model is downloaded into the browser cache, the experience is ready for low-connectivity or offline sessions.</p>
-          </article>
-          <article class="feature-card" data-reveal style="--delay: 200ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7H14.5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-            </div>
-            <h3>No API Costs</h3>
-            <p>Bring AI chat to the browser without a cloud inference bill attached to every message you send.</p>
-          </article>
-          <article class="feature-card" data-reveal style="--delay: 240ms;">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4"></path><path d="M16 8l4 4-4 4"></path><path d="M14 4l-4 16"></path></svg>
-            </div>
-            <h3>Open and Transparent</h3>
-            <p>WebGPU, WebLLM, local inference, browser storage, and compatibility tradeoffs are part of the product story instead of being hidden away.</p>
-          </article>
+    <section class="block" id="tools-ecosystem">
+      <div class="block-heading">
+        <h2>Browser tools</h2>
+        <a href="tools/">View all tools <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="tools">
+        <a class="tool-card cyan" href="tools/json-viewer.html" data-category="JSON">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h1 M16 3h1a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-1"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>JSON Viewer</h3>
+          <p>Format, search, and visualize JSON in a tree or flow diagram.</p>
+        </a>
+        <a class="tool-card purple" href="tools/scam-checker.html" data-category="Safety">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2 6 3 9 3.5V11q0 7-9 11-9-4-9-11V5.5C6 5 9 4 12 2ZM8.5 11.5l2.5 2.5 5-5"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Scam Checker</h3>
+          <p>Check suspicious messages, payment requests, and links.</p>
+        </a>
+        <a class="tool-card mint" href="tools/apex-soql-formatter.html" data-category="Salesforce">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Apex &amp; SOQL Formatter</h3>
+          <p>Clean up Apex code and SOQL queries with consistent formatting.</p>
+        </a>
+        <a class="tool-card orange" href="tools/salesforce-governor-limit-analyzer.html" data-category="Salesforce">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18 M8 16v-5m5 5V5m5 11V8"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Governor Limit Analyzer</h3>
+          <p>Find potential Salesforce governor limit issues in Apex code.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="block" id="latest-articles">
+      <div class="block-heading">
+        <h2>Latest articles</h2>
+        <a href="articles/">All articles <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="stories">
+        <a class="article-card" href="articles/is-this-another-y2k-opportunity-for-indian-it.html" data-category="AI">
+          <img src="assets/images/quantum.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>AI</span> Dec 26, 2026 &middot; 13 min read</div>
+            <h3>Is This Another Y2K Opportunity for Indian IT?</h3>
+            <p>Post-quantum cryptography could bring Indian IT years of work. Explore the Y2K comparison, partner dependencies, migration evidence, and where durable enterprise value may emerge.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="articles/salesforce-headless-360-security-risks.html" data-category="Salesforce">
+          <img src="assets/images/orbit.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> May 19, 2026 &middot; 15 min read</div>
+            <h3>Salesforce Headless 360 Security Risks and Controls</h3>
+            <p>A practical security guide to Salesforce Headless 360, including MCP risks, token hygiene, traceability, safer tool design, and rollout controls.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="articles/salesforce-summer-26-release-key-features.html" data-category="Salesforce">
+          <img src="assets/images/hills.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> May 18, 2026 &middot; 12 min read</div>
+            <h3>Salesforce Summer '26 Release: Key Features That Matter</h3>
+            <p>A practical guide to the Salesforce Summer '26 release, including the features that matter most for admins, architects, product owners, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="block split" id="privacy">
+      <div>
+        <div class="eyeline">Privacy</div>
+        <h2>Your chats stay on your device.</h2>
+        <p>Choose a model that fits your device and download it once. Your browser runs the model, generates replies, and saves your chat history locally.</p>
+        <p>Once the model is cached, you can keep chatting offline. Clearing your browser data can remove your model and conversations.</p>
+        <a class="action primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="privacy-chat">Open Pulsagi Chat <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <div class="showcase" aria-label="Pulsagi Chat screenshots">
+        <img src="assets/images/pulsagi-chat/pulsagi-chat-answer.png" alt="Pulsagi Chat answering a Python question with a private browser chat interface." width="1586" height="992" loading="lazy" decoding="async" />
+        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-hero.png" alt="Pulsagi Chat model selection view showing local model recommendations for the browser." width="1536" height="1024" loading="lazy" decoding="async" />
+        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-conversation.png" alt="Pulsagi Chat conversation view with a local explanation about transformers." width="1536" height="1024" loading="lazy" decoding="async" />
+        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-benefits.png" alt="Pulsagi Chat landing screen highlighting privacy, offline use, transparency, and fast performance." width="1536" height="1024" loading="lazy" decoding="async" />
+        <div class="slides">
+          <button type="button" aria-pressed="true">Answers</button>
+          <button type="button" aria-pressed="false">Models</button>
+          <button type="button" aria-pressed="false">Chat</button>
+          <button type="button" aria-pressed="false">Features</button>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="how-it-works-title">
-      <div class="container">
-        <p class="section-label" data-reveal>How It Works</p>
-        <h2 id="how-it-works-title" class="section-title" data-reveal>Three steps to a private browser conversation.</h2>
-        <div class="timeline">
-          <article class="timeline-card" data-reveal style="--delay: 40ms;">
-            <div class="timeline-step">01</div>
-            <h3>Open Pulsagi Chat</h3>
-            <p>Visit <a href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="how-it-works-chat-link">chat.pulsagi.com</a> and start from a clean browser-first interface.</p>
-          </article>
-          <article class="timeline-card" data-reveal style="--delay: 80ms;">
-            <div class="timeline-step">02</div>
-            <h3>Load a Local Model</h3>
-            <p>Pulsagi checks compatibility and loads a suitable model for the device and browser environment.</p>
-          </article>
-          <article class="timeline-card" data-reveal style="--delay: 120ms;">
-            <div class="timeline-step">03</div>
-            <h3>Start a Private Conversation</h3>
-            <p>Chat locally while your history stays in your browser until you clear it.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="tools-ecosystem" aria-labelledby="tools-title">
-      <div class="container">
-        <p class="section-label" data-reveal>Tools Ecosystem</p>
-        <h2 id="tools-title" class="section-title" data-reveal>More Than Chat: Practical Browser Tools for Digital Work</h2>
-        <p class="section-copy" data-reveal style="--delay: 80ms;">Pulsagi also includes focused browser tools and resources for developers and everyday tasks, from JSON utilities and Salesforce helpers to scam-checking workflows and practical guides.</p>
-        <div class="tools-grid">
-          <a class="tool-link" href="/tools/json-viewer.html" data-reveal style="--delay: 30ms;">
-            <strong>JSON Viewer</strong>
-            <span>Inspect, search, and visualize structured JSON quickly in the browser.</span>
-            <em>Open tool</em>
-          </a>
-          <a class="tool-link" href="/tools/json-to-toon-converter.html" data-reveal style="--delay: 60ms;">
-            <strong>JSON to TOON Conversion</strong>
-            <span>Compress repeated JSON into a prompt-friendly format for faster sharing and review.</span>
-            <em>Open tool</em>
-          </a>
-          <a class="tool-link" href="/tools/apex-soql-formatter.html" data-reveal style="--delay: 90ms;">
-            <strong>Salesforce Apex Formatter</strong>
-            <span>Format Apex and SOQL cleanly with a browser-based utility for quick editing.</span>
-            <em>Open tool</em>
-          </a>
-          <a class="tool-link" href="/tools/salesforce-governor-limit-analyzer.html" data-reveal style="--delay: 120ms;">
-            <strong>Governor Limit Analyzer</strong>
-            <span>Spot Salesforce governor risks and review-heavy code paths faster.</span>
-            <em>Open tool</em>
-          </a>
-          <a class="tool-link" href="/tools/apex-log-analyzer.html" data-reveal style="--delay: 150ms;">
-            <strong>Debug Log Analyzer</strong>
-            <span>Inspect Salesforce debug logs for hotspots, failures, and performance clues.</span>
-            <em>Open tool</em>
-          </a>
-          <a class="tool-link" href="/tools/scam-checker.html" data-reveal style="--delay: 180ms;">
-            <strong>Scam Checker</strong>
-            <span>Review suspicious links, payment requests, fake jobs, and phishing content.</span>
-            <em>Open tool</em>
-          </a>
-        </div>
-        <div class="hero-actions" data-reveal style="--delay: 220ms;">
-          <a class="button button-secondary" href="/tools/">Browse Pulsagi Tools</a>
-          <a class="button button-secondary" href="/articles/">Read Articles</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="latest-articles" aria-labelledby="latest-articles-title">
-      <div class="container">
-        <p class="section-label" data-reveal>Latest Articles</p>
-        <h2 id="latest-articles-title" class="section-title" data-reveal>Latest guides for AI builders and Salesforce teams.</h2>
-        <p class="section-copy" data-reveal style="--delay: 80ms;">Browse recent articles on AI workflows, Salesforce architecture, release updates, and practical delivery guidance.</p>
-        <div class="articles-grid">
-          <a class="article-link-card" href="/articles/salesforce-headless-360-security-risks.html" data-reveal style="--delay: 30ms;">
-            <em class="article-link-meta">May 19, 2026 · Salesforce Security</em>
-            <strong>Salesforce Headless 360 Security Risks and Controls</strong>
-            <span>Security review of tokens, prompts, MCP access, data exposure, and rollout guardrails for Headless 360 deployments.</span>
-            <em>Read article</em>
-          </a>
-          <a class="article-link-card" href="/articles/salesforce-summer-26-release-key-features.html" data-reveal style="--delay: 60ms;">
-            <em class="article-link-meta">May 18, 2026 · Salesforce Release</em>
-            <strong>Salesforce Summer '26 Release: Key Features That Matter</strong>
-            <span>Practical breakdown of the Summer '26 release for admins, architects, and developers, with rollout guidance instead of raw notes.</span>
-            <em>Read article</em>
-          </a>
-          <a class="article-link-card" href="/articles/agentic-ai-tools-next-wave.html" data-reveal style="--delay: 90ms;">
-            <em class="article-link-meta">May 4, 2026 · Agentic AI</em>
-            <strong>Agentic AI Tools: The Next Wave of Work Automation</strong>
-            <span>Guide to agentic AI tools, workflow execution patterns, platform examples, limitations, and safe adoption principles.</span>
-            <em>Read article</em>
-          </a>
-          <a class="article-link-card" href="/articles/generative-ai-adoption-statistics-2026-guide.html" data-reveal style="--delay: 120ms;">
-            <em class="article-link-meta">May 4, 2026 · AI Trends</em>
-            <strong>Generative AI Adoption Statistics 2026</strong>
-            <span>Data-backed overview of usage growth, business drivers, risks, and what the 2026 adoption curve means for real teams.</span>
-            <em>Read article</em>
-          </a>
-        </div>
-        <div class="hero-actions" data-reveal style="--delay: 160ms;">
-          <a class="button button-secondary" href="/articles/">Browse All Articles</a>
-          <a class="button button-secondary" href="/articles/feed.xml">Open Articles Feed</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="privacy" aria-labelledby="privacy-title">
-      <div class="container">
-        <p class="section-label" data-reveal>Privacy</p>
-        <h2 id="privacy-title" class="section-title" data-reveal>Built for Local-First AI</h2>
-        <p class="section-copy" data-reveal style="--delay: 80ms;">Pulsagi Chat is designed around a simple promise: your AI workspace should feel useful without feeling invasive.</p>
-        <div class="privacy-layout">
-          <div data-reveal style="--delay: 120ms;">
-            <div class="privacy-list">
-              <div class="privacy-item">Chat history stored locally</div>
-              <div class="privacy-item">Clear history anytime</div>
-              <div class="privacy-item">Local browser inference</div>
-              <div class="privacy-item">Modern browser and WebGPU support</div>
-              <div class="privacy-item">Offline-ready after first download</div>
-            </div>
-          </div>
-          <div class="privacy-visual glass-panel" data-reveal style="--delay: 160ms;">
-            <div class="browser-frame">
-              <div class="browser-top">
-                <span>local workspace</span>
-                <span>private runtime</span>
-              </div>
-              <div class="browser-screen">
-                <div class="privacy-pane">
-                  <strong>Browser storage</strong>
-                  <span>Conversation history stays local until the user clears it.</span>
-                </div>
-                <div class="privacy-pane">
-                  <strong>Model runtime</strong>
-                  <span>Inference runs in-browser when the device and browser support it.</span>
-                </div>
-                <div class="privacy-pane">
-                  <strong>Compatibility layer</strong>
-                  <div class="local-badges">
-                    <span>WebGPU</span>
-                    <span>WebLLM</span>
-                    <span>On-device</span>
-                    <span>Offline-ready</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="comparison-title">
-      <div class="container">
-        <p class="section-label" data-reveal>Comparison</p>
-        <h2 id="comparison-title" class="section-title" data-reveal>Pulsagi Chat vs Typical Cloud AI Chat</h2>
-        <p class="section-copy" data-reveal style="--delay: 80ms;">A clearer model for people who want AI chat without defaulting to a remote chat service for every interaction.</p>
-        <div class="comparison-card glass-panel" data-reveal style="--delay: 120ms;">
-          <div class="comparison-table" role="table" aria-label="Pulsagi Chat comparison">
-            <div class="comparison-cell comparison-header" role="columnheader">Capability</div>
-            <div class="comparison-cell comparison-header comparison-highlight" role="columnheader">Pulsagi Chat</div>
-            <div class="comparison-cell comparison-header" role="columnheader">Typical Cloud AI Chat</div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">Runs in browser</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value yes">Yes</span></div>
-            <div class="comparison-cell"><span class="comparison-value partial">Sometimes</span></div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">Runs locally</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value yes">Yes, when supported</span></div>
-            <div class="comparison-cell"><span class="comparison-value no">Usually no</span></div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">Works offline</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value yes">After model download</span></div>
-            <div class="comparison-cell"><span class="comparison-value no">Typically no</span></div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">Requires API fees</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value no">No</span></div>
-            <div class="comparison-cell"><span class="comparison-value partial">Often yes</span></div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">Data stays on device</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value yes">Yes</span></div>
-            <div class="comparison-cell"><span class="comparison-value no">Usually no</span></div>
-
-            <div class="comparison-cell comparison-feature" role="rowheader">No signup required</div>
-            <div class="comparison-cell comparison-highlight"><span class="comparison-value yes">Yes</span></div>
-            <div class="comparison-cell"><span class="comparison-value partial">Sometimes</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="faq-title">
-      <div class="container">
-        <p class="section-label" data-reveal>FAQ</p>
-        <h2 id="faq-title" class="section-title" data-reveal>Questions people ask about Pulsagi Chat and browser tools.</h2>
-        <div class="faq-list">
-          <div class="faq-item" data-reveal style="--delay: 40ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Does Pulsagi send messages to servers?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">Pulsagi Chat is positioned around browser-based, local-first inference, with chat history stored in the browser rather than handled by a cloud chat server.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 80ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Do I need an account?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">No. Pulsagi Chat is designed so you can open it and begin without creating an account or adding an API key first.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 120ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Why does first load take time?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">The first session can take longer because the browser needs to download a compatible local model before inference can start. Later sessions are much faster once the model is cached.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 160ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Does it work on all devices?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">Support depends on browser capabilities, available memory, and WebGPU readiness. Pulsagi Chat checks compatibility and helps users choose a sensible model for their setup.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 200ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Is Pulsagi only for chat?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">No. Pulsagi Chat is now the main entry point, but the wider Pulsagi ecosystem still includes browser tools for JSON work, Salesforce workflows, scam checking, and practical online tasks.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 240ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>What tools does Pulsagi include?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">Pulsagi includes practical browser tools and resources for digital work, including JSON utilities, Salesforce helpers, scam-checking workflows, and practical guides.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 280ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Do the tools run in the browser?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">Yes. The Pulsagi tools are presented as browser-based experiences so people can open them directly on the web without setting up a separate desktop app first.</div>
-            </div>
-          </div>
-          <div class="faq-item" data-reveal style="--delay: 320ms;">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Do I need an account to use Pulsagi tools?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq-answer">
-              <div class="faq-answer-inner">For the tools highlighted on the site, the experience is designed to be simple to open and use from the browser, without turning basic access into a signup-first workflow.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="final-cta-title">
-      <div class="container">
-        <div class="cta-panel glass-panel" data-reveal>
-          <p class="section-label">Start Now</p>
-          <h2 id="final-cta-title" class="section-title">Start a Private AI Conversation in Your Browser</h2>
-          <p>Local-first AI chat with no account, no API key, plus a wider browser-based toolkit for practical digital work.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="final-cta-open-chat">Open Pulsagi Chat</a>
-            <a class="button button-secondary" href="/tools/">Explore Tools</a>
-          </div>
-        </div>
+    <section class="block split questions">
+      <h2>Common questions</h2>
+      <div>
+        <details name="faq">
+          <summary>Does Pulsagi send messages to servers?</summary>
+          <p>Pulsagi Chat runs the AI model on your device. The browser processes your messages locally and stores your chat history there.</p>
+        </details>
+        <details name="faq">
+          <summary>Do I need an account?</summary>
+          <p>No. You can start a conversation without an account or API key.</p>
+        </details>
+        <details name="faq">
+          <summary>Why does first load take time?</summary>
+          <p>Your browser downloads a compatible AI model the first time you use it. Later sessions can reuse the cached model.</p>
+        </details>
+        <details name="faq">
+          <summary>Does it work on all devices?</summary>
+          <p>It depends on your available memory and browser support for WebGPU. Pulsagi Chat checks compatibility and helps you choose a model.</p>
+        </details>
+        <details name="faq">
+          <summary>Is Pulsagi only for chat?</summary>
+          <p>Pulsagi also offers browser tools and articles about AI, Salesforce, and software development.</p>
+        </details>
+        <details name="faq">
+          <summary>What tools does Pulsagi include?</summary>
+          <p>You can check suspicious messages, inspect JSON, convert JSON to TOON, format Apex and SOQL, and analyze Salesforce logs and governor limits.</p>
+        </details>
+        <details name="faq">
+          <summary>Do the tools run in the browser?</summary>
+          <p>Yes. The tools open in your browser. Some features, such as domain reputation checks, use online services.</p>
+        </details>
+        <details name="faq">
+          <summary>Do I need an account to use Pulsagi tools?</summary>
+          <p>No. Open any tool from the directory to get started.</p>
+        </details>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="container footer-shell">
-      <div>&copy; 2026 Pulsagi &middot; Built by <a class="footer-link" href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></div>
-      <div class="footer-links">
-        <a class="footer-link" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="footer-chat">Chat</a>
-        <a class="footer-link" href="/tools/">Tools</a>
-        <a class="footer-link" href="#privacy">Privacy</a>
-        <a class="footer-link" href="/articles/">Articles</a>
-      </div>
-    </div>
+  <footer class="site-footer">
+    <span>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></span>
+    <div><a href="tools/">Tools</a><a href="articles/">Articles</a><a href="#privacy">Privacy</a><a href="articles/feed.xml">RSS feed</a></div>
   </footer>
-
-  <script>
-    const siteNav = document.querySelector(".site-nav");
-    const faqButtons = document.querySelectorAll(".faq-question");
-    const revealItems = document.querySelectorAll("[data-reveal]");
-    const showcaseSlider = document.querySelector("[data-showcase-slider]");
-    const chatLinks = document.querySelectorAll("[data-chat-link]");
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const lightweightExperience = window.matchMedia("(max-width: 920px), (hover: none) and (pointer: coarse)");
-    const CHAT_URL = "https://chat.pulsagi.com/";
-    let navTicking = false;
-    let navScrolled = null;
-
-    function prefersLimitedMotion() {
-      return reduceMotion.matches || lightweightExperience.matches;
-    }
-
-    function syncNavState() {
-      if (!siteNav) return;
-      const isScrolled = window.scrollY > 10;
-
-      if (navScrolled === isScrolled) return;
-      navScrolled = isScrolled;
-      siteNav.classList.toggle("is-scrolled", isScrolled);
-    }
-
-    function requestNavSync() {
-      if (navTicking) return;
-
-      navTicking = true;
-      window.requestAnimationFrame(() => {
-        navTicking = false;
-        syncNavState();
-      });
-    }
-
-    syncNavState();
-    window.addEventListener("scroll", requestNavSync, { passive: true });
-    window.addEventListener("resize", requestNavSync, { passive: true });
-
-    chatLinks.forEach((link) => {
-      link.addEventListener("click", (event) => {
-        event.preventDefault();
-
-        const chatLinkSource = link.dataset.chatLink || "chat-link";
-        const chatTarget = link.getAttribute("target");
-
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-          event: "chat_link_click",
-          destination_url: CHAT_URL,
-          link_source: chatLinkSource,
-          link_text: (link.textContent || "").trim(),
-          page_location: window.location.href
-        });
-
-        if (chatTarget === "_blank") {
-          window.open(CHAT_URL, "_blank", "noopener,noreferrer");
-          return;
-        }
-
-        window.location.href = CHAT_URL;
-      }, true);
-    });
-
-    faqButtons.forEach((button) => {
-      const answer = button.nextElementSibling;
-      if (!answer) return;
-
-      button.addEventListener("click", () => {
-        const isExpanded = button.getAttribute("aria-expanded") === "true";
-
-        faqButtons.forEach((otherButton) => {
-          const otherAnswer = otherButton.nextElementSibling;
-          otherButton.setAttribute("aria-expanded", "false");
-          if (otherAnswer) {
-            otherAnswer.style.maxHeight = "0px";
-          }
-        });
-
-        if (!isExpanded) {
-          button.setAttribute("aria-expanded", "true");
-          answer.style.maxHeight = answer.scrollHeight + "px";
-        }
-      });
-    });
-
-    if (showcaseSlider) {
-      const showcaseTrack = showcaseSlider.querySelector(".showcase-track");
-      const showcaseSlides = Array.from(showcaseSlider.querySelectorAll("[data-showcase-slide]"));
-      const showcaseDots = Array.from(showcaseSlider.querySelectorAll("[data-showcase-dot]"));
-      let showcaseIndex = 0;
-      let showcaseTimer = null;
-
-      function setShowcaseSlide(index) {
-        if (!showcaseTrack || showcaseSlides.length === 0) return;
-
-        showcaseIndex = (index + showcaseSlides.length) % showcaseSlides.length;
-        showcaseTrack.style.transform = `translateX(-${showcaseIndex * 100}%)`;
-
-        showcaseDots.forEach((dot, dotIndex) => {
-          const isActive = dotIndex === showcaseIndex;
-          dot.classList.toggle("is-active", isActive);
-          dot.setAttribute("aria-current", isActive ? "true" : "false");
-        });
-      }
-
-      function stopShowcaseAutoplay() {
-        if (!showcaseTimer) return;
-        window.clearInterval(showcaseTimer);
-        showcaseTimer = null;
-      }
-
-      function startShowcaseAutoplay() {
-        stopShowcaseAutoplay();
-        if (prefersLimitedMotion() || showcaseSlides.length < 2) return;
-
-        showcaseTimer = window.setInterval(() => {
-          setShowcaseSlide(showcaseIndex + 1);
-        }, 4200);
-      }
-
-      showcaseDots.forEach((dot, dotIndex) => {
-        dot.addEventListener("click", () => {
-          setShowcaseSlide(dotIndex);
-          if (!showcaseSlider.contains(document.activeElement)) {
-            startShowcaseAutoplay();
-          }
-        });
-      });
-
-      showcaseSlider.addEventListener("mouseenter", stopShowcaseAutoplay);
-      showcaseSlider.addEventListener("mouseleave", () => {
-        if (!showcaseSlider.contains(document.activeElement)) {
-          startShowcaseAutoplay();
-        }
-      });
-      showcaseSlider.addEventListener("focusin", stopShowcaseAutoplay);
-      showcaseSlider.addEventListener("focusout", (event) => {
-        if (event.relatedTarget && showcaseSlider.contains(event.relatedTarget)) {
-          return;
-        }
-
-        startShowcaseAutoplay();
-      });
-
-      setShowcaseSlide(0);
-      startShowcaseAutoplay();
-    }
-
-    if (!prefersLimitedMotion() && "IntersectionObserver" in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.16, rootMargin: "0px 0px -40px 0px" });
-
-      revealItems.forEach((item) => observer.observe(item));
-    } else {
-      revealItems.forEach((item) => item.classList.add("is-visible"));
-    }
-  </script>
 </body>
 </html>
-
-

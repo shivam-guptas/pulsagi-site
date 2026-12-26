@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
 
   <title>Salesforce Summer '26 Release: Key Features That Matter | Pulsagi</title>
   <meta name="description" content="Explore the most useful Salesforce Summer '26 release features for admins, architects, and developers, with practical rollout advice and use cases. Read now." />
@@ -160,8 +160,9 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -169,14 +170,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -198,7 +201,7 @@
         </div>
       </div>
       <div class="article-hero-media">
-        <img src="assets/images/salesforce/salesforce-summer-26-key-features-hero.png" alt="Salesforce Summer '26 release hero graphic highlighting the key features that matter for product owners, admins, architects, and developers" loading="eager" width="1693" height="929" />
+        <a href="assets/images/salesforce/salesforce-summer-26-key-features-hero.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/salesforce-summer-26-key-features-hero.png" alt="Salesforce Summer '26 release hero graphic highlighting the key features that matter for product owners, admins, architects, and developers" loading="eager" width="1693" height="929" /></a>
         <p>This release is strongest where it removes day-to-day friction: clearer Flow experiences, faster LWC iteration, better permission visibility, and more realistic AI operating models for teams moving from pilot to production.</p>
       </div>
     </section>
@@ -434,7 +437,7 @@
               </ul>
             </div>
           </div>
-          <p>If you already use our <a href="/tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer</a> or debug logs to assess resource pressure, this feature gives you a concrete tuning lever instead of forcing a redesign first.</p>
+          <p>If you already use our <a href="../tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer</a> or debug logs to assess resource pressure, this feature gives you a concrete tuning lever instead of forcing a redesign first.</p>
 
           <h3>Radio button groups improve screen flow UX</h3>
           <p>Summer '26 adds a more compact radio button group option for screen flows. This is not a headline feature, but it is exactly the kind of user-interface improvement that increases completion speed and reduces unnecessary clicks for internal users.</p>
@@ -484,7 +487,7 @@
 
           <h3>MCP and API Catalog direction becomes clearer</h3>
           <p>Even if you are not turning on every AI feature this quarter, Summer '26 continues Salesforce's push to make <strong>MCP servers, API Catalog, and agent actions</strong> a first-class integration pattern. MuleSoft MCP servers can be surfaced in API Catalog, and Salesforce continues to mature the hosted MCP path.</p>
-          <p>That matters architecturally because the question is no longer only "how do I integrate system A with system B?" The new question is "how do I expose safe, governed business capabilities to agents, copilots, and workflow builders?" If your team is exploring that direction, the current site guides on <a href="/articles/salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers</a> and <a href="/articles/salesforce-chatgpt-mcp-guide.html">Salesforce with ChatGPT via MCP</a> fit directly into this roadmap.</p>
+          <p>That matters architecturally because the question is no longer only "how do I integrate system A with system B?" The new question is "how do I expose safe, governed business capabilities to agents, copilots, and workflow builders?" If your team is exploring that direction, the current site guides on <a href="salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers</a> and <a href="salesforce-chatgpt-mcp-guide.html">Salesforce with ChatGPT via MCP</a> fit directly into this roadmap.</p>
 
           <h3>Do not ignore the Salesforce Functions retirement signal</h3>
           <p>Salesforce Functions is no longer available for purchase or renewal. Existing customers can continue through the current order term, but Summer '26 makes it clear that teams should plan alternatives now rather than later.</p>
@@ -544,15 +547,15 @@
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer</a></li>
-      <li><a href="/tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer</a></li>
+      <li><a href="../tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer</a></li>
+      <li><a href="../tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/apex-batch-vs-queueable-with-apex-cursors-spring26.html">Apex Batch vs Queueable with Apex Cursors in Spring '26</a></li>
-      <li><a href="/articles/salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
-      <li><a href="/articles/salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
+      <li><a href="apex-batch-vs-queueable-with-apex-cursors-spring26.html">Apex Batch vs Queueable with Apex Cursors in Spring '26</a></li>
+      <li><a href="salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
+      <li><a href="salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
   </ul>
 </section>
 </article>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>Apex Batch vs Queueable with Apex Cursors | Pulsagi</title>
   <meta name="description" content="Apex Batch vs Queueable with Apex Cursors in Spring 2026, including when to use each pattern, scaling tradeoffs, and practical design guidance for architects." />
@@ -144,13 +144,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -158,21 +159,23 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
       <div class="article-hero-copy">
         <div class="eyebrow">Async Apex - Spring '26</div>
         <h1 class="article-title">Apex Batch vs Queueable with Apex Cursors</h1>
-        <p class="article-standfirst">A practical guide for Salesforce architects and senior developers deciding when Batch <a href="/tools/apex-log-analyzer.html">Apex</a> still fits best, when Queueable Apex is enough, and where Apex Cursors change the design conversation.</p>
+        <p class="article-standfirst">A practical guide for Salesforce architects and senior developers deciding when Batch <a href="../tools/apex-log-analyzer.html">Apex</a> still fits best, when Queueable Apex is enough, and where Apex Cursors change the design conversation.</p>
         <div class="reading-meta">
           <span>11 min read</span>
           <span>Published April 13, 2026</span>
@@ -187,8 +190,8 @@
         </div>
       </div>
       <div class="article-hero-media">
-        <img src="assets/images/salesforce/apex-batch-vs-queueable-cursors-spring26.png" alt="Batch Apex vs Queueable Apex with cursors comparison graphic" loading="eager"  width="1024"  height="1536" />
-        <p>This article focuses on the real architectural tradeoff: when Salesforce's framework-managed batch model is enough and when a cursor-driven <a href="/tools/apex-soql-formatter.html">Queueable</a> design gives you better control over chunking, retries, and downstream pressure.</p>
+        <a href="assets/images/salesforce/apex-batch-vs-queueable-cursors-spring26.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/apex-batch-vs-queueable-cursors-spring26.png" alt="Batch Apex vs Queueable Apex with cursors comparison graphic" loading="eager"  width="1024"  height="1536" /></a>
+        <p>This article focuses on the real architectural tradeoff: when Salesforce's framework-managed batch model is enough and when a cursor-driven <a href="../tools/apex-soql-formatter.html">Queueable</a> design gives you better control over chunking, retries, and downstream pressure.</p>
       </div>
     </section>
 
@@ -493,7 +496,7 @@ List&lt;Account&gt; records = (List&lt;Account&gt;) page.getRecords();
 
         <section id="limits">
           <h2>Limits and caveats</h2>
-          <p>Salesforce documents several important cursor constraints, and they matter for architecture. A standard Apex cursor can represent up to <strong>50 million rows</strong>. Fetch calls count against SOQL <a href="/tools/salesforce-governor-limit-analyzer.html">limit</a>s, fetched rows count against query row limits, and cursor-related daily or transaction limits should be monitored through the documented <code>Limits</code> and <code>OrgLimits</code> APIs.</p>
+          <p>Salesforce documents several important cursor constraints, and they matter for architecture. A standard Apex cursor can represent up to <strong>50 million rows</strong>. Fetch calls count against SOQL <a href="../tools/salesforce-governor-limit-analyzer.html">limit</a>s, fetched rows count against query row limits, and cursor-related daily or transaction limits should be monitored through the documented <code>Limits</code> and <code>OrgLimits</code> APIs.</p>
           <div class="callout">
             <strong>Design implication:</strong> Apex Cursors improve how you shape work. They do not remove CPU, DML, callout, heap, or SOQL pressure inside a transaction.
           </div>
@@ -563,14 +566,14 @@ System.debug('Daily Cursor Rows: ' +
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect debug logs, exceptions, and execution flow faster.</a></li>
-      <li><a href="/tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer - Review CPU, SOQL, DML, and heap usage before limit issues escalate.</a></li>
+      <li><a href="../tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect debug logs, exceptions, and execution flow faster.</a></li>
+      <li><a href="../tools/salesforce-governor-limit-analyzer.html">Salesforce Governor Limit Analyzer - Review CPU, SOQL, DML, and heap usage before limit issues escalate.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-async-apex-guide.html">Salesforce Async Apex: Queueable, Batch, and Future</a></li>
-      <li><a href="/articles/platform-events-vs-change-data-capture.html">Platform Events vs Change Data Capture in Salesforce</a></li>
+      <li><a href="salesforce-async-apex-guide.html">Salesforce Async Apex: Queueable, Batch, and Future</a></li>
+      <li><a href="platform-events-vs-change-data-capture.html">Platform Events vs Change Data Capture in Salesforce</a></li>
   </ul>
 </section>
 </article>

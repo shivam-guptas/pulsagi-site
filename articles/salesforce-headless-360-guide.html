@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>Salesforce Headless 360: Practical Setup Guide | Pulsagi</title>
   <meta name="description" content="Salesforce Headless 360 guide for admins, developers, and AI teams covering architecture, setup steps, MCP access, governance, and safe rollout practices." />
@@ -106,13 +106,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -120,14 +121,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
     <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
     <main class="page-shell article-page">
       <section class="article-hero">
         <div class="article-hero-copy">
@@ -138,7 +141,7 @@
           <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
         </div>
         <div class="article-hero-media">
-          <img src="assets/images/salesforce/headless-360-hero.png" alt="Salesforce Headless 360 overview graphic showing APIs, integrations, commerce, mobile, and customer 360" loading="eager"  width="887"  height="1774" />
+          <a href="assets/images/salesforce/headless-360-hero.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/headless-360-hero.png" alt="Salesforce Headless 360 overview graphic showing APIs, integrations, commerce, mobile, and customer 360" loading="eager"  width="887"  height="1774" /></a>
           <p>Headless 360 is Salesforce's move from browser-first CRM interaction to API, MCP, CLI, and agent-first access across data, workflows, business logic, analytics, and engagement surfaces.</p>
         </div>
       </section>
@@ -331,7 +334,7 @@ ChatGPT:         Copy the callback URL from ChatGPT Advanced settings</code></pr
             <p>For most pilots, start with <code>platform/sobject-reads</code>. Avoid <code>platform/sobject-all</code> until you have a validated business need, clear user permissions, and an approval model for write actions.</p>
 
             <h3>MCP configuration screens</h3>
-            <p>After a custom MCP server is active, the Details tab shows the server type, status, tool count, <a href="/tools/json-to-toon-converter.html">prompt</a> count, and the server URL that the MCP client uses for authentication and tool discovery.</p>
+            <p>After a custom MCP server is active, the Details tab shows the server type, status, tool count, <a href="../tools/json-to-toon-converter.html">prompt</a> count, and the server URL that the MCP client uses for authentication and tool discovery.</p>
             <figure class="article-figure">
               <img src="assets/images/salesforce/headless-360-custom-mcp-screen.svg" alt="Custom MCP server details screen in Salesforce Setup" loading="lazy"  width="1240"  height="620" />
               <figcaption><strong>Custom MCP Screen:</strong> the MCP Server Details and Authentication Details panels confirm that the custom server is active and expose the custom server URL.</figcaption>
@@ -357,7 +360,7 @@ Custom sandbox or scratch server:
 https://api.salesforce.com/platform/mcp/v1/sandbox/custom/ShivamTestMCP</code></pre>
 
             <h3>Step 5: Test with Postman first</h3>
-            <p>Postman is a good first test because it calls the MCP tool directly and shows raw <a href="/tools/json-viewer.html">JSON</a>. That helps you separate Salesforce setup issues from LLM interpretation issues.</p>
+            <p>Postman is a good first test because it calls the MCP tool directly and shows raw <a href="../tools/json-viewer.html">JSON</a>. That helps you separate Salesforce setup issues from LLM interpretation issues.</p>
             <ol>
               <li>Create a new Postman request and select MCP.</li>
               <li>Switch the request transport from STDIO to HTTP.</li>
@@ -693,9 +696,9 @@ Do not create, update, or delete records.</code></pre>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
-      <li><a href="/articles/salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
-      <li><a href="/articles/named-credentials-and-external-credentials.html">Named Credentials and External Credentials in Salesforce</a></li>
+      <li><a href="salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
+      <li><a href="salesforce-chatgpt-mcp-guide.html">Connect Salesforce to ChatGPT with MCP</a></li>
+      <li><a href="named-credentials-and-external-credentials.html">Named Credentials and External Credentials in Salesforce</a></li>
   </ul>
 </section>
 </article>

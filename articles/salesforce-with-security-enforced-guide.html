@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>WITH SECURITY_ENFORCED in Apex Explained | Pulsagi</title>
   <meta name="description" content="WITH SECURITY_ENFORCED was an important step forward for secure Apex because it gave developers a concise way to fail a query when the user lacked access to" />
@@ -147,13 +147,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -161,14 +162,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -180,8 +183,8 @@
         <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
       </div>
       <div class="article-hero-media article-hero-media--infographic">
-        <img src="assets/images/salesforce/apex-security-enforced-guide.png" alt="Salesforce WITH SECURITY_ENFORCED infographic" loading="eager"  width="1536"  height="1024" />
-        <p><code>WITH SECURITY_ENFORCED</code> still matters for secure read queries, but modern Salesforce guidance generally prefers <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> for new work.</p>
+        <a href="assets/images/salesforce/apex-security-enforced-guide.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/apex-security-enforced-guide.png" alt="Salesforce WITH SECURITY_ENFORCED infographic" loading="eager"  width="1536"  height="1024" /></a>
+        <p><code>WITH SECURITY_ENFORCED</code> still matters for secure read queries, but modern Salesforce guidance generally prefers <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> for new work.</p>
       </div>
     </section>
 
@@ -206,7 +209,7 @@
         <section id="introduction">
           <h2>Introduction</h2>
           <p><code>WITH SECURITY_ENFORCED</code> was an important step forward for secure Apex because it gave developers a concise way to fail a query when the user lacked access to a selected object or field. For a long time, it was far cleaner than large blocks of describe-based CRUD and FLS checks.</p>
-          <p>It is still relevant today because many Salesforce orgs, managed packages, shared libraries, and AI-generated code samples use it. But it is no longer the whole story. Salesforce's later guidance around <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> changes how modern teams should think about it.</p>
+          <p>It is still relevant today because many Salesforce orgs, managed packages, shared libraries, and AI-generated code samples use it. But it is no longer the whole story. Salesforce's later guidance around <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> changes how modern teams should think about it.</p>
           <div class="callout">
             <strong>Practical framing:</strong> <code>WITH SECURITY_ENFORCED</code> is still useful for some read queries, especially in legacy code, but it is no longer the default recommendation for most new secure Apex data access.
           </div>
@@ -221,7 +224,7 @@
         <section id="why-it-matters">
           <h2>Why it still matters</h2>
           <p>Even though user mode is the modern preference for many teams, <code>WITH SECURITY_ENFORCED</code> still matters for three reasons. First, a large amount of production Apex already uses it. Second, some teams need a clear fail-fast read pattern while they gradually migrate older code. Third, reviewers still need to understand what it covers so they can judge legacy or AI-generated code accurately.</p>
-          <p>It also remains valuable as a teaching tool because it helps teams understand that <strong><a href="/articles/salesforce-apex-sharing-keywords-guide.html">sharing keywords</a></strong> alone are not enough. A query can respect record-level access and still expose fields the user is not allowed to read unless another security mechanism is added.</p>
+          <p>It also remains valuable as a teaching tool because it helps teams understand that <strong><a href="salesforce-apex-sharing-keywords-guide.html">sharing keywords</a></strong> alone are not enough. A query can respect record-level access and still expose fields the user is not allowed to read unless another security mechanism is added.</p>
         </section>
 
         <section id="example">
@@ -292,7 +295,7 @@
               </tbody>
             </table>
           </div>
-          <p>The most practical summary is this: <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is broader, newer, and better aligned with how modern Salesforce teams secure user-context data access. <code>WITH SECURITY_ENFORCED</code> still has value, but mostly where legacy read patterns already depend on it or where migration is still in progress.</p>
+          <p>The most practical summary is this: <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is broader, newer, and better aligned with how modern Salesforce teams secure user-context data access. <code>WITH SECURITY_ENFORCED</code> still has value, but mostly where legacy read patterns already depend on it or where migration is still in progress.</p>
         </section>
 
         <section id="admin-developer">
@@ -323,22 +326,22 @@
 
         <section id="recommendation">
           <h2>Recommendation</h2>
-          <p>Use <strong>WITH SECURITY_ENFORCED</strong> when you are maintaining or incrementally hardening legacy SOQL and you need a concise fail-fast read check. For most new secure Apex data access, prefer <strong><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></strong>.</p>
-          <p>If the business requirement is graceful degradation rather than an exception, consider <code>Security.stripInaccessible()</code>. If the requirement is record-level control, remember to pair this clause with the right <a href="/articles/salesforce-apex-sharing-keywords-guide.html">sharing keyword</a> on the class.</p>
+          <p>Use <strong>WITH SECURITY_ENFORCED</strong> when you are maintaining or incrementally hardening legacy SOQL and you need a concise fail-fast read check. For most new secure Apex data access, prefer <strong><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></strong>.</p>
+          <p>If the business requirement is graceful degradation rather than an exception, consider <code>Security.stripInaccessible()</code>. If the requirement is record-level control, remember to pair this clause with the right <a href="salesforce-apex-sharing-keywords-guide.html">sharing keyword</a> on the class.</p>
         </section>
 
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure query clauses and review examples quickly.</a></li>
-      <li><a href="/tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect QueryException paths and debug secure read failures.</a></li>
+      <li><a href="../tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure query clauses and review examples quickly.</a></li>
+      <li><a href="../tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect QueryException paths and debug secure read failures.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
-      <li><a href="/articles/salesforce-apex-sharing-keywords-guide.html">Apex Sharing Keywords in Salesforce Explained</a></li>
-      <li><a href="/articles/lightning-web-security-vs-locker.html">Lightning Web Security vs Locker in Salesforce</a></li>
+      <li><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
+      <li><a href="salesforce-apex-sharing-keywords-guide.html">Apex Sharing Keywords in Salesforce Explained</a></li>
+      <li><a href="lightning-web-security-vs-locker.html">Lightning Web Security vs Locker in Salesforce</a></li>
   </ul>
 </section>
 </article>

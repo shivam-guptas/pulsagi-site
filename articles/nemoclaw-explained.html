@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>NVIDIA NemoClaw Explained for Enterprise AI | Pulsagi</title>
   <meta name="description" content="NVIDIA positions NemoClaw as an open-source stack that adds privacy and security controls to OpenClaw-style deployments. That is more than a branding nuance." />
@@ -142,13 +142,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -156,14 +157,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
 <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
 <main class="page-shell article-page">
   <section class="article-hero">
@@ -187,7 +190,7 @@
       </div>
     </div>
     <div class="article-hero-media">
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" alt="Hardware and runtime infrastructure visual representing NemoClaw" loading="eager"  width="1400"  height="933" />
+      <a href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" target="_blank" rel="noopener" title="Open full-size image"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" alt="Hardware and runtime infrastructure visual representing NemoClaw" loading="eager"  width="1400"  height="933" /></a>
       <p>This article looks at NemoClaw as the point where the agent market starts to look more enterprise-ready through runtime safety and guardrails.</p>
     </div>
   </section>
@@ -322,14 +325,14 @@
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/scam-checker.html">Scam Checker - See how a focused browser AI tool can guide users through risky inputs safely.</a></li>
+      <li><a href="../tools/scam-checker.html">Scam Checker - See how a focused browser AI tool can guide users through risky inputs safely.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/ai-claw-article.html">OneClaw, OpenClaw, and the New AI Claw Wave</a></li>
-      <li><a href="/articles/openclaw-explained.html">OpenClaw Explained: AI Agent Architecture</a></li>
-      <li><a href="/articles/oneclaw-explained.html">OneClaw Explained: AI Agent Discovery</a></li>
+      <li><a href="ai-claw-article.html">OneClaw, OpenClaw, and the New AI Claw Wave</a></li>
+      <li><a href="openclaw-explained.html">OpenClaw Explained: AI Agent Architecture</a></li>
+      <li><a href="oneclaw-explained.html">OneClaw Explained: AI Agent Discovery</a></li>
   </ul>
 </section>
 </article>

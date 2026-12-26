@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>stripInaccessible in Apex: CRUD and FLS Guide | Pulsagi</title>
   <meta name="description" content="Salesforce Apex runs in system mode by default, which means your code can easily read or write fields a user should not access unless you deliberately enforce" />
@@ -147,13 +147,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -161,14 +162,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -180,7 +183,7 @@
         <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
       </div>
       <div class="article-hero-media article-hero-media--infographic">
-        <img src="assets/images/salesforce/apex-stripinaccessible-guide.png" alt="Salesforce stripInaccessible method infographic" loading="eager"  width="1536"  height="1024" />
+        <a href="assets/images/salesforce/apex-stripinaccessible-guide.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/apex-stripinaccessible-guide.png" alt="Salesforce stripInaccessible method infographic" loading="eager"  width="1536"  height="1024" /></a>
         <p><code>Security.stripInaccessible()</code> is the Apex option teams reach for when they want security enforced with graceful degradation instead of exception-first behavior.</p>
       </div>
     </section>
@@ -296,7 +299,7 @@
         }
     }
 }</code></pre>
-          <p>This is the area where <code>stripInaccessible()</code> is often better than <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>, because that older clause does not help with DML at all.</p>
+          <p>This is the area where <code>stripInaccessible()</code> is often better than <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>, because that older clause does not help with DML at all.</p>
         </section>
 
         <section id="deserialization-example">
@@ -373,7 +376,7 @@
               </tbody>
             </table>
           </div>
-          <p>If you want a strict fail-fast query, see <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>. If you want the operation to behave fully like the user, including sharing and DML, see <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>. If you want to strip bad fields and continue safely, <code>stripInaccessible()</code> is usually the better fit.</p>
+          <p>If you want a strict fail-fast query, see <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>. If you want the operation to behave fully like the user, including sharing and DML, see <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>. If you want to strip bad fields and continue safely, <code>stripInaccessible()</code> is usually the better fit.</p>
         </section>
 
         <section id="use-cases">
@@ -400,7 +403,7 @@
             <li><strong>Choose the right access type.</strong> Use <code>READABLE</code> for returned data and the matching write access type before DML.</li>
             <li><strong>Inspect removed fields when the business impact matters.</strong> <code>getRemovedFields()</code> helps you log or explain partial results.</li>
             <li><strong>Pair it with explicit sharing on the class.</strong> This method handles object and field access, not record sharing by itself.</li>
-            <li><strong>Use it when graceful degradation is a feature, not a bug.</strong> If the requirement is to fail loudly on any access issue, <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> or <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> may be better.</li>
+            <li><strong>Use it when graceful degradation is a feature, not a bug.</strong> If the requirement is to fail loudly on any access issue, <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> or <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> may be better.</li>
             <li><strong>Sanitize untrusted payloads early.</strong> Do not wait until just before DML if downstream logic might already use unsafe fields.</li>
             <li><strong>Test with restricted users.</strong> Good permission tests are essential because admin-level tests will not reveal stripped-field behavior.</li>
           </ul>
@@ -416,21 +419,21 @@
         <section id="recommendation">
           <h2>Recommendation</h2>
           <p>Use <strong>Security.stripInaccessible()</strong> when your Apex needs object and field protection with graceful degradation. It is especially strong for sanitizing query results, cleaning records before DML, and hardening deserialized input.</p>
-          <p>If you want strict exception-first behavior for a query, consider <strong><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></strong>. If you want the whole database operation to behave in the user's context, including sharing, prefer <strong><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></strong>. In practice, many mature orgs use all three patterns, each for a different job.</p>
+          <p>If you want strict exception-first behavior for a query, consider <strong><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></strong>. If you want the whole database operation to behave in the user's context, including sharing, prefer <strong><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></strong>. In practice, many mature orgs use all three patterns, each for a different job.</p>
         </section>
 
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure Apex snippets and query patterns faster.</a></li>
-      <li><a href="/tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect field-access failures and sanitized execution paths in debug logs.</a></li>
+      <li><a href="../tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure Apex snippets and query patterns faster.</a></li>
+      <li><a href="../tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect field-access failures and sanitized execution paths in debug logs.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
-      <li><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
-      <li><a href="/articles/salesforce-apex-sharing-keywords-guide.html">Apex Sharing Keywords in Salesforce Explained</a></li>
+      <li><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
+      <li><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
+      <li><a href="salesforce-apex-sharing-keywords-guide.html">Apex Sharing Keywords in Salesforce Explained</a></li>
   </ul>
 </section>
 </article>

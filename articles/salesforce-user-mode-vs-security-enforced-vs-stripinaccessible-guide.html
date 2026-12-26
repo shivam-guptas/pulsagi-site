@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>USER_MODE, SECURITY_ENFORCED, stripInaccessible | Pulsagi</title>
   <meta name="description" content="Salesforce Apex security comparison of USER_MODE, SECURITY_ENFORCED, and stripInaccessible, including CRUD, FLS, sharing, DML, and use-case tradeoffs." />
@@ -152,13 +152,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -166,14 +167,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -185,7 +188,7 @@
         <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
       </div>
       <div class="article-hero-media article-hero-media--infographic">
-        <img src="assets/images/salesforce/apex-security-comparison-guide.png" alt="Salesforce Apex security comparison infographic for WITH USER_MODE, WITH SECURITY_ENFORCED, and stripInaccessible" loading="eager"  width="1536"  height="1024" />
+        <a href="assets/images/salesforce/apex-security-comparison-guide.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/apex-security-comparison-guide.png" alt="Salesforce Apex security comparison infographic for WITH USER_MODE, WITH SECURITY_ENFORCED, and stripInaccessible" loading="eager"  width="1536"  height="1024" /></a>
         <p>The real decision is not which keyword sounds more secure. It is whether your Apex should fail fast, sanitize partial results, or fully behave in the running user's context.</p>
       </div>
     </section>
@@ -213,7 +216,7 @@
       <article class="content-card">
         <section id="introduction">
           <h2>Introduction</h2>
-          <p>Salesforce Apex security comparison of USER_MODE, SECURITY_ENFORCED, and stripInaccessible, including CRUD, FLS, sharing, DML, and use-case tradeoffs. explicitly enforced user-context access. In Summer '26 release notes for API version 67.0, Salesforce signals a major shift: Apex database operations move to user mode by default, classes enforce sharing by default, and triggers remain the important exception because they still run in system mode. That is exactly why teams still need to compare <a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a>, <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>Security.stripInaccessible()</code></a>, and <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>.</p>
+          <p>Salesforce Apex security comparison of USER_MODE, SECURITY_ENFORCED, and stripInaccessible, including CRUD, FLS, sharing, DML, and use-case tradeoffs. explicitly enforced user-context access. In Summer '26 release notes for API version 67.0, Salesforce signals a major shift: Apex database operations move to user mode by default, classes enforce sharing by default, and triggers remain the important exception because they still run in system mode. That is exactly why teams still need to compare <a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a>, <a href="salesforce-stripinaccessible-method-guide.html"><code>Security.stripInaccessible()</code></a>, and <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>.</p>
           <p>All three are valid security tools. The mistake is treating them as interchangeable. They solve different problems, fail differently, and fit different architecture choices. Some fail immediately when access is missing. Some sanitize data and keep going. Some enforce sharing, and some do not.</p>
           <div class="callout">
             <strong>Updated for Summer '26 / API 67.0 behavior:</strong> Salesforce release notes indicate that Apex database operations default to user mode in API version 67.0, <code>WITH SECURITY_ENFORCED</code> is removed, and Apex triggers still run in system mode. Because Apex behavior is versioned, older classes can still behave differently until upgraded.
@@ -227,19 +230,19 @@
           <h2>What each option actually is</h2>
           <div class="card-grid">
             <div class="card">
-              <h3><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></h3>
+              <h3><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></h3>
               <p>A SOQL clause that checks object- and field-level read access for fields returned by the query. If access is missing, the query throws an exception instead of returning data.</p>
             </div>
             <div class="card">
-              <h3><a href="/articles/salesforce-stripinaccessible-method-guide.html">Security.stripInaccessible()</a></h3>
+              <h3><a href="salesforce-stripinaccessible-method-guide.html">Security.stripInaccessible()</a></h3>
               <p>An Apex method that removes fields the user should not access from queried records, records headed for DML, or deserialized payloads. It is the graceful-degradation option.</p>
             </div>
             <div class="card">
-              <h3><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></h3>
+              <h3><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></h3>
               <p>A modern access mode for SOQL, SOSL, and DML that makes the database operation behave in the user's security context, including sharing, CRUD, and field-level security.</p>
             </div>
           </div>
-          <p>If you want the full standalone deep dives, this comparison pairs well with the site's dedicated guides for <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>, <a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a>, and <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>.</p>
+          <p>If you want the full standalone deep dives, this comparison pairs well with the site's dedicated guides for <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a>, <a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a>, and <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a>.</p>
         </section>
 
         <section id="why-it-matters">
@@ -255,9 +258,9 @@
               <thead>
                 <tr>
                   <th>Feature</th>
-                  <th><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></th>
-                  <th><a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a></th>
-                  <th><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></th>
+                  <th><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></th>
+                  <th><a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a></th>
+                  <th><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a></th>
                 </tr>
               </thead>
               <tbody>
@@ -312,33 +315,33 @@
               </tbody>
             </table>
           </div>
-          <p class="comparison-note">Important nuance: <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is not literally a record-sharing tool. It strips inaccessible fields from records you already queried or are about to write. Also, when root-object CRUD enforcement is enabled and object access is missing, it can still throw an exception. That is why it is more accurate to think of it as <em>sanitize and continue where possible</em>, not <em>never fail</em>. A second nuance is versioning: a class compiled on an older Apex version does not automatically behave like a new API 67.0 class until you actually move it to that version and test the impact.</p>
+          <p class="comparison-note">Important nuance: <a href="salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is not literally a record-sharing tool. It strips inaccessible fields from records you already queried or are about to write. Also, when root-object CRUD enforcement is enabled and object access is missing, it can still throw an exception. That is why it is more accurate to think of it as <em>sanitize and continue where possible</em>, not <em>never fail</em>. A second nuance is versioning: a class compiled on an older Apex version does not automatically behave like a new API 67.0 class until you actually move it to that version and test the impact.</p>
         </section>
 
         <section id="security-enforced">
-          <h2><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> explained</h2>
-          <p><a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> was a major improvement when it arrived because it gave Apex developers a compact way to reject read queries that returned fields the user should not see. If a selected field is not accessible, Salesforce throws a <code>QueryException</code> and no data is returned.</p>
+          <h2><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> explained</h2>
+          <p><a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> was a major improvement when it arrived because it gave Apex developers a compact way to reject read queries that returned fields the user should not see. If a selected field is not accessible, Salesforce throws a <code>QueryException</code> and no data is returned.</p>
           <p>Its main limitation is scope. It is for SOQL reads, not DML. It also does not act as a complete record-security solution by itself because sharing behavior still depends on the surrounding execution context. In Summer '26 release notes for Apex API 67.0, Salesforce goes further and says this clause is removed. That makes it a legacy pattern teams should understand for maintenance, not a strategy to keep expanding.</p>
           <div class="callout">
-            <strong>Good mental model:</strong> <a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is a fail-fast read guardrail, not a full user-context database model.
+            <strong>Good mental model:</strong> <a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is a fail-fast read guardrail, not a full user-context database model.
           </div>
         </section>
 
         <section id="stripinaccessible">
-          <h2><a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> explained</h2>
-          <p><a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>Security.stripInaccessible()</code></a> is the best option when your business requirement is "enforce security, but do not blow up the entire flow for every inaccessible field." It gives you sanitized sObjects that can be safely returned or written with blocked fields removed.</p>
+          <h2><a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> explained</h2>
+          <p><a href="salesforce-stripinaccessible-method-guide.html"><code>Security.stripInaccessible()</code></a> is the best option when your business requirement is "enforce security, but do not blow up the entire flow for every inaccessible field." It gives you sanitized sObjects that can be safely returned or written with blocked fields removed.</p>
           <p>This matters in user-facing pages, service APIs, bulk updates, integration payload processing, and AI-generated service code where the user experience benefits from partial success. It is also one of the cleanest tools for sanitizing deserialized data from an untrusted source before that data touches deeper business logic.</p>
           <div class="callout">
-            <strong>Best use:</strong> choose <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> when graceful degradation is a feature, not a compromise.
+            <strong>Best use:</strong> choose <a href="salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> when graceful degradation is a feature, not a compromise.
           </div>
         </section>
 
         <section id="user-mode">
-          <h2><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> explained</h2>
-          <p><a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is Salesforce's modern direction for secure database operations. It is broader than <a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> because it supports SOQL, SOSL, and DML, and it is stronger because it evaluates the operation in the user's access context rather than only checking selected fields on a query.</p>
+          <h2><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> explained</h2>
+          <p><a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is Salesforce's modern direction for secure database operations. It is broader than <a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> because it supports SOQL, SOSL, and DML, and it is stronger because it evaluates the operation in the user's access context rather than only checking selected fields on a query.</p>
           <p>Salesforce's official secure Apex guidance and Spring '23 developer guidance pointed modern teams here first, and Summer '26 release notes push the model even further by making user mode the default for database operations in API 67.0. That changes the practical question from "should we adopt user mode?" to "which classes are still on older behavior, and where do triggers or other system-mode contexts still need explicit care?"</p>
           <div class="callout">
-            <strong>Best use:</strong> if the action should respect sharing, object permissions, and field permissions exactly as the running user experiences them, start with <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>.
+            <strong>Best use:</strong> if the action should respect sharing, object permissions, and field permissions exactly as the running user experiences them, start with <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>.
           </div>
         </section>
 
@@ -444,7 +447,7 @@
           <h2>Use cases and decision guide</h2>
           <div class="card-grid">
             <div class="card">
-              <h3>Choose <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> when</h3>
+              <h3>Choose <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> when</h3>
               <ul>
                 <li>You are maintaining an older read-only selector that already uses fail-fast query behavior.</li>
                 <li>You want a short-term upgrade from insecure SOQL without redesigning the service yet.</li>
@@ -452,7 +455,7 @@
               </ul>
             </div>
             <div class="card">
-              <h3>Choose <a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> when</h3>
+              <h3>Choose <a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> when</h3>
               <ul>
                 <li>You want to sanitize query results before returning them.</li>
                 <li>You want to clean inbound or deserialized payloads before DML.</li>
@@ -460,7 +463,7 @@
               </ul>
             </div>
             <div class="card">
-              <h3>Choose <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> when</h3>
+              <h3>Choose <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> when</h3>
               <ul>
                 <li>The operation should behave like the running user.</li>
                 <li>You need SOQL, SOSL, and DML covered under one modern security model.</li>
@@ -473,8 +476,8 @@
 
         <section id="admin-developer">
           <h2>Admin and developer perspective</h2>
-          <p>Admins care about whether their permission model stays meaningful after custom Apex is deployed. They usually prefer <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> because it keeps custom behavior closer to what profiles, permission sets, sharing, restriction rules, and field-level security already define. Summer '26 strengthens that alignment further for API 67.0+ classes. They often like <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> for user-facing screens because it lets business users keep working without seeing protected fields.</p>
-          <p>Developers care about readability, maintenance, and security review friction. <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is easier to audit because the security decision sits directly on the operation, even if API 67.0 reduces the need to spell it out everywhere. <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is powerful because it reduces error-handling noise in bulk and integration scenarios. <a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is now mostly a legacy concept developers need for maintenance and migration, not a destination pattern.</p>
+          <p>Admins care about whether their permission model stays meaningful after custom Apex is deployed. They usually prefer <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> because it keeps custom behavior closer to what profiles, permission sets, sharing, restriction rules, and field-level security already define. Summer '26 strengthens that alignment further for API 67.0+ classes. They often like <a href="salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> for user-facing screens because it lets business users keep working without seeing protected fields.</p>
+          <p>Developers care about readability, maintenance, and security review friction. <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a> is easier to audit because the security decision sits directly on the operation, even if API 67.0 reduces the need to spell it out everywhere. <a href="salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is powerful because it reduces error-handling noise in bulk and integration scenarios. <a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is now mostly a legacy concept developers need for maintenance and migration, not a destination pattern.</p>
           <p>From an AppExchange or internal review perspective, the clearest code is usually the safest code. Inline security intent is easier to trust than hidden helper logic, especially when reviewing AI-generated Apex where a secure-looking class may still contain unsafe system-mode reads or writes.</p>
         </section>
 
@@ -483,9 +486,9 @@
           <ul>
             <li><strong>Keep sharing intent explicit on the class.</strong> Even when user mode handles the operation, explicit class-level sharing still improves clarity and avoids accidental ambiguity.</li>
             <li><strong>Prefer API 67.0+ behavior for new classes and review version settings deliberately.</strong> The biggest risk after Summer '26 is assuming every class already behaves like the newest Apex version.</li>
-            <li><strong>Use <a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> explicitly when clarity helps, especially across mixed-version codebases.</strong> Even if the newest version makes user mode the default, explicit intent can still make reviews easier.</li>
-            <li><strong>Use <a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> when graceful degradation is a business requirement.</strong> Do not force a fail-fast model onto experiences that should return safe partial data.</li>
-            <li><strong>Keep <a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> only as a legacy read-path concept.</strong> Do not build new API 67.0+ work around a clause Salesforce says is removed.</li>
+            <li><strong>Use <a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE</a> explicitly when clarity helps, especially across mixed-version codebases.</strong> Even if the newest version makes user mode the default, explicit intent can still make reviews easier.</li>
+            <li><strong>Use <a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible()</a> when graceful degradation is a business requirement.</strong> Do not force a fail-fast model onto experiences that should return safe partial data.</li>
+            <li><strong>Keep <a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a> only as a legacy read-path concept.</strong> Do not build new API 67.0+ work around a clause Salesforce says is removed.</li>
             <li><strong>Remember that triggers still run in system mode.</strong> Summer '26 does not erase the need to think carefully about trigger-side security design.</li>
             <li><strong>Test with restricted users, not just admin users.</strong> Permission-sensitive code often looks correct until you run it under real constraints.</li>
             <li><strong>Review AI-generated Apex for system-mode fallbacks.</strong> Generated code often handles object shape correctly but misses security intent.</li>
@@ -496,8 +499,8 @@
         <section id="limitations">
           <h2>Limitations and common mistakes</h2>
           <p>The biggest common mistake is assuming <code>with sharing</code> solves everything. It does not. Sharing helps with record-level access, but object-level and field-level checks still need explicit enforcement or must be understood through the class's versioned execution behavior.</p>
-          <p>The second mistake is assuming <a href="/articles/salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is just a softer version of <a href="/articles/salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>. It is not. It sanitizes fields on records. It does not automatically turn the entire database operation into a user-context operation that includes sharing enforcement.</p>
-          <p>The third mistake is assuming <a href="/articles/salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is future-proof simply because it is concise. It is concise, but it is also narrower. It does not help with DML, and Summer '26 release notes go further by saying the clause is removed in API 67.0.</p>
+          <p>The second mistake is assuming <a href="salesforce-stripinaccessible-method-guide.html"><code>stripInaccessible()</code></a> is just a softer version of <a href="salesforce-user-mode-apex-guide.html"><code>WITH USER_MODE</code></a>. It is not. It sanitizes fields on records. It does not automatically turn the entire database operation into a user-context operation that includes sharing enforcement.</p>
+          <p>The third mistake is assuming <a href="salesforce-with-security-enforced-guide.html"><code>WITH SECURITY_ENFORCED</code></a> is future-proof simply because it is concise. It is concise, but it is also narrower. It does not help with DML, and Summer '26 release notes go further by saying the clause is removed in API 67.0.</p>
           <p>The fourth mistake is forgetting that triggers still run in system mode. A team can modernize service classes and still leave trigger entry points with older security assumptions if they do not review them separately.</p>
           <p>Finally, no keyword will rescue a confused service boundary. If one method mixes trusted admin behavior, public controller behavior, and integration payload processing, even the right security feature can still be used in the wrong place.</p>
         </section>
@@ -505,22 +508,22 @@
         <section id="recommendation">
           <h2>Recommendation</h2>
           <p>For new Apex classes compiled on <strong>API version 67.0 and later</strong>, treat user-mode database behavior as the new baseline rather than a special opt-in. The real architecture work becomes version management, exception handling, and identifying the places where Summer '26 does <em>not</em> flatten the problem, especially triggers.</p>
-          <p>If the business requirement is graceful degradation or payload sanitization, keep using <strong><a href="/articles/salesforce-stripinaccessible-method-guide.html">Security.stripInaccessible()</a></strong>. If you are maintaining older code, understand <strong><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></strong> well enough to migrate away from it rather than extending it.</p>
+          <p>If the business requirement is graceful degradation or payload sanitization, keep using <strong><a href="salesforce-stripinaccessible-method-guide.html">Security.stripInaccessible()</a></strong>. If you are maintaining older code, understand <strong><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED</a></strong> well enough to migrate away from it rather than extending it.</p>
           <p>The strongest practical recommendation now is: upgrade deliberately, test restricted-user scenarios on the actual Apex version in use, and separate <strong>API 67.0+ classes</strong> from <strong>older-version classes and triggers</strong> when you discuss security behavior with admins, developers, and reviewers.</p>
         </section>
 
 <section class="related-content">
   <h2>Related tools</h2>
   <ul>
-      <li><a href="/tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure Apex examples, SOQL clauses, and review snippets faster.</a></li>
-      <li><a href="/tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect QueryException paths, CRUD/FLS failures, and user-mode execution results in debug logs.</a></li>
+      <li><a href="../tools/apex-soql-formatter.html">Apex and SOQL Formatter - Clean up secure Apex examples, SOQL clauses, and review snippets faster.</a></li>
+      <li><a href="../tools/apex-log-analyzer.html">Salesforce Apex Log Analyzer - Inspect QueryException paths, CRUD/FLS failures, and user-mode execution results in debug logs.</a></li>
   </ul>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
-      <li><a href="/articles/salesforce-stripinaccessible-method-guide.html">stripInaccessible in Apex: CRUD and FLS Guide</a></li>
-      <li><a href="/articles/salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
+      <li><a href="salesforce-user-mode-apex-guide.html">WITH USER_MODE in Apex: SOQL, SOSL, and DML</a></li>
+      <li><a href="salesforce-stripinaccessible-method-guide.html">stripInaccessible in Apex: CRUD and FLS Guide</a></li>
+      <li><a href="salesforce-with-security-enforced-guide.html">WITH SECURITY_ENFORCED in Apex Explained</a></li>
   </ul>
 </section>
 </article>

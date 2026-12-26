@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
 
             <title>LWC vs Aura in Salesforce | Pulsagi</title>
   <meta name="description" content="Many Salesforce teams still ask whether they should build in Lightning Web Components (LWC) or Aura . The short answer is not balanced: for new development " />
@@ -141,13 +141,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -155,14 +156,16 @@
   <!-- End Google Tag Manager (noscript) -->
   <div class="shell">
     <nav class="site-nav" aria-label="Main navigation">
-      <a class="nav-brand" href="/">Pulsagi</a>
-      <ul class="site-nav-list">
-        <li><a href="/">Home</a></li>
-        <li><a href="/#about">About</a></li>
-        <li><a href="/tools/">Tools</a></li>
-        <li><a href="/articles/" aria-current="page">Articles</a></li>
-      </ul>
-    </nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
     <main class="page-shell article-page">
       <section class="article-hero">
@@ -185,7 +188,7 @@
           </div>
         </div>
         <div class="article-hero-media article-hero-media--photo">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80" alt="Whiteboard and laptop used for planning component architecture" loading="eager" width="1400" height="933" />
+          <a href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80" target="_blank" rel="noopener" title="Open full-size image"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80" alt="Whiteboard and laptop used for planning component architecture" loading="eager" width="1400" height="933" /></a>
           <p>Salesforce's current recommendation is straightforward: build new UI in LWC unless you truly need an Aura-only capability, host, or base component.</p>
         </div>
       </section>
@@ -524,14 +527,14 @@ export default class AccountSummary extends LightningElement {
 <section class="related-content">
             <h2>Related tools</h2>
             <ul>
-              <li><a href="/tools/apex-soql-formatter.html">Apex and SOQL Formatter - Format Apex classes and SOQL queries for quicker review and cleanup.</a></li>
+              <li><a href="../tools/apex-soql-formatter.html">Apex and SOQL Formatter - Format Apex classes and SOQL queries for quicker review and cleanup.</a></li>
             </ul>
 
             <h2>Related articles</h2>
             <ul>
-              <li><a href="/articles/graphql-wire-adapter-lwc.html">GraphQL Wire Adapter for LWC</a></li>
-              <li><a href="/articles/salesforce-multi-framework-react.html">React on Salesforce: Multi-Framework Guide</a></li>
-              <li><a href="/articles/graphql-api-overview.html">Salesforce GraphQL API Overview</a></li>
+              <li><a href="graphql-wire-adapter-lwc.html">GraphQL Wire Adapter for LWC</a></li>
+              <li><a href="salesforce-multi-framework-react.html">React on Salesforce: Multi-Framework Guide</a></li>
+              <li><a href="graphql-api-overview.html">Salesforce GraphQL API Overview</a></li>
             </ul>
           </section>
         </article>

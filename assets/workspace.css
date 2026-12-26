@@ -1,0 +1,197 @@
+/* Shared controls and page geometry for the standalone tools. */
+body:is(.workspace-light,.workspace-dark) {
+  font-family: var(--site-font);
+  padding: var(--nav-height) 0 0;
+  margin: 0;
+  --sans: var(--site-font);
+  --radius: 16px;
+  --radius-xl: 20px;
+  --radius-lg: 16px;
+  --shadow: none;
+}
+body :is(h1,h2,h3,h4,.btn,button,.file-label,.select) { font-family: var(--site-font); }
+body :is(h2,h3,h4) { letter-spacing: -.03em; }
+body :is(.layout,.grid,.tool-workspace,.workspace,.hero-grid,.feature-grid) > * { min-width: 0; }
+body :is(.tool-header,.hero) h1 {
+  margin: 0;
+  max-width: 100%;
+  font-weight: 630;
+  font-size: clamp(1.85rem,3.2vw,3rem);
+  letter-spacing: -.048em;
+  line-height: 1.14;
+  text-wrap: balance;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  background: none;
+  color: var(--site-ink);
+  -webkit-text-fill-color: currentColor;
+}
+body :is(.tool-header,.hero) p {
+  color: #b4bfd2;
+  line-height: 1.6;
+  font-size: 1rem;
+  white-space: normal;
+  max-width: 78ch;
+  margin: 12px 0 0;
+  flex: none;
+}
+body :is(.btn,button,.file-label,.select) {
+  font-size: 14px;
+  border-radius: 11px;
+  letter-spacing: -.012em;
+}
+body :is(button.primary,.btn.primary,.btn-primary,#analyzeBtn,.mode-btn.active) {
+  background: var(--site-accent);
+  border-color: transparent;
+  color: #041520;
+  box-shadow: none;
+  font-weight: 650;
+}
+body :is(button.primary,.btn.primary,.btn-primary,#analyzeBtn,.mode-btn.active):hover { background: #9af1ff; color: #041520; }
+body footer { font-family: var(--site-font); font-size: .875rem; }
+body :is(button,input,select,textarea):focus-visible { outline: 2px solid #5294ff; outline-offset: 2px; }
+
+/* Keep editor surfaces dark, with syntax and status colors supplied by each tool. */
+body.workspace-dark {
+  color-scheme: dark;
+  background: var(--site-bg);
+  --bg: var(--site-bg);
+  --panel: #101520;
+  --panel2: #171f2e;
+  --panel-2: var(--panel2);
+  --text: var(--site-ink);
+  --muted: var(--site-muted);
+  --line: #293140;
+  --border: var(--line);
+  --accent: var(--site-accent);
+}
+.workspace-dark > :is(.wrap,.container) {
+  width: min(1450px,94%);
+  margin: auto;
+  padding: clamp(24px,3vw,42px) 0 32px;
+}
+.workspace-dark .hero, .workspace-dark .tool-header {
+  padding: 0;
+  background: none;
+  border: none;
+  margin-bottom: 28px;
+}
+.workspace-dark .tool-header { margin-bottom: 0; }
+.workspace-dark .tool-header h1 { font-size: clamp(1.7rem,2.4vw,2.3rem); }
+.workspace-dark .hero :is(.title,.heroTitle,.hero-title) { display: block; }
+.workspace-dark .hero :is(.badge,.hero-tag,.heroTag,.badgeRow,.badge-row) { display: none; }
+.workspace-dark :is(.card,.pane,.layout > .panel,.tool-guide,.tool-related-articles) {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  box-shadow: none;
+}
+.workspace-dark :is(.card-head,.panelHead,.pane-head,.card-header) {
+  background: #ffffff03;
+  border-color: var(--line);
+}
+.workspace-dark :is(textarea,.tree-view,.json-output,.toolbar-input,.select,.dropzone) {
+  border-color: #303c50;
+  border-radius: 12px;
+  background: #090e17;
+}
+.workspace-dark .tabs { padding-bottom: 14px; }
+.workspace-dark .tab.active {
+  color: var(--site-accent);
+  background: #66e7ff15;
+  border-color: #66e7ff60;
+}
+.workspace-dark .dropzone { color: var(--muted); border-style: dashed; }
+.workspace-dark :is(button.secondary,button:not([class]),.btn:not(.primary),.file-label) {
+  border-color: #303c50;
+  background-color: #182030;
+}
+
+/* Safety checks and the converter use light report surfaces. */
+body.workspace-light {
+  background: #f3f6fb;
+  --ink: #131a29;
+  --muted: #4f6076;
+  --line: #dce3ee;
+  --border: var(--line);
+  --surface: white;
+  --accent: #165d98;
+  --accent-dark: #103c6a;
+}
+.workspace-light > :is(.wrap,.tool-guide,.tool-related-articles) {
+  width: min(var(--site-width),90%);
+  margin-inline: auto;
+}
+.workspace-light > .wrap { padding: 32px 0; }
+.workspace-light .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: clamp(26px,3.3vw,52px);
+  color: var(--site-ink);
+  background: var(--site-bg);
+  border: 0;
+  box-shadow: none;
+}
+.workspace-light .hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0 0 0 37%;
+  width: auto;
+  height: auto;
+  transform: none;
+  z-index: -1;
+  pointer-events: none;
+  border: 0;
+  border-radius: 0;
+  background: url(images/wave.webp) center / cover no-repeat;
+  mask-image: linear-gradient(90deg,transparent 8%,#000 90%);
+  opacity: .7;
+  mix-blend-mode: screen;
+}
+.workspace-light .hero::after { display: none; }
+.workspace-light .hero :is(.hero-content,.hero-copy) {
+  padding: 0;
+  max-width: 760px;
+  align-items: flex-start;
+  text-align: left;
+  margin: 0;
+}
+.workspace-light .hero .eyebrow {
+  border: 0;
+  padding: 0;
+  background: none;
+  font-size: 13px;
+  color: var(--site-accent);
+  margin: 0 0 16px;
+}
+.workspace-light .hero :is(.trust-row,.hero-badges) { color: #b3bfd0; }
+.workspace-light .hero .btn-primary { margin-top: 22px; border-radius: 28px; }
+.workspace-light :is(.workspace-card,.results-card,.section-card,.tool-guide,.tool-related-articles) {
+  border-color: var(--line);
+  border-radius: 18px;
+  background: white;
+  box-shadow: none;
+}
+.workspace-light .banner.neutral { background: #252e41; box-shadow: none; }
+.workspace-light .banner:not(.warning,.neutral) { background: #096055; box-shadow: none; }
+.workspace-light .banner.warning { background: #554394; box-shadow: none; }
+.workspace-light :is(.tool-guide,.tool-related-articles) :is(p,li,dt,dd) { color: var(--muted); }
+.workspace-light .tool-related-articles a { color: var(--accent); }
+.workspace-light .hero .eyebrow svg { color: inherit; }
+.workspace-light .mode-btn:not(.active) { background: #ffffff12; color: white; border-color: #ffffff45; }
+.workspace-light .mode-switch { justify-content: flex-start; }
+
+@media (max-width: 800px) {
+  .workspace-dark > :is(.wrap,.container), .workspace-light > :is(.wrap,.tool-guide,.tool-related-articles) { width: 92%; }
+  .workspace-light > .wrap { padding-top: 18px; }
+  .workspace-light .hero { padding: 24px 20px; }
+  .workspace-light .hero::before { opacity: .24; }
+  .workspace-dark :is(.layout,.grid,.tool-workspace) { grid-template-columns: minmax(0,1fr); }
+  body :is(.hero,.tool-header) p { font-size: .94rem; }
+  body :is(.controls,.toolbar,.input-tools,.tool-actions,.panelHead,.actions) { flex-wrap: wrap; }
+  body :is(.controls,.toolbar,.input-tools,.tool-actions,.panelHead,.actions) > * { max-width: 100%; min-width: 0; }
+}

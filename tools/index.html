@@ -7,9 +7,9 @@
   <meta name="author" content="Shivam Gupta" />
   <meta name="robots" content="index, follow" />
   <meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-  <meta name="theme-color" content="#24313a" />
-  <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
-  
+  <meta name="theme-color" content="#070a11" />
+  <link rel="icon" href="../favicon.svg" sizes="any" type="image/svg+xml" />
+
   <title>Free Browser Tools for JSON, Apex, and Safety | Pulsagi</title>
   <meta name="description" content="Free browser tools for JSON, Apex, and scam checks to inspect data, format code, analyze logs, and review suspicious content quickly with no login or setup." />
   <link rel="canonical" href="https://pulsagi.com/tools/" />
@@ -38,259 +38,116 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pulsagi.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://pulsagi.com/tools/" },
-    { "@type": "ListItem", "position": 3, "name": "Pulsagi Tools", "item": "https://pulsagi.com/tools/" }
+    { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://pulsagi.com/tools/" }
   ]
 }
 </script>
-<style>
-    :root{
-      --bg:#1b242b;--surface:#2b3540;--surface-2:#34404c;--border:#40505d;--text:#f7f2e8;--muted:#b6bfca;--muted-2:#93a0ac;
-      --accent:#76e0c0;--accent-2:#93c5fd;--warm:#f0c98e;--accent-dim:rgba(118,224,192,.12);--shadow:0 18px 42px rgba(0,0,0,.16);
-      --mono:"Courier New",monospace;
-    }
-    *{box-sizing:border-box} html,body{margin:0;padding:0} body{font-family:Georgia,serif;background:
-      radial-gradient(circle at top left, rgba(118,224,192,.12), transparent 24%),
-      radial-gradient(circle at 80% 12%, rgba(240,201,142,.10), transparent 20%),
-      radial-gradient(circle at bottom right, rgba(147,197,253,.12), transparent 28%),
-      linear-gradient(180deg,#1b242b,#232d36 68%,#202931);
-      color:var(--text);min-height:100vh;line-height:1.65}
-    a{color:inherit}
-    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 2rem;background:rgba(27,36,43,.78);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
-    .nav-brand{font-size:1.1rem;font-weight:700;letter-spacing:.05em;color:var(--accent);text-decoration:none}
-    nav ul{list-style:none;display:flex;gap:1.75rem;align-items:center;margin:0;padding:0}
-    nav a{text-decoration:none;color:var(--muted);font-size:.85rem;font-family:var(--mono);transition:color .2s,background .2s,border-color .2s}
-    nav a:hover{color:var(--text)}
-    .nav-pill{background:linear-gradient(180deg,rgba(118,224,192,.14),rgba(118,224,192,.08));color:var(--accent)!important;padding:.35rem .9rem;border-radius:999px;border:1px solid rgba(118,224,192,.22)}
-    .nav-pill:hover{background:rgba(118,224,192,.16)!important}
-    .wrap{max-width:1100px;margin:0 auto;padding:96px 24px 40px}
-    .hero{padding:2rem 0 2.6rem}
-    .eyebrow{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(118,224,192,.24);border-radius:999px;padding:.42rem .9rem;font:700 .72rem var(--mono);letter-spacing:.08em;color:var(--accent);text-transform:uppercase;background:rgba(118,224,192,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
-    h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.03;letter-spacing:-.03em;margin:1.1rem 0 1rem;background:linear-gradient(135deg,#fffdf8 0%,#f2e1c4 32%,#d8e0ea 68%,#9ad0c0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-    .lead{max-width:760px;color:#dbe3eb;font-size:1.04rem}
-    .cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.7rem}
-    .btn{display:inline-block;text-decoration:none;border-radius:10px;padding:.82rem 1.35rem;font:700 .86rem var(--mono);transition:transform .2s,border-color .2s,background .2s}
-    .btn-primary{background:linear-gradient(135deg,var(--accent),#9ee7cf);color:#132018;box-shadow:0 10px 24px rgba(79,209,163,.18)}
-    .btn-secondary{border:1px solid rgba(202,212,223,.16);color:var(--text);background:rgba(255,248,238,.05)}
-    .btn:hover{transform:translateY(-1px)}
-    .section{margin-top:2rem}
-    .section-head{margin-bottom:1.3rem}
-    .section-head h2{font-size:2rem;margin:0 0 .55rem}
-    .section-head p{color:var(--muted);margin:0;max-width:760px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
-    .tool-card{display:block;text-decoration:none;padding:1.55rem;border:1px solid var(--border);border-radius:18px;background:
-      radial-gradient(circle at top right, rgba(118,224,192,.10), transparent 34%),
-      radial-gradient(circle at bottom left, rgba(240,201,142,.08), transparent 36%),
-      linear-gradient(180deg,rgba(48,59,71,.98),rgba(36,45,55,.98));box-shadow:var(--shadow);transition:transform .2s,border-color .2s,box-shadow .2s}
-    .tool-card:hover{transform:translateY(-3px);border-color:rgba(118,224,192,.35);box-shadow:0 22px 44px rgba(0,0,0,.20)}
-    .tool-card-top{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:.95rem}
-    .tool-badge,.tool-status,.mini-tag{font-family:var(--mono)}
-    .tool-badge{font-size:.68rem;letter-spacing:.08em;padding:.24rem .62rem;border-radius:999px;color:var(--accent);background:rgba(118,224,192,.10);border:1px solid rgba(118,224,192,.18)}
-    .tool-status{font-size:.73rem;color:var(--muted)}
-    .tool-card h3{margin:0 0 .5rem;font-size:1.16rem}
-    .tool-card p{margin:0 0 1rem;color:var(--muted)}
-    .meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1rem}
-    .mini-tag{font-size:.67rem;color:var(--muted);background:rgba(255,247,238,.08);padding:.26rem .58rem;border-radius:999px;border:1px solid rgba(202,212,223,.08)}
-    .tool-link{font:700 .78rem var(--mono);color:var(--accent)}
-    .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
-    .note{padding:1.2rem;border:1px solid var(--border);border-radius:16px;background:linear-gradient(180deg,rgba(255,247,238,.07),rgba(255,247,238,.04));box-shadow:0 12px 28px rgba(0,0,0,.10)}
-    .note h3{margin:0 0 .45rem;font-size:1rem}
-    .note p{margin:0;color:var(--muted);font-size:.92rem}
-    footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--muted);font-family:var(--mono);background:rgba(255,247,238,.03)}
-    footer a{color:var(--accent);text-decoration:none}
-    @media (max-width:760px){
-      nav{padding:1rem 1.2rem}
-      nav ul{gap:1rem;flex-wrap:wrap;justify-content:flex-end}
-      .wrap{padding:92px 14px 24px}
-    }
-  </style>
-  <link rel="stylesheet" href="../assets/site-nav.css" />
+
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <link rel="stylesheet" href="../assets/site-nav.css" />
+  <link rel="stylesheet" href="../assets/portal.css" />
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/directory.js"></script>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJXRZSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/" aria-current="page">Tools</a></li>
-    <li><a href="/articles/">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="./" aria-current="page">Tools</a></li>
+      <li><a href="../articles/">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
+  <main>
+    <header class="directory-hero">
+      <h1>Browser tools<span>.</span></h1>
+      <p>Free utilities for JSON, Salesforce, and online safety. No account needed.</p>
+      <label class="search-box"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5"/></svg>
+        <input id="toolSearch" type="search" aria-label="Search tools" placeholder="Search tools…" autocomplete="off" />
+        <kbd>/</kbd>
+      </label>
+    </header>
+    <section class="directory" aria-label="Tools" data-label="tools">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by topic">
+          <button type="button" aria-pressed="true">All</button>
+          <button type="button" aria-pressed="false">JSON</button>
+          <button type="button" aria-pressed="false">Salesforce</button>
+          <button type="button" aria-pressed="false">Safety</button>
+        </div>
+        <span class="count" id="toolCount" aria-live="polite">9 tools</span>
 
-  <main class="wrap">
-    <section class="hero">
-      <div class="eyebrow">Pulsagi Developer Tools</div>
-      <h1>Browser-based tools for developers who want answers quickly.</h1>
-      <p class="lead">Explore free utilities for JSON inspection, JSON to TOON conversion, Apex and SOQL formatting, Salesforce Apex review, scam detection, and other practical browser-based tasks. Every tool has a direct indexable URL and is designed to be useful without login or setup friction.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="/tools/scam-checker.html">Open Scam Checker</a>
-        <a class="btn btn-secondary" href="/tools/phishing-link-checker.html">Check Suspicious Links</a>
-        <a class="btn btn-secondary" href="/tools/fake-job-scam-checker.html">Review Job Messages</a>
-        <a class="btn btn-secondary" href="/tools/upi-scam-checker.html">Check UPI Requests</a>
-        <a class="btn btn-primary" href="/tools/json-viewer.html">Open JSON Viewer</a>
-        <a class="btn btn-primary" href="/tools/json-to-toon-converter.html">Open JSON to TOON</a>
-        <a class="btn btn-primary" href="/tools/apex-soql-formatter.html">Open Apex Formatter</a>
-        <a class="btn btn-primary" href="/tools/salesforce-governor-limit-analyzer.html">Open Apex Analyzer</a>
-        <a class="btn btn-primary" href="/tools/apex-log-analyzer.html">Open Log Analyzer</a>
       </div>
-    </section>
-
-    <section class="section" aria-labelledby="tool-directory-title">
-      <div class="section-head">
-        <h2 id="tool-directory-title">Tool directory</h2>
-        <p>Free browser-based utilities for scam checks, JSON inspection, prompt compression, Apex review, debug log analysis, and practical day-to-day developer workflows.</p>
-      </div>
-      <div class="grid">
-        <a class="tool-card" href="/tools/scam-checker.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">SAFETY</span>
-            <span class="tool-status">Available now</span>
-          </div>
+      <div class="tools" id="toolGrid">
+        <a class="tool-card cyan" href="json-viewer.html" data-category="JSON">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a3 3 0 0 1-3 3 3 3 0 0 1 3 3v4a2 2 0 0 0 2 2h1 M16 3h1a2 2 0 0 1 2 2v4a3 3 0 0 0 3 3 3 3 0 0 0-3 3v4a2 2 0 0 1-2 2h-1"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>JSON Viewer</h3>
+          <p>Format, search, and visualize JSON in a tree or flow diagram.</p>
+        </a>
+        <a class="tool-card purple" href="scam-checker.html" data-category="Safety">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2 6 3 9 3.5V11q0 7-9 11-9-4-9-11V5.5C6 5 9 4 12 2ZM8.5 11.5l2.5 2.5 5-5"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
           <h3>Scam Checker</h3>
-          <p>Check suspicious messages, fake jobs, phishing links, and UPI payment requests with OCR upload, domain checks, and shareable reports.</p>
-          <div class="meta-row">
-            <span class="mini-tag">OCR upload</span>
-            <span class="mini-tag">Domain reputation</span>
-            <span class="mini-tag">Share links</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
+          <p>Check suspicious messages, payment requests, and links.</p>
         </a>
-
-        <a class="tool-card" href="/tools/phishing-link-checker.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">SAFETY</span>
-            <span class="tool-status">Focused workflow</span>
-          </div>
+        <a class="tool-card mint" href="apex-soql-formatter.html" data-category="Salesforce">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Apex &amp; SOQL Formatter</h3>
+          <p>Clean up Apex code and SOQL queries with consistent formatting.</p>
+        </a>
+        <a class="tool-card orange" href="salesforce-governor-limit-analyzer.html" data-category="Salesforce">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18 M8 16v-5m5 5V5m5 11V8"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Governor Limit Analyzer</h3>
+          <p>Find potential Salesforce governor limit issues in Apex code.</p>
+        </a>
+        <a class="tool-card blue" href="json-to-toon-converter.html" data-category="JSON">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17l-4-4m5 14H4l4 4"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>JSON to TOON</h3>
+          <p>Convert JSON to compact TOON for AI prompts and back again.</p>
+        </a>
+        <a class="tool-card pink" href="apex-log-analyzer.html" data-category="Salesforce">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 5h6"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          <h3>Apex Log Analyzer</h3>
+          <p>Trace exceptions, repeated queries, and resource usage in Salesforce debug logs.</p>
+        </a>
+        <a class="tool-card mint" href="phishing-link-checker.html" data-category="Safety">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8l3-3a5 5 0 0 1 7 7l-3 3M8 9l-3 3a5 5 0 0 0 7 7l3-3M8 16l8-8"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
           <h3>Phishing Link Checker</h3>
-          <p>Review suspicious URLs, login pages, redirect patterns, and impersonation signals with a focused browser-based phishing check.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Suspicious URLs</span>
-            <span class="mini-tag">Phishing</span>
-            <span class="mini-tag">Impersonation</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
+          <p>Inspect suspicious URLs for signs of phishing and impersonation.</p>
         </a>
-
-        <a class="tool-card" href="/tools/fake-job-scam-checker.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">SAFETY</span>
-            <span class="tool-status">Focused workflow</span>
-          </div>
+        <a class="tool-card orange" href="fake-job-scam-checker.html" data-category="Safety">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v14H2zM8 7V3h8v4M2 12q10 4 20 0M12 12v3"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
           <h3>Fake Job Scam Checker</h3>
-          <p>Check recruiter messages, payment requests, and document traps before you reply, pay, or share personal information.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Recruiter messages</span>
-            <span class="mini-tag">Fake jobs</span>
-            <span class="mini-tag">Identity safety</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
+          <p>Review job offers for payment traps and suspicious requests for documents.</p>
         </a>
-
-        <a class="tool-card" href="/tools/upi-scam-checker.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">SAFETY</span>
-            <span class="tool-status">Focused workflow</span>
-          </div>
+        <a class="tool-card purple" href="upi-scam-checker.html" data-category="Safety">
+          <span class="tile"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 9h20M6 15h4"/></svg></span>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
           <h3>UPI Scam Checker</h3>
-          <p>Review collect requests, QR payment traps, refund claims, and payment-pressure patterns before approving a UPI request.</p>
-          <div class="meta-row">
-            <span class="mini-tag">UPI requests</span>
-            <span class="mini-tag">QR scams</span>
-            <span class="mini-tag">Payment fraud</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
-        </a>
-
-        <a class="tool-card" href="/tools/json-viewer.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">JSON</span>
-            <span class="tool-status">Available now</span>
-          </div>
-          <h3>JSON Viewer and Flow Visualizer</h3>
-          <p>Format, inspect, search, analyze, and visualize JSON for APIs, configuration files, arrays, logs, and Salesforce Flow exports.</p>
-          <div class="meta-row">
-            <span class="mini-tag">JSON formatter</span>
-            <span class="mini-tag">Tree search</span>
-            <span class="mini-tag">SVG export</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
-        </a>
-
-        <a class="tool-card" href="/tools/json-to-toon-converter.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">PROMPT</span>
-            <span class="tool-status">Available now</span>
-          </div>
-          <h3>JSON to TOON Converter</h3>
-          <p>Convert repeated JSON structures into a compact Token-Oriented Object Notation format, use it as a JSON compressor for prompt token reduction, and reverse TOON back into JSON.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Token reduction</span>
-            <span class="mini-tag">TOON syntax</span>
-            <span class="mini-tag">Round trip</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
-        </a>
-
-        <a class="tool-card" href="/tools/apex-soql-formatter.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">FORMAT</span>
-            <span class="tool-status">Available now</span>
-          </div>
-          <h3>Apex and SOQL Formatter</h3>
-          <p>Format Apex classes, triggers, anonymous Apex, and SOQL queries with syntax highlighting, file upload support, and browser-based output.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Apex formatter</span>
-            <span class="mini-tag">SOQL formatter</span>
-            <span class="mini-tag">Syntax highlight</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
-        </a>
-
-        <a class="tool-card" href="/tools/salesforce-governor-limit-analyzer.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">APEX</span>
-            <span class="tool-status">Available now</span>
-          </div>
-          <h3>Salesforce Governor Limit Analyzer</h3>
-          <p>Review Apex classes and triggers for loop-heavy SOQL, DML-in-loop issues, bulkification gaps, callout context, and async execution hints.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Salesforce</span>
-            <span class="mini-tag">Apex static review</span>
-            <span class="mini-tag">Risk scoring</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
-        </a>
-
-        <a class="tool-card" href="/tools/apex-log-analyzer.html">
-          <div class="tool-card-top">
-            <span class="tool-badge">LOGS</span>
-            <span class="tool-status">Available now</span>
-          </div>
-          <h3>Salesforce Apex Log Analyzer</h3>
-          <p>Parse Salesforce debug logs for exceptions, governor usage, repeated hotspots, raw-line search, and likely root-cause clues directly in the browser.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Debug logs</span>
-            <span class="mini-tag">Governor usage</span>
-            <span class="mini-tag">Timeline view</span>
-          </div>
-          <div class="tool-link">Launch tool -&gt;</div>
+          <p>Check payment requests, QR codes, and refund messages for warning signs.</p>
         </a>
       </div>
+      <p id="noResults" hidden>No matching tools. <button type="button">Clear filters</button></p>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></p>
+  <footer class="site-footer">
+    <span>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></span>
+    <div><a href="./">Tools</a><a href="../articles/">Articles</a><a href="../#privacy">Privacy</a><a href="../articles/feed.xml">RSS feed</a></div>
   </footer>
 </body>
 </html>
-
-

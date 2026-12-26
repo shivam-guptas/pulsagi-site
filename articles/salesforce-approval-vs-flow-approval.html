@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>Salesforce Approval Process vs Flow Approval | Pulsagi</title>
   <meta name="description" content="Salesforce now offers two very different ways to handle approvals. The classic Approval Process is still the fastest option for simple, record-centric" />
@@ -144,13 +144,14 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -158,14 +159,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
   <main class="page-shell article-page">
     <section class="article-hero">
@@ -187,7 +190,7 @@
         </div>
       </div>
       <div class="article-hero-media">
-        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80" alt="Salesforce approval architecture and workflow design" loading="eager"  width="1400"  height="933" />
+        <a href="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80" target="_blank" rel="noopener" title="Open full-size image"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80" alt="Salesforce approval architecture and workflow design" loading="eager"  width="1400"  height="933" /></a>
         <p>This article compares the old and new approval models through an enterprise lens: setup effort, routing flexibility, audit history, reporting, maintainability, and real-world workflow fit.</p>
       </div>
     </section>
@@ -571,9 +574,9 @@ Disbursement / Fulfillment</code></pre>
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/devops-center-guide.html">DevOps Center in Salesforce</a></li>
-      <li><a href="/articles/dynamic-forms-guide.html">Dynamic Forms in Salesforce</a></li>
-      <li><a href="/articles/permission-set-groups-guide.html">Permission Set Groups in Salesforce</a></li>
+      <li><a href="devops-center-guide.html">DevOps Center in Salesforce</a></li>
+      <li><a href="dynamic-forms-guide.html">Dynamic Forms in Salesforce</a></li>
+      <li><a href="permission-set-groups-guide.html">Permission Set Groups in Salesforce</a></li>
   </ul>
 </section>
 </article>

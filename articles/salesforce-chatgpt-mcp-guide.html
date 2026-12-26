@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" sizes="any" />
+  <link rel="icon" href="../favicon.svg" sizes="any" />
   
             <title>Connect Salesforce to ChatGPT with MCP | Pulsagi</title>
   <meta name="description" content="Connect ChatGPT to Salesforce with Hosted MCP Servers, OAuth, and governed per-user access for queries, summaries, prompt templates, and safe updates." />
@@ -106,7 +106,7 @@
   <link rel="stylesheet" href="assets/article-site.css" />
   <link rel="stylesheet" href="assets/article-mobile-first.css" />
   <link rel="stylesheet" href="assets/guide.css" />
-  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20260420-reader5" />
+  <link rel="stylesheet" href="assets/article-pulsagi-overrides.css?v=20261226" />
   <link rel="stylesheet" href="../assets/site-nav.css" />
   <style>
     .hero-infographic {
@@ -156,6 +156,7 @@
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <script defer src="../assets/site.js"></script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -163,14 +164,16 @@
   <!-- End Google Tag Manager (noscript) -->
 <div class="shell">
     <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
 
     <main class="page-shell article-page">
       <section class="article-hero">
@@ -181,8 +184,8 @@
           <div class="reading-meta"><span>10 min read</span><span>Published April 24, 2026</span><span>By Shivam Gupta</span></div>
           <div class="author-block"><img class="author-avatar" src="assets/shivam.jpg" alt="Shivam Gupta" width="64" height="64"  loading="lazy" /><div class="author-copy"><strong>Shivam Gupta</strong><span>Salesforce Architect and founder at <a href="https://pulsagi.com" rel="noopener" target="_blank">pulsagi.com</a></span></div></div>
         </div>
-        <div class="hero-infographic">
-          <img src="assets/images/salesforce/salesforce-chatgpt-mcp-hero.png" alt="Diagram showing Salesforce connecting to ChatGPT through a Hosted MCP Server with OAuth and secure MCP access" loading="eager"  width="1536"  height="1024" />
+        <div class="article-hero-media">
+          <a href="assets/images/salesforce/salesforce-chatgpt-mcp-hero.png" target="_blank" rel="noopener" title="Open full-size image"><img src="assets/images/salesforce/salesforce-chatgpt-mcp-hero.png" alt="Diagram showing Salesforce connecting to ChatGPT through a Hosted MCP Server with OAuth and secure MCP access" loading="eager"  width="1536"  height="1024" /></a>
           <p>Salesforce data and actions flow to ChatGPT through a Hosted MCP Server, OAuth, and a governed MCP connection.</p>
         </div>
       </section>
@@ -260,7 +263,7 @@
               <li>Toggle on only the servers your team needs.</li>
               <li>Wait up to two minutes for activation to propagate before testing the connection.</li>
             </ol>
-            <p>For a custom MCP server, the Details tab shows the API name, description, server URL, status, tool count, and <a href="/tools/json-to-toon-converter.html">prompt</a> count. Copy the server URL because you will paste it into ChatGPT later.</p>
+            <p>For a custom MCP server, the Details tab shows the API name, description, server URL, status, tool count, and <a href="../tools/json-to-toon-converter.html">prompt</a> count. Copy the server URL because you will paste it into ChatGPT later.</p>
             <figure class="article-figure">
               <img src="assets/images/salesforce/salesforce-chatgpt-mcp-server-details.png" alt="Salesforce Setup showing an active custom MCP server named ShivamTestMCP with server URL and creation details" loading="lazy" decoding="async"  width="967"  height="594" />
               <figcaption><strong>Custom MCP Server Details:</strong> the Details panel shows the API name, description, active status, server URL, and creation metadata. The Authentication Details section contains the URL used by ChatGPT.</figcaption>
@@ -433,9 +436,9 @@
 
   <h2>Related articles</h2>
   <ul>
-      <li><a href="/articles/salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
-      <li><a href="/articles/salesforce-headless-360-guide.html">Salesforce Headless 360: Practical Setup Guide</a></li>
-      <li><a href="/articles/named-credentials-and-external-credentials.html">Named Credentials and External Credentials in Salesforce</a></li>
+      <li><a href="salesforce-hosted-mcp-servers-guide.html">Salesforce Hosted MCP Servers GA Guide</a></li>
+      <li><a href="salesforce-headless-360-guide.html">Salesforce Headless 360: Practical Setup Guide</a></li>
+      <li><a href="named-credentials-and-external-credentials.html">Named Credentials and External Credentials in Salesforce</a></li>
   </ul>
 </section>
 </article>

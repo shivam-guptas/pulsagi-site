@@ -7,9 +7,9 @@
   <meta name="author" content="Shivam Gupta" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
   <meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-  <meta name="theme-color" content="#24313a" />
-  <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
-  
+  <meta name="theme-color" content="#070a11" />
+  <link rel="icon" href="../favicon.svg" sizes="any" type="image/svg+xml" />
+
   <title>AI and Salesforce Articles for Modern Builders | Pulsagi</title>
   <meta name="description" content="AI and Salesforce articles for modern builders covering Agentforce, Apex, integrations, secure delivery, and guides for teams shipping better software." />
   <link rel="canonical" href="https://pulsagi.com/articles/" />
@@ -41,1059 +41,523 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pulsagi.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://pulsagi.com/articles/" },
-    { "@type": "ListItem", "position": 3, "name": "Pulsagi Articles", "item": "https://pulsagi.com/articles/" }
+    { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://pulsagi.com/articles/" }
   ]
 }
 </script>
-<style>
-    :root{--bg:#1b242b;--surface:#2b3540;--surface-2:#34404c;--border:#40505d;--text:#f7f2e8;--muted:#b6bfca;--muted-2:#93a0ac;--accent:#76e0c0;--accent-2:#93c5fd;--warm:#f0c98e;--accent-dim:rgba(118,224,192,.12);--shadow:0 18px 42px rgba(0,0,0,.16);--mono:"Courier New",monospace}
-    *{box-sizing:border-box} html,body{margin:0;padding:0} body{font-family:Georgia,serif;background:radial-gradient(circle at top left,rgba(118,224,192,.12),transparent 24%),radial-gradient(circle at 80% 12%,rgba(240,201,142,.10),transparent 20%),radial-gradient(circle at bottom right,rgba(147,197,253,.12),transparent 28%),linear-gradient(180deg,#1b242b,#232d36 68%,#202931);color:var(--text);min-height:100vh;line-height:1.65} a{color:inherit}
-    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 2rem;background:rgba(27,36,43,.78);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
-    .nav-brand{font-size:1.1rem;font-weight:700;letter-spacing:.05em;color:var(--accent);text-decoration:none} nav ul{list-style:none;display:flex;gap:1.75rem;align-items:center;margin:0;padding:0} nav a{text-decoration:none;color:var(--muted);font-size:.85rem;font-family:var(--mono);transition:color .2s,background .2s,border-color .2s} nav a:hover{color:var(--text)} .nav-pill{background:linear-gradient(180deg,rgba(118,224,192,.14),rgba(118,224,192,.08));color:var(--accent)!important;padding:.35rem .9rem;border-radius:999px;border:1px solid rgba(118,224,192,.22)} .nav-pill:hover{background:rgba(118,224,192,.16)!important}
-    .wrap{max-width:1100px;margin:0 auto;padding:96px 24px 40px}.hero{padding:2rem 0 2.6rem}.eyebrow{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(118,224,192,.24);border-radius:999px;padding:.42rem .9rem;font:700 .72rem var(--mono);letter-spacing:.08em;color:var(--accent);text-transform:uppercase;background:rgba(118,224,192,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)} h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.03;letter-spacing:-.03em;margin:1.1rem 0 1rem;background:linear-gradient(135deg,#fffdf8 0%,#f2e1c4 32%,#d8e0ea 68%,#9ad0c0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.lead{max-width:790px;color:#dbe3eb;font-size:1.04rem}.cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.7rem}.btn{display:inline-block;text-decoration:none;border-radius:10px;padding:.82rem 1.35rem;font:700 .86rem var(--mono);transition:transform .2s,border-color .2s,background .2s}.btn-primary{background:linear-gradient(135deg,var(--accent),#9ee7cf);color:#132018;box-shadow:0 10px 24px rgba(79,209,163,.18)}.btn-secondary{border:1px solid rgba(202,212,223,.16);color:var(--text);background:rgba(255,248,238,.05)}.btn:hover{transform:translateY(-1px)}
-    .section{margin-top:2rem}.section-head{margin-bottom:1.3rem}.section-head h2{font-size:2rem;margin:0 0 .55rem}.section-head p{color:var(--muted);margin:0;max-width:760px}.article-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 1.3rem}.search-box{position:relative;flex:1 1 340px;max-width:560px}.search-box span{position:absolute;left:1rem;top:50%;transform:translateY(-50%);font:700 .72rem var(--mono);letter-spacing:.08em;color:var(--accent);text-transform:uppercase}.search-box input{width:100%;min-height:48px;border:1px solid rgba(202,212,223,.16);border-radius:8px;background:rgba(255,248,238,.06);color:var(--text);padding:.8rem 1rem .8rem 5.4rem;font:1rem Georgia,serif;outline:none}.search-box input:focus{border-color:rgba(118,224,192,.44);box-shadow:0 0 0 3px rgba(118,224,192,.1)}.article-count{font:700 .78rem var(--mono);color:var(--muted);letter-spacing:.04em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}.tool-card{display:block;text-decoration:none;padding:1.55rem;border:1px solid var(--border);border-radius:8px;background:radial-gradient(circle at top right,rgba(118,224,192,.10),transparent 34%),radial-gradient(circle at bottom left,rgba(240,201,142,.08),transparent 36%),linear-gradient(180deg,rgba(48,59,71,.98),rgba(36,45,55,.98));box-shadow:var(--shadow);transition:transform .2s,border-color .2s,box-shadow .2s}.tool-card:hover{transform:translateY(-3px);border-color:rgba(118,224,192,.35);box-shadow:0 22px 44px rgba(0,0,0,.20)}.tool-card[hidden]{display:none}.tool-card-top{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:.95rem}.tool-badge,.tool-status,.mini-tag{font-family:var(--mono)}.tool-badge{font-size:.68rem;letter-spacing:.08em;padding:.24rem .62rem;border-radius:999px;color:var(--accent);background:rgba(118,224,192,.10);border:1px solid rgba(118,224,192,.18);text-transform:uppercase}.tool-status{font-size:.73rem;color:var(--muted);white-space:nowrap}.tool-card h3{margin:0 0 .5rem;font-size:1.16rem}.tool-card p{margin:0 0 1rem;color:var(--muted)}.meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1rem}.mini-tag{font-size:.67rem;color:var(--muted);background:rgba(255,247,238,.08);padding:.26rem .58rem;border-radius:999px;border:1px solid rgba(202,212,223,.08)}.tool-link{font:700 .78rem var(--mono);color:var(--accent)}.no-results{padding:1.4rem;border:1px solid var(--border);border-radius:8px;background:rgba(255,247,238,.05);color:var(--muted)} footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--muted);font-family:var(--mono);background:rgba(255,247,238,.03)} footer a{color:var(--accent);text-decoration:none}
-    @media (max-width:760px){nav{padding:1rem 1.2rem}nav ul{gap:1rem;flex-wrap:wrap;justify-content:flex-end}.wrap{padding:108px 14px 24px}.article-toolbar{align-items:stretch}.search-box{max-width:none}.tool-card-top{align-items:flex-start}.tool-status{white-space:normal}}
-  </style>
-  <style>
-    :root {
-      --reader-surface: #fffdf8;
-      --reader-surface-2: #f7f3eb;
-      --reader-border: #d8ccbb;
-      --reader-text: #16212a;
-      --reader-muted: #4a5864;
-      --reader-soft: #657381;
-    }
 
-    .wrap {
-      width: min(1120px, 100%);
-      padding: 128px 16px 40px;
-    }
 
-    body {
-      overflow-x: hidden;
-    }
-
-    nav {
-      flex-direction: column;
-      gap: 0.72rem;
-      padding: 1rem 1.25rem;
-    }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      width: 100%;
-      gap: 0.35rem 0.8rem;
-      justify-content: center;
-    }
-
-    nav a {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 32px;
-      min-width: 0;
-      padding: 0 0.1rem;
-      line-height: 1;
-    }
-
-    .nav-pill {
-      padding: 0.36rem 0.6rem;
-    }
-
-    .hero {
-      padding: 2.35rem 0 2rem;
-    }
-
-    .lead {
-      max-width: 760px;
-      line-height: 1.75;
-    }
-
-    .section {
-      padding: 1.25rem 0 2.5rem;
-    }
-
-    .article-toolbar {
-      align-items: stretch;
-      padding: 1rem;
-      border: 1px solid rgba(216, 204, 187, 0.18);
-      border-radius: 8px;
-      background: rgba(255, 253, 248, 0.06);
-    }
-
-    .search-box {
-      flex: 1 1 100%;
-      max-width: none;
-    }
-
-    .search-box input {
-      border-color: var(--reader-border);
-      color: var(--reader-text);
-      background: var(--reader-surface);
-      box-shadow: 0 10px 28px rgba(8, 13, 18, 0.08);
-    }
-
-    .search-box span {
-      color: #0f766e;
-      font-weight: 700;
-    }
-
-    .search-box input::placeholder {
-      color: #7a8792;
-    }
-
-    .article-count {
-      align-self: center;
-      color: #dbe3eb;
-    }
-
-    .grid {
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .tool-card {
-      display: flex;
-      flex-direction: column;
-      min-height: 100%;
-      padding: 1.25rem;
-      border-color: var(--reader-border);
-      color: var(--reader-text);
-      background:
-        radial-gradient(circle at top right, rgba(118, 224, 192, 0.12), transparent 34%),
-        linear-gradient(180deg, var(--reader-surface), var(--reader-surface-2));
-      box-shadow: 0 16px 38px rgba(8, 13, 18, 0.14);
-    }
-
-    .tool-card:hover {
-      border-color: rgba(15, 118, 110, 0.42);
-      box-shadow: 0 20px 44px rgba(8, 13, 18, 0.18);
-    }
-
-    .tool-card-top {
-      align-items: flex-start;
-    }
-
-    .tool-badge {
-      color: #0f766e;
-      border-color: rgba(15, 118, 110, 0.18);
-      background: #e7f8f3;
-    }
-
-    .tool-status {
-      color: var(--reader-soft);
-    }
-
-    .tool-card h3 {
-      color: var(--reader-text);
-      font-size: 1.22rem;
-      line-height: 1.32;
-    }
-
-    .tool-card p {
-      color: var(--reader-muted);
-      line-height: 1.7;
-    }
-
-    .meta-row {
-      margin-top: auto;
-    }
-
-    .mini-tag {
-      color: var(--reader-muted);
-      border-color: rgba(15, 118, 110, 0.12);
-      background: rgba(15, 118, 110, 0.08);
-    }
-
-    .tool-link {
-      color: #0f766e;
-    }
-
-    .no-results {
-      border-color: var(--reader-border);
-      color: var(--reader-muted);
-      background: var(--reader-surface);
-    }
-
-    @media (min-width: 700px) {
-      nav {
-        flex-direction: row;
-        padding: 1.1rem 2rem;
-      }
-
-      nav ul {
-        display: flex;
-        width: auto;
-        gap: 1.75rem;
-      }
-
-      nav a {
-        min-height: auto;
-        padding: 0;
-      }
-
-      .nav-pill {
-        padding: .35rem .9rem;
-      }
-
-      .wrap {
-        padding: 96px 24px 40px;
-      }
-
-      .article-toolbar {
-        align-items: center;
-      }
-
-      .search-box {
-        flex: 1 1 420px;
-      }
-
-      .grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1.2rem;
-      }
-
-      .tool-card {
-        padding: 1.45rem;
-      }
-    }
-
-    @media (min-width: 1040px) {
-      .grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-  </style>
-  <link rel="stylesheet" href="../assets/site-nav.css" />
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJXRZSV');</script>
   <!-- End Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S55MNPYJF8');</script>
+  <link rel="stylesheet" href="../assets/site-nav.css" />
+  <link rel="stylesheet" href="../assets/portal.css" />
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/directory.js"></script>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJXRZSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
   <nav class="site-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="/">Pulsagi</a>
-  <ul class="site-nav-list">
-    <li><a href="/">Home</a></li>
-    <li><a href="/#about">About</a></li>
-    <li><a href="/tools/">Tools</a></li>
-    <li><a href="/articles/" aria-current="page">Articles</a></li>
-  </ul>
-</nav>
-
-  <main class="wrap">
-    <section class="hero">
-      <div class="eyebrow">Pulsagi Articles</div>
-      <h1>Practical articles for AI builders and Salesforce architects.</h1>
-      <p class="lead">Browse the full Pulsagi article library, now migrated from the older Shivam site. Newer articles appear first, and search filters titles, summaries, categories, topics, and dates instantly.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="/tools/">Browse Tools</a>
-        <a class="btn btn-secondary" href="/articles/feed.xml">Subscribe Feed</a>
-        <a class="btn btn-secondary" href="/">Back to Home</a>
+    <a class="nav-brand" href="../">Pulsagi</a>
+    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
+    <ul class="site-nav-list" id="site-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../tools/">Tools</a></li>
+      <li><a href="./" aria-current="page">Articles</a></li>
+      <li><a href="../#privacy">Privacy</a></li>
+    </ul>
+    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
+  </nav>
+  <main>
+    <header class="directory-hero">
+      <h1>Articles<span>.</span></h1>
+      <p>Guides and perspectives on AI, Salesforce, and software development.</p>
+      <label class="search-box"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5"/></svg>
+        <input id="articleSearch" type="search" aria-label="Search articles" placeholder="Search articles…" autocomplete="off" />
+        <kbd>/</kbd>
+      </label>
+    </header>
+    <section class="directory" aria-label="Articles" data-label="articles">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by topic">
+          <button type="button" aria-pressed="true">All</button>
+          <button type="button" aria-pressed="false">AI</button>
+          <button type="button" aria-pressed="false">Salesforce</button>
+          <button type="button" aria-pressed="false">Enterprise Guide</button>
+          <button type="button" aria-pressed="false">Software</button>
+        </div>
+        <span class="count" id="articleCount" aria-live="polite">57 articles</span>
+        <a href="feed.xml" class="feed"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9M6 19a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg> RSS</a>
       </div>
-    </section>
-
-    <section class="section" aria-labelledby="article-directory-title">
-      <div class="section-head">
-        <h2 id="article-directory-title">Article directory</h2>
-        <p>57 canonical articles sorted newest first across AI engineering, machine learning, Salesforce, and enterprise delivery guides.</p>
-      </div>
-      <div class="article-toolbar" role="search">
-        <label class="search-box" for="articleSearch"><span>Search</span><input id="articleSearch" type="search" autocomplete="off" placeholder="Search machine learning, neural networks, NLP, Salesforce MCP..." /></label>
-        <div class="article-count" id="articleCount">57 articles</div>
-      </div>
-      <div class="grid" id="articleGrid">
-        <a class="tool-card article-card" href="is-this-another-y2k-opportunity-for-indian-it.html" data-search="Is This Another Y2K Opportunity for Indian IT? Post-quantum cryptography could create a Y2K-style opportunity for Indian IT. Learn about PQC migration, RBI Q-SAFE findings, partner readiness, vendor dependencies, enterprise testing, and the market opportunity. Technology Enterprise Migration December 26, 2026 post-quantum cryptography Indian IT Y2K quantum migration PQC">
-          <div class="tool-card-top">
-            <span class="tool-badge">AI</span>
-            <span class="tool-status">Dec 26, 2026</span>
+      <div class="stories" id="articleGrid">
+        <a class="article-card" href="is-this-another-y2k-opportunity-for-indian-it.html" data-category="AI" data-search="Is This Another Y2K Opportunity for Indian IT? Post-quantum cryptography could create a Y2K-style opportunity for Indian IT. Learn about PQC migration, RBI Q-SAFE findings, partner readiness, vendor dependencies, enterprise testing, and the market opportunity. Technology Enterprise Migration December 26, 2026 post-quantum cryptography Indian IT Y2K quantum migration PQC">
+          <img src="../assets/images/quantum.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>AI</span> Dec 26, 2026 &middot; 13 min read</div>
+            <h3>Is This Another Y2K Opportunity for Indian IT?</h3>
+            <p>Post-quantum cryptography could bring Indian IT years of work. Explore the Y2K comparison, partner dependencies, migration evidence, and where durable enterprise value may emerge.</p>
           </div>
-          <h3>Is This Another Y2K Opportunity for Indian IT?</h3>
-          <p>Post-quantum cryptography could bring Indian IT years of work. Explore the Y2K comparison, partner dependencies, migration evidence, and where durable enterprise value may emerge.</p>
-          <div class="meta-row">
-            <span class="mini-tag">Enterprise Migration</span>
-            <span class="mini-tag">13 min read</span>
-          </div>
-          <div class="tool-link">Read article -&gt;</div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
-        <a class="tool-card article-card" href="salesforce-headless-360-security-risks.html" data-search="Salesforce Headless 360 Security Risks and Controls A practical Salesforce Headless 360 security guide covering MCP tools, external client apps, token risks, prompt leakage, traceability, secure architecture patterns, admin controls, developer controls, and rollout governance. Salesforce Agentic Enterprise - Security May 19, 2026 Salesforce MCP security secure AI agents token security Headless 360 security risks and controls">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">May 19, 2026</span>
-                  </div>
-                  <h3>Salesforce Headless 360 Security Risks and Controls</h3>
-                  <p>A practical security guide to Salesforce Headless 360, including MCP risks, token hygiene, traceability, safer tool design, and rollout controls.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Agentic Enterprise - Security</span>
-                    <span class="mini-tag">15 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-summer-26-release-key-features.html" data-search="Salesforce Summer '26 Release: Key Features That Matter A practical guide to Salesforce Summer '26 release key features for product owners, admins, architects, and developers, including Agentforce, Tableau MCP, Flow improvements, LWC updates, permissions, use cases, rollout advice, and release readiness. Salesforce Release - Summer '26 May 18, 2026 Salesforce Summer 2026 release notes key features Flow admin developer">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">May 18, 2026</span>
-                  </div>
-                  <h3>Salesforce Summer '26 Release: Key Features That Matter</h3>
-                  <p>A practical guide to the Salesforce Summer '26 release, including the features that matter most for admins, architects, product owners, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Release - Summer '26</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="agentic-ai-tools-next-wave.html" data-search="Agentic AI Tools: The Next Wave of Work Automation A practical guide to agentic AI tools, including Microsoft 365 Copilot, Adobe agentic AI, Salesforce Agentforce, and GitHub Copilot coding agent, with what agentic AI is, why it matters, key features, use cases, limitations, and rollout advice for admins and developers. AI AI Productivity - Agentic AI May 4, 2026 agentic AI tools AI agents for work tools that act not just respond">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">May 4, 2026</span>
-                  </div>
-                  <h3>Agentic AI Tools: The Next Wave of Work Automation</h3>
-                  <p>A practical guide to agentic AI tools, including Copilot, Adobe, Agentforce, and GitHub Copilot, with use cases, risks, and rollout advice.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Productivity - Agentic AI</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="generative-ai-adoption-statistics-2026-guide.html" data-search="Generative AI Adoption Statistics 2026: Global Usage Crosses 50% A practical guide to generative AI adoption statistics in 2026, including why global usage crossed 50% so quickly, where value appears, key features, use cases, governance risks, and rollout advice for admins and developers. AI AI Strategy - Adoption Trends May 4, 2026 generative AI adoption rate global generative AI usage enterprise AI adoption gen AI trends">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">May 4, 2026</span>
-                  </div>
-                  <h3>Generative AI Adoption Statistics 2026: Global Usage Crosses 50%</h3>
-                  <p>A practical guide to generative AI adoption statistics in 2026, including why global usage crossed 50% so quickly, where value appears, risks, and rollout advice for admins and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Strategy - Adoption Trends</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-user-mode-vs-security-enforced-vs-stripinaccessible-guide.html" data-search="USER_MODE vs SECURITY_ENFORCED vs stripInaccessible A practical Salesforce Apex security comparison of WITH USER_MODE, WITH SECURITY_ENFORCED, and Security.stripInaccessible, including CRUD, FLS, sharing, DML support, code examples, admin and developer tradeoffs, AI generated Apex review, and recommendation. Salesforce Apex Security - Comparison Guide Apr 30, 2026 Salesforce security comparison secure Apex AI code review Agentforce">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 30, 2026</span>
-                  </div>
-                  <h3>USER_MODE vs SECURITY_ENFORCED vs stripInaccessible</h3>
-                  <p>A technically accurate Salesforce Apex comparison of WITH USER_MODE, WITH SECURITY_ENFORCED, and Security.stripInaccessible(), including code examples, sharing behavior, and recommendation.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Apex Security - Comparison Guide</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-stripinaccessible-method-guide.html" data-search="stripInaccessible in Apex: CRUD and FLS Guide A practical Salesforce Apex security guide to Security.stripInaccessible, CRUD, FLS, query sanitization, DML cleanup, deserialization hardening, AI generated Apex review, and comparisons with WITH USER_MODE and WITH SECURITY_ENFORCED. Salesforce Apex Security - Graceful Degradation Apr 30, 2026 secure Apex strip inaccessible">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 30, 2026</span>
-                  </div>
-                  <h3>stripInaccessible in Apex: CRUD and FLS Guide</h3>
-                  <p>A practical Salesforce Apex security guide to Security.stripInaccessible, CRUD, FLS, query sanitization, DML cleanup, deserialization hardening, and secure graceful-degradation patterns.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Apex Security - Graceful Degradation</span>
-                    <span class="mini-tag">15 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-apex-sharing-keywords-guide.html" data-search="Apex Sharing Keywords in Salesforce Explained A practical Salesforce Apex security guide to with sharing, without sharing, inherited sharing, and no keyword, including examples, use cases, limitations, admin impact, and best practices. Salesforce Apex Security - Sharing Model Apr 30, 2026 AI generated Apex review secure Apex classes">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 30, 2026</span>
-                  </div>
-                  <h3>Apex Sharing Keywords in Salesforce Explained</h3>
-                  <p>A practical Salesforce Apex security guide to with sharing, without sharing, inherited sharing, and no keyword, including examples, use cases, limitations, admin impact, and best practices.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Apex Security - Sharing Model</span>
-                    <span class="mini-tag">13 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-user-mode-apex-guide.html" data-search="WITH USER_MODE in Apex: SOQL, SOSL, and DML A practical Salesforce Apex guide to WITH USER_MODE, secure SOQL, SOSL, DML, CRUD, FLS, sharing, AI generated Apex review, and best practices for secure user-context operations. Salesforce Apex Security - User Mode Apr 30, 2026 AI secure coding Agentforce">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 30, 2026</span>
-                  </div>
-                  <h3>WITH USER_MODE in Apex: SOQL, SOSL, and DML</h3>
-                  <p>A practical Salesforce Apex guide to WITH USER_MODE, secure SOQL, SOSL, DML, CRUD, FLS, sharing, and best practices for user-context data operations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Apex Security - User Mode</span>
-                    <span class="mini-tag">14 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-with-security-enforced-guide.html" data-search="WITH SECURITY_ENFORCED in Apex Explained A practical Salesforce Apex guide to WITH SECURITY_ENFORCED, secure SOQL, legacy security patterns, migration to WITH USER_MODE, admin impact, limitations, and best practices. Salesforce Apex Security - Read Enforcement Apr 30, 2026 AI generated Apex security review">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 30, 2026</span>
-                  </div>
-                  <h3>WITH SECURITY_ENFORCED in Apex Explained</h3>
-                  <p>A practical Salesforce Apex guide to WITH SECURITY_ENFORCED, secure SOQL, migration to WITH USER_MODE, limitations, and best practices for legacy and transitional code.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Apex Security - Read Enforcement</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-multi-framework-react.html" data-search="React on Salesforce: Multi-Framework Guide A practical Salesforce developer guide to Salesforce Multi-Framework, including how React works on Salesforce, setup steps, code examples, best practices, limitations, and when to choose React versus LWC. Salesforce Salesforce - React Development Apr 25, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 25, 2026</span>
-                  </div>
-                  <h3>React on Salesforce: Multi-Framework Guide</h3>
-                  <p>A practical Salesforce developer guide to Salesforce Multi-Framework, including how React works on Salesforce, setup steps, code examples, best practices, limitations, and when to choose React versus LWC.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Salesforce - React Development</span>
-                    <span class="mini-tag">15 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-async-apex-guide.html" data-search="Salesforce Async Apex: Queueable, Batch, and Future A practical Salesforce guide to asynchronous Apex, including Queueable, Batch, Scheduled, and Future methods, with limits, code examples, tradeoffs, and recommendations. Salesforce Async Apex Apr 25, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 25, 2026</span>
-                  </div>
-                  <h3>Salesforce Async Apex: Queueable, Batch, and Future</h3>
-                  <p>A practical Salesforce guide to asynchronous Apex, including Queueable, Batch, Scheduled, and Future methods, with limits, code examples, tradeoffs, and recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Async Apex</span>
-                    <span class="mini-tag">14 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-chatgpt-mcp-guide.html" data-search="Connect Salesforce to ChatGPT with MCP A practical step-by-step guide to connecting Salesforce with ChatGPT using Salesforce Hosted MCP Servers, External Client Apps, OAuth, and real demo screenshots. Salesforce Agentic Enterprise - ChatGPT MCP Apr 24, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 24, 2026</span>
-                  </div>
-                  <h3>Connect Salesforce to ChatGPT with MCP</h3>
-                  <p>A practical step-by-step guide to connecting Salesforce with ChatGPT using Salesforce Hosted MCP Servers, External Client Apps, OAuth, and real demo screenshots.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Agentic Enterprise - ChatGPT MCP</span>
-                    <span class="mini-tag">10 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-headless-360-guide.html" data-search="Salesforce Headless 360: Practical Setup Guide A practical Salesforce Headless 360 guide covering what it is, why it matters, Hosted MCP Servers, Agentforce Vibes, setup steps, examples, code, best practices, limitations, and rollout recommendations. Salesforce Agentic Enterprise - Headless 360 Apr 19, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 19, 2026</span>
-                  </div>
-                  <h3>Salesforce Headless 360: Practical Setup Guide</h3>
-                  <p>A practical Salesforce Headless 360 guide covering what it is, why it matters, Hosted MCP Servers, Agentforce Vibes, setup steps, examples, code, best practices, limitations, and rollout recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Agentic Enterprise - Headless 360</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-hosted-mcp-servers-guide.html" data-search="Salesforce Hosted MCP Servers GA Guide A practical guide to Salesforce Hosted MCP Servers in general availability, including what Salesforce MCP is, use cases, supported features, migration considerations, and how admins and developers can use it safely. Salesforce AI Integration - MCP Apr 15, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 15, 2026</span>
-                  </div>
-                  <h3>Salesforce Hosted MCP Servers GA Guide</h3>
-                  <p>A practical guide to Salesforce Hosted MCP Servers in general availability, including what Salesforce MCP is, use cases, supported features, migration considerations, and safe rollout guidance.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Integration - MCP</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="apex-batch-vs-queueable-with-apex-cursors-spring26.html" data-search="Apex Batch vs Queueable with Apex Cursors in Spring &#39;26 A practical Salesforce architect guide to Batch Apex, Queueable Apex, and Apex Cursors in Spring &#39;26, including limits, patterns, tradeoffs, and when to choose each option. Salesforce Async Apex - Spring &#39;26 Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Apex Batch vs Queueable with Apex Cursors in Spring &#39;26</h3>
-                  <p>A practical Salesforce architect guide to Batch Apex, Queueable Apex, and Apex Cursors in Spring &#39;26, including limits, patterns, tradeoffs, and when to choose each option.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Async Apex - Spring &#39;26</span>
-                    <span class="mini-tag">11 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="devops-center-guide.html" data-search="DevOps Center in Salesforce A practical guide to Salesforce DevOps Center, including where it fits, setup expectations, and how to think about it in a real delivery model. Salesforce Delivery - Release Management Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>DevOps Center in Salesforce</h3>
-                  <p>A practical guide to Salesforce DevOps Center, including where it fits, setup expectations, and how to think about it in a real delivery model.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Delivery - Release Management</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="dynamic-forms-guide.html" data-search="Dynamic Forms in Salesforce A practical guide to Dynamic Forms in Salesforce, including migration, visibility rules, supported objects, and page architecture tradeoffs. Salesforce UX - Lightning App Builder Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Dynamic Forms in Salesforce</h3>
-                  <p>A practical guide to Dynamic Forms in Salesforce, including migration, visibility rules, supported objects, and page architecture tradeoffs.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">UX - Lightning App Builder</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="graphql-wire-adapter-lwc.html" data-search="GraphQL Wire Adapter for LWC A practical guide to the Salesforce GraphQL wire adapter for Lightning Web Components, including when to use lightning/graphql, limitations, pagination, and architecture fit. Salesforce LWC - Data Access Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>GraphQL Wire Adapter for LWC</h3>
-                  <p>A practical guide to the Salesforce GraphQL wire adapter for Lightning Web Components, including when to use lightning/graphql, limitations, pagination, and architecture fit.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">LWC - Data Access</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="lightning-web-security-vs-locker.html" data-search="Lightning Web Security vs Locker in Salesforce A practical guide to Lightning Web Security in Salesforce, including how it differs from Locker, what it enables, and what teams should evaluate before enabling it. Salesforce Security - Lightning Components Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Lightning Web Security vs Locker in Salesforce</h3>
-                  <p>A practical guide to Lightning Web Security in Salesforce, including how it differs from Locker, what it enables, and what teams should evaluate before enabling it.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Security - Lightning Components</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="lwc-vs-aura-component-architecture.html" data-search="LWC vs Aura in Salesforce A practical comparison of Lightning Web Components and Aura for Salesforce teams, including architecture differences, side-by-side code examples, interoperability patterns, and migration guidance. Salesforce Salesforce UI Architecture Apr 10, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 10, 2026</span>
-                  </div>
-                  <h3>LWC vs Aura in Salesforce</h3>
-                  <p>A practical comparison of Lightning Web Components and Aura for Salesforce teams, including architecture differences, side-by-side code examples, interoperability patterns, and migration guidance.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Salesforce UI Architecture</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="named-credentials-and-external-credentials.html" data-search="Named Credentials and External Credentials in Salesforce An official-docs-first guide to Named Credentials and External Credentials in Salesforce, including principals, per-user auth, custom headers, packaging, and secure outbound callout design. Salesforce Integrations - Security Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Named Credentials and External Credentials in Salesforce</h3>
-                  <p>An official-docs-first guide to Named Credentials and External Credentials in Salesforce, including principals, per-user auth, custom headers, packaging, and secure outbound callout design.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Integrations - Security</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="permission-set-groups-guide.html" data-search="Permission Set Groups in Salesforce A practical guide to Permission Set Groups in Salesforce, including access governance, muting strategy, session-based activation, and least-privilege design. Salesforce Security - Access Model Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Permission Set Groups in Salesforce</h3>
-                  <p>A practical guide to Permission Set Groups in Salesforce, including access governance, muting strategy, session-based activation, and least-privilege design.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Security - Access Model</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="platform-events-vs-change-data-capture.html" data-search="Platform Events vs Change Data Capture in Salesforce A high-quality, docs-checked comparison of Salesforce Platform Events and Change Data Capture, with Apex examples, replay guidance, channel naming, and design recommendations. Salesforce Event-Driven Architecture Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Platform Events vs Change Data Capture in Salesforce</h3>
-                  <p>A high-quality, docs-checked comparison of Salesforce Platform Events and Change Data Capture, with Apex examples, replay guidance, channel naming, and design recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Event-Driven Architecture</span>
-                    <span class="mini-tag">14 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="graphql-api-overview.html" data-search="Salesforce GraphQL API Overview A docs-first overview of Salesforce GraphQL API with practical request examples, pagination guidance, schema patterns, limits, and current mutation support. Salesforce APIs - Data Access Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Salesforce GraphQL API Overview</h3>
-                  <p>A docs-first overview of Salesforce GraphQL API with practical request examples, pagination guidance, schema patterns, limits, and current mutation support.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">APIs - Data Access</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="pub-sub-api-event-driven-integrations.html" data-search="Salesforce Pub/Sub API for Event-Driven Integrations A practical guide to Salesforce Pub/Sub API, including supported event types, durability, replay, deserialization, and where it fits in event-driven integration architecture. Salesforce Integrations - Events Apr 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Apr 13, 2026</span>
-                  </div>
-                  <h3>Salesforce Pub/Sub API for Event-Driven Integrations</h3>
-                  <p>A practical guide to Salesforce Pub/Sub API, including supported event types, durability, replay, deserialization, and where it fits in event-driven integration architecture.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Integrations - Events</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="future-of-ai-2030-predictions-guide.html" data-search="Future of AI in 2030: Predictions and Risks A practical guide to the future of AI by 2030, including predictions, expert insights, business use cases, major risks, limitations, and recommendations for leaders, admins, and developers. AI AI Strategy - 2030 Outlook Mar 29, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 29, 2026</span>
-                  </div>
-                  <h3>Future of AI in 2030: Predictions and Risks</h3>
-                  <p>A practical guide to the future of AI by 2030, including predictions, expert insights, business use cases, major risks, limitations, and recommendations for leaders, admins, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Strategy - 2030 Outlook</span>
-                    <span class="mini-tag">18 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="will-ai-replace-jobs-or-create-new-ones.html" data-search="Will AI Replace Jobs or Create New Ones? A practical guide to whether AI will replace jobs or create new ones, including economic and workforce trends, role-level examples, risks, and recommendations for workers, admins, and leaders. AI AI Workforce - Employment Trends Mar 26, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 26, 2026</span>
-                  </div>
-                  <h3>Will AI Replace Jobs or Create New Ones?</h3>
-                  <p>A practical guide to whether AI will replace jobs or create new ones, including economic and workforce trends, role-level examples, risks, and recommendations for workers, admins, and leaders.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Workforce - Employment Trends</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="how-ai-will-change-education-forever.html" data-search="How AI Will Change Education in 2030 A practical guide to how AI will change education, including teaching, learning, tutoring, assessment, accessibility, policy, risks, and recommendations for educators, admins, and developers. AI AI Education - Teaching and Learning Mar 23, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 23, 2026</span>
-                  </div>
-                  <h3>How AI Will Change Education in 2030</h3>
-                  <p>A practical guide to how AI will change education, including teaching, learning, tutoring, assessment, accessibility, policy, risks, and recommendations for educators, admins, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Education - Teaching and Learning</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="rise-of-generative-ai-what-it-means-for-you.html" data-search="Rise of Generative AI for Business A practical guide to the rise of generative AI, including what it is, why it matters, core capabilities, examples, risks, and recommendations for individuals, businesses, admins, and developers. AI AI Productivity - Generative AI Mar 20, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 20, 2026</span>
-                  </div>
-                  <h3>Rise of Generative AI for Business</h3>
-                  <p>A practical guide to the rise of generative AI, including what it is, why it matters, core capabilities, examples, risks, and recommendations for individuals, businesses, admins, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Productivity - Generative AI</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="hiclaw-explained.html" data-search="HiClaw Explained: Alibaba AI Multi-Agent OS A detailed look at HiClaw&#39;s manager-workers model, Matrix-room transparency, MCP gateway security, and enterprise use cases. AI Multi-Agent Systems | HiClaw Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>HiClaw Explained: Alibaba AI Multi-Agent OS</h3>
-                  <p>A detailed look at HiClaw&#39;s manager-workers model, Matrix-room transparency, MCP gateway security, and enterprise use cases.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Multi-Agent Systems | HiClaw</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="nemoclaw-explained.html" data-search="NVIDIA NemoClaw Explained for Enterprise AI A deeper technical and strategic review of NemoClaw, OpenShell, NVIDIA Agent Toolkit, and why runtime safety is becoming central. AI Runtime Safety | NemoClaw Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>NVIDIA NemoClaw Explained for Enterprise AI</h3>
-                  <p>A deeper technical and strategic review of NemoClaw, OpenShell, NVIDIA Agent Toolkit, and why runtime safety is becoming central.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Runtime Safety | NemoClaw</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="oneclaw-explained.html" data-search="OneClaw Explained: AI Agent Discovery A detailed analysis of OneClaw as the governance layer for OpenClaw-style deployments, and why security teams care. AI AI Governance | OneClaw Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>OneClaw Explained: AI Agent Discovery</h3>
-                  <p>A detailed analysis of OneClaw as the governance layer for OpenClaw-style deployments, and why security teams care.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Governance | OneClaw</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="ai-claw-article.html" data-search="OneClaw, OpenClaw, and the New AI Claw Wave A practical guide to OneClaw, OpenClaw, and the fast-growing AI claw ecosystem in 2026. AI AI Agents | 2026 Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>OneClaw, OpenClaw, and the New AI Claw Wave</h3>
-                  <p>A practical guide to OneClaw, OpenClaw, and the fast-growing AI claw ecosystem in 2026.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Agents | 2026</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="openclaw-explained.html" data-search="OpenClaw Explained: AI Agent Architecture A deeper look at OpenClaw&#39;s self-hosted gateway model, workspace design, plugin architecture, and the real workflows it unlocks. AI AI Agents | OpenClaw Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>OpenClaw Explained: AI Agent Architecture</h3>
-                  <p>A deeper look at OpenClaw&#39;s self-hosted gateway model, workspace design, plugin architecture, and the real workflows it unlocks.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Agents | OpenClaw</span>
-                    <span class="mini-tag">9 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="qclaw-explained.html" data-search="QClaw Explained: Tencent AI Agent Platform A publish-ready analysis of what QClaw is, how Tencent is positioning it, and why distribution may be its biggest advantage. AI Consumer AI | QClaw Mar 18, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 18, 2026</span>
-                  </div>
-                  <h3>QClaw Explained: Tencent AI Agent Platform</h3>
-                  <p>A publish-ready analysis of what QClaw is, how Tencent is positioning it, and why distribution may be its biggest advantage.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Consumer AI | QClaw</span>
-                    <span class="mini-tag">8 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="ai-future-of-work-skills-you-need-to-learn.html" data-search="AI Skills for the Future of Work A practical guide to the skills you need for the AI future of work, including AI literacy, analytical thinking, data skills, communication, workflow design, and future-proof career advice. AI AI Career - Future Work Skills Mar 17, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 17, 2026</span>
-                  </div>
-                  <h3>AI Skills for the Future of Work</h3>
-                  <p>A practical guide to the skills you need for the AI future of work, including AI literacy, analytical thinking, data skills, communication, workflow design, and future-proof career advice.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Career - Future Work Skills</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="machine-learning-vs-deep-learning-difference.html" data-search="Machine Learning vs Deep Learning Explained A practical guide to machine learning vs deep learning in 2026, including what each means, the differences, examples, use cases, limitations, and recommendations for admins and developers. AI AI Fundamentals - Machine Learning Mar 14, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 14, 2026</span>
-                  </div>
-                  <h3>Machine Learning vs Deep Learning Explained</h3>
-                  <p>A practical guide to machine learning vs deep learning in 2026, including what each means, the differences, examples, use cases, limitations, and recommendations for admins and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Fundamentals - Machine Learning</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-approval-vs-flow-approval.html" data-search="Salesforce Approval Process vs Flow Approval A practical comparison of Salesforce Approval Process and Flow Approval Processes, including pros, cons, audit trail design, field history tracking, and enterprise architecture guidance. Salesforce Approvals - Salesforce Platform Mar 13, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Salesforce</span>
-                    <span class="tool-status">Mar 13, 2026</span>
-                  </div>
-                  <h3>Salesforce Approval Process vs Flow Approval</h3>
-                  <p>A practical comparison of Salesforce Approval Process and Flow Approval Processes, including pros, cons, audit trail design, field history tracking, and enterprise architecture guidance.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Approvals - Salesforce Platform</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="salesforce-ai-tools-comparison.html" data-search="Best AI Tools for Salesforce Developers A comparison of Claude, Codex, Agentforce, and Gemini for Salesforce development, architecture, testing, documentation, and agent delivery. AI AI Mar 12, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 12, 2026</span>
-                  </div>
-                  <h3>Best AI Tools for Salesforce Developers</h3>
-                  <p>A comparison of Claude, Codex, Agentforce, and Gemini for Salesforce development, architecture, testing, documentation, and agent delivery.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">Guide</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-admin-development-and-automation.html" data-search="Codex vs Claude for Salesforce Admin, Apex, LWC, and Flow A practical guide for implementation teams using AI in Salesforce admin work, Apex development, Lightning Web Components, and Flow automation. Enterprise Guide Salesforce Build Work May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce Admin, Apex, LWC, and Flow</h3>
-                  <p>A practical guide for implementation teams using AI in Salesforce admin work, Apex development, Lightning Web Components, and Flow automation.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Salesforce Build Work</span>
-                    <span class="mini-tag">13 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-discovery-and-architecture.html" data-search="Codex vs Claude for Salesforce Discovery and Architecture A practical guide for business analysts, admins, solution architects, and developers using AI for discovery workshops, process maps, solution design, and technical planning. Enterprise Guide Salesforce Discovery and Design May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce Discovery and Architecture</h3>
-                  <p>A practical guide for business analysts, admins, solution architects, and developers using AI for discovery workshops, process maps, solution design, and technical planning.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Salesforce Discovery and Design</span>
-                    <span class="mini-tag">11 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-documentation-operations-and-prompts.html" data-search="Codex vs Claude for Salesforce Documentation, Support, and Prompts A practical guide for Salesforce teams using AI for documentation, support operations, prompt engineering, and operational communication. Enterprise Guide Documentation and Operations May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce Documentation, Support, and Prompts</h3>
-                  <p>A practical guide for Salesforce teams using AI for documentation, support operations, prompt engineering, and operational communication.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Documentation and Operations</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-governance-roadmap-and-appendices.html" data-search="Codex vs Claude for Salesforce AI Governance and Roadmap A practical guide for enterprise architects, platform owners, security teams, and delivery leaders building a safe operating model for Salesforce AI adoption. Enterprise Guide Governance and Rollout May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce AI Governance and Roadmap</h3>
-                  <p>A practical guide for enterprise architects, platform owners, security teams, and delivery leaders building a safe operating model for Salesforce AI adoption.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Governance and Rollout</span>
-                    <span class="mini-tag">13 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-integrations-quality-and-delivery.html" data-search="Codex vs Claude for Salesforce Integrations, QA, DevOps, and Delivery A practical guide for integration leads, release managers, QA teams, and Salesforce developers using AI for mapping, migration, testing, deployment planning, and support readiness. Enterprise Guide Delivery and Operations May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce Integrations, QA, DevOps, and Delivery</h3>
-                  <p>A practical guide for integration leads, release managers, QA teams, and Salesforce developers using AI for mapping, migration, testing, deployment planning, and support readiness.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Delivery and Operations</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="codex-claude-salesforce-overview.html" data-search="Codex vs Claude for Salesforce Teams A practical guide for Salesforce admins, developers, architects, and delivery leads deciding when Codex is better for execution and when Claude is better for synthesis. Enterprise Guide Salesforce AI Strategy May 2, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Enterprise Guide</span>
-                    <span class="tool-status">May 2, 2026</span>
-                  </div>
-                  <h3>Codex vs Claude for Salesforce Teams</h3>
-                  <p>A practical guide for Salesforce admins, developers, architects, and delivery leads deciding when Codex is better for execution and when Claude is better for synthesis.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Enterprise Guide - Salesforce AI Strategy</span>
-                    <span class="mini-tag">12 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="how-neural-networks-work-beginner-guide.html" data-search="How Neural Networks Work for Beginners A beginner-friendly guide to how neural networks work, including nodes, layers, activation functions, backpropagation, examples, limitations, and practical recommendations. AI AI Fundamentals - Neural Networks Mar 10, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 10, 2026</span>
-                  </div>
-                  <h3>How Neural Networks Work for Beginners</h3>
-                  <p>A beginner-friendly guide to how neural networks work, including nodes, layers, activation functions, backpropagation, examples, limitations, and practical recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Fundamentals - Neural Networks</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="natural-language-processing-explained-examples.html" data-search="Natural Language Processing Explained A practical guide to natural language processing in 2026, including what NLP is, why it matters, common tasks, real examples, limitations, and recommendations for admins and developers. AI AI Fundamentals - Natural Language Processing Mar 6, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Mar 6, 2026</span>
-                  </div>
-                  <h3>Natural Language Processing Explained</h3>
-                  <p>A practical guide to natural language processing in 2026, including what NLP is, why it matters, common tasks, real examples, limitations, and recommendations for admins and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Fundamentals - Natural Language Processing</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="how-to-build-your-first-ai-model-guide.html" data-search="How to Build Your First AI Model A step-by-step guide to building your first AI model in 2026, including problem framing, data preparation, training, evaluation, limitations, and practical recommendations. AI AI Fundamentals - First Model Guide Feb 28, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Feb 28, 2026</span>
-                  </div>
-                  <h3>How to Build Your First AI Model</h3>
-                  <p>A step-by-step guide to building your first AI model in 2026, including problem framing, data preparation, training, evaluation, limitations, and practical recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Fundamentals - First Model Guide</span>
-                    <span class="mini-tag">18 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="top-programming-languages-for-ai-2026.html" data-search="Top Programming Languages for AI in 2026 A practical guide to the top programming languages for AI development in 2026, including Python, JavaScript, C++, Java, Julia, and where each fits best. AI AI Development - Language Choice Feb 24, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Feb 24, 2026</span>
-                  </div>
-                  <h3>Top Programming Languages for AI in 2026</h3>
-                  <p>A practical guide to the top programming languages for AI development in 2026, including Python, JavaScript, C++, Java, Julia, and where each fits best.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Development - Language Choice</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="saas-tools-list-guide.html" data-search="Best SaaS Tools by Category in 2026 A practical SaaS tools list for 2026 covering collaboration, CRM, work management, payments, ecommerce, design, engineering, and document workflows with examples, limitations, and recommendations. Software Software SaaS - Business Software Feb 20, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Software</span>
-                    <span class="tool-status">Feb 20, 2026</span>
-                  </div>
-                  <h3>Best SaaS Tools by Category in 2026</h3>
-                  <p>A practical SaaS tools list for 2026 covering collaboration, CRM, work management, payments, ecommerce, design, engineering, and document workflows with examples, limitations, and recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Software</span>
-                    <span class="mini-tag">SaaS - Business Software</span>
-                    <span class="mini-tag">19 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="no-code-tools-guide.html" data-search="Best No-Code Tools in 2026 A practical guide to no-code tools in 2026, including app builders, website builders, portals, internal tools, examples, limitations, and recommendations for operators, founders, admins, and developers. Software Software No-Code - App Builders Feb 16, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Software</span>
-                    <span class="tool-status">Feb 16, 2026</span>
-                  </div>
-                  <h3>Best No-Code Tools in 2026</h3>
-                  <p>A practical guide to no-code tools in 2026, including app builders, website builders, portals, internal tools, examples, limitations, and recommendations for operators, founders, admins, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Software</span>
-                    <span class="mini-tag">No-Code - App Builders</span>
-                    <span class="mini-tag">18 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="automation-tools-guide.html" data-search="Best Automation Tools in 2026 A practical guide to automation tools in 2026, including workflow automation, AI automation, RPA, orchestration, examples, limitations, and recommendations for admins, operators, and developers. Software Software Automation - Workflow Tools Feb 12, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">Software</span>
-                    <span class="tool-status">Feb 12, 2026</span>
-                  </div>
-                  <h3>Best Automation Tools in 2026</h3>
-                  <p>A practical guide to automation tools in 2026, including workflow automation, AI automation, RPA, orchestration, examples, limitations, and recommendations for admins, operators, and developers.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">Software</span>
-                    <span class="mini-tag">Automation - Workflow Tools</span>
-                    <span class="mini-tag">18 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="ai-image-generator-guide.html" data-search="Best AI Image Generators in 2026 A practical guide to the best AI image generators in 2026, including ChatGPT, Midjourney, Adobe Firefly, Ideogram, Gemini, and Leonardo, with what they are, why they matter, key features, examples, limitations, and recommendations. AI AI Creativity - Image Generation Feb 8, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Feb 8, 2026</span>
-                  </div>
-                  <h3>Best AI Image Generators in 2026</h3>
-                  <p>A practical guide to the best AI image generators in 2026, including ChatGPT, Midjourney, Adobe Firefly, Ideogram, Gemini, and Leonardo, with what they are, why they matter, key features, examples, limitations, and recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Creativity - Image Generation</span>
-                    <span class="mini-tag">18 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="ai-content-generator-guide.html" data-search="Best AI Content Generators in 2026 A practical guide to AI content generators in 2026, including what they are, why they matter, key features, the best AI content generator tools, many examples, limitations, and recommendations for teams. AI AI Productivity - Content Generation Feb 4, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Feb 4, 2026</span>
-                  </div>
-                  <h3>Best AI Content Generators in 2026</h3>
-                  <p>A practical guide to AI content generators in 2026, including what they are, why they matter, key features, the best AI content generator tools, many examples, limitations, and recommendations for teams.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI</span>
-                    <span class="mini-tag">AI Productivity - Content Generation</span>
-                    <span class="mini-tag">17 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="chatgpt-prompts-guide.html" data-search="Best ChatGPT Prompts for Work, Writing, and Coding A practical guide to ChatGPT prompts in 2026, including what prompts are, why they matter, the anatomy of a strong prompt, best prompt examples, admin and developer guidance, and common limitations. AI AI Productivity - ChatGPT Prompting Jan 31, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Jan 31, 2026</span>
-                  </div>
-                  <h3>Best ChatGPT Prompts for Work, Writing, and Coding</h3>
-                  <p>A practical guide to ChatGPT prompts in 2026, including what prompts are, why they matter, the anatomy of a strong prompt, best prompt examples, admin and developer guidance, and common limitations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Productivity - ChatGPT Prompting</span>
-                    <span class="mini-tag">16 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
-        <a class="tool-card article-card" href="best-ai-tools-guide.html" data-search="Best AI Tools in 2026 A practical guide to the best AI tools in 2026, including ChatGPT, Claude, Canva AI, Midjourney, and Grammarly, with what each tool does, where it fits best, limitations, and recommendations. AI AI Productivity - Tool Comparison Jan 27, 2026">
-                  <div class="tool-card-top">
-                    <span class="tool-badge">AI</span>
-                    <span class="tool-status">Jan 27, 2026</span>
-                  </div>
-                  <h3>Best AI Tools in 2026</h3>
-                  <p>A practical guide to the best AI tools in 2026, including ChatGPT, Claude, Canva AI, Midjourney, and Grammarly, with what each tool does, where it fits best, limitations, and recommendations.</p>
-                  <div class="meta-row">
-                    <span class="mini-tag">AI Productivity - Tool Comparison</span>
-                    <span class="mini-tag">14 min read</span>
-                  </div>
-                  <div class="tool-link">Read article -&gt;</div>
-                </a>
+        <a class="article-card" href="salesforce-headless-360-security-risks.html" data-category="Salesforce" data-search="Salesforce Headless 360 Security Risks and Controls A practical Salesforce Headless 360 security guide covering MCP tools, external client apps, token risks, prompt leakage, traceability, secure architecture patterns, admin controls, developer controls, and rollout governance. Salesforce Agentic Enterprise - Security May 19, 2026 Salesforce MCP security secure AI agents token security Headless 360 security risks and controls">
+          <img src="../assets/images/orbit.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> May 19, 2026 &middot; 15 min read</div>
+            <h3>Salesforce Headless 360 Security Risks and Controls</h3>
+            <p>A practical security guide to Salesforce Headless 360, including MCP risks, token hygiene, traceability, safer tool design, and rollout controls.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-summer-26-release-key-features.html" data-category="Salesforce" data-search="Salesforce Summer '26 Release: Key Features That Matter A practical guide to Salesforce Summer '26 release key features for product owners, admins, architects, and developers, including Agentforce, Tableau MCP, Flow improvements, LWC updates, permissions, use cases, rollout advice, and release readiness. Salesforce Release - Summer '26 May 18, 2026 Salesforce Summer 2026 release notes key features Flow admin developer">
+          <img src="../assets/images/hills.webp" alt="" loading="lazy" />
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> May 18, 2026 &middot; 12 min read</div>
+            <h3>Salesforce Summer '26 Release: Key Features That Matter</h3>
+            <p>A practical guide to the Salesforce Summer '26 release, including the features that matter most for admins, architects, product owners, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="agentic-ai-tools-next-wave.html" data-category="AI" data-search="Agentic AI Tools: The Next Wave of Work Automation A practical guide to agentic AI tools, including Microsoft 365 Copilot, Adobe agentic AI, Salesforce Agentforce, and GitHub Copilot coding agent, with what agentic AI is, why it matters, key features, use cases, limitations, and rollout advice for admins and developers. AI AI Productivity - Agentic AI May 4, 2026 agentic AI tools AI agents for work tools that act not just respond">
+          <div class="story">
+            <div class="byline"><span>AI</span> May 4, 2026 &middot; 17 min read</div>
+            <h3>Agentic AI Tools: The Next Wave of Work Automation</h3>
+            <p>A practical guide to agentic AI tools, including Copilot, Adobe, Agentforce, and GitHub Copilot, with use cases, risks, and rollout advice.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="generative-ai-adoption-statistics-2026-guide.html" data-category="AI" data-search="Generative AI Adoption Statistics 2026: Global Usage Crosses 50% A practical guide to generative AI adoption statistics in 2026, including why global usage crossed 50% so quickly, where value appears, key features, use cases, governance risks, and rollout advice for admins and developers. AI AI Strategy - Adoption Trends May 4, 2026 generative AI adoption rate global generative AI usage enterprise AI adoption gen AI trends">
+          <div class="story">
+            <div class="byline"><span>AI</span> May 4, 2026 &middot; 17 min read</div>
+            <h3>Generative AI Adoption Statistics 2026: Global Usage Crosses 50%</h3>
+            <p>A practical guide to generative AI adoption statistics in 2026, including why global usage crossed 50% so quickly, where value appears, risks, and rollout advice for admins and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-user-mode-vs-security-enforced-vs-stripinaccessible-guide.html" data-category="Salesforce" data-search="USER_MODE vs SECURITY_ENFORCED vs stripInaccessible A practical Salesforce Apex security comparison of WITH USER_MODE, WITH SECURITY_ENFORCED, and Security.stripInaccessible, including CRUD, FLS, sharing, DML support, code examples, admin and developer tradeoffs, AI generated Apex review, and recommendation. Salesforce Apex Security - Comparison Guide Apr 30, 2026 Salesforce security comparison secure Apex AI code review Agentforce">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 30, 2026 &middot; 16 min read</div>
+            <h3>USER_MODE vs SECURITY_ENFORCED vs stripInaccessible</h3>
+            <p>A technically accurate Salesforce Apex comparison of WITH USER_MODE, WITH SECURITY_ENFORCED, and Security.stripInaccessible(), including code examples, sharing behavior, and recommendation.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-stripinaccessible-method-guide.html" data-category="Salesforce" data-search="stripInaccessible in Apex: CRUD and FLS Guide A practical Salesforce Apex security guide to Security.stripInaccessible, CRUD, FLS, query sanitization, DML cleanup, deserialization hardening, AI generated Apex review, and comparisons with WITH USER_MODE and WITH SECURITY_ENFORCED. Salesforce Apex Security - Graceful Degradation Apr 30, 2026 secure Apex strip inaccessible">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 30, 2026 &middot; 15 min read</div>
+            <h3>stripInaccessible in Apex: CRUD and FLS Guide</h3>
+            <p>A practical Salesforce Apex security guide to Security.stripInaccessible, CRUD, FLS, query sanitization, DML cleanup, deserialization hardening, and secure graceful-degradation patterns.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-apex-sharing-keywords-guide.html" data-category="Salesforce" data-search="Apex Sharing Keywords in Salesforce Explained A practical Salesforce Apex security guide to with sharing, without sharing, inherited sharing, and no keyword, including examples, use cases, limitations, admin impact, and best practices. Salesforce Apex Security - Sharing Model Apr 30, 2026 AI generated Apex review secure Apex classes">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 30, 2026 &middot; 13 min read</div>
+            <h3>Apex Sharing Keywords in Salesforce Explained</h3>
+            <p>A practical Salesforce Apex security guide to with sharing, without sharing, inherited sharing, and no keyword, including examples, use cases, limitations, admin impact, and best practices.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-user-mode-apex-guide.html" data-category="Salesforce" data-search="WITH USER_MODE in Apex: SOQL, SOSL, and DML A practical Salesforce Apex guide to WITH USER_MODE, secure SOQL, SOSL, DML, CRUD, FLS, sharing, AI generated Apex review, and best practices for secure user-context operations. Salesforce Apex Security - User Mode Apr 30, 2026 AI secure coding Agentforce">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 30, 2026 &middot; 14 min read</div>
+            <h3>WITH USER_MODE in Apex: SOQL, SOSL, and DML</h3>
+            <p>A practical Salesforce Apex guide to WITH USER_MODE, secure SOQL, SOSL, DML, CRUD, FLS, sharing, and best practices for user-context data operations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-with-security-enforced-guide.html" data-category="Salesforce" data-search="WITH SECURITY_ENFORCED in Apex Explained A practical Salesforce Apex guide to WITH SECURITY_ENFORCED, secure SOQL, legacy security patterns, migration to WITH USER_MODE, admin impact, limitations, and best practices. Salesforce Apex Security - Read Enforcement Apr 30, 2026 AI generated Apex security review">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 30, 2026 &middot; 12 min read</div>
+            <h3>WITH SECURITY_ENFORCED in Apex Explained</h3>
+            <p>A practical Salesforce Apex guide to WITH SECURITY_ENFORCED, secure SOQL, migration to WITH USER_MODE, limitations, and best practices for legacy and transitional code.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-multi-framework-react.html" data-category="Salesforce" data-search="React on Salesforce: Multi-Framework Guide A practical Salesforce developer guide to Salesforce Multi-Framework, including how React works on Salesforce, setup steps, code examples, best practices, limitations, and when to choose React versus LWC. Salesforce Salesforce - React Development Apr 25, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 25, 2026 &middot; 15 min read</div>
+            <h3>React on Salesforce: Multi-Framework Guide</h3>
+            <p>A practical Salesforce developer guide to Salesforce Multi-Framework, including how React works on Salesforce, setup steps, code examples, best practices, limitations, and when to choose React versus LWC.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-async-apex-guide.html" data-category="Salesforce" data-search="Salesforce Async Apex: Queueable, Batch, and Future A practical Salesforce guide to asynchronous Apex, including Queueable, Batch, Scheduled, and Future methods, with limits, code examples, tradeoffs, and recommendations. Salesforce Async Apex Apr 25, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 25, 2026 &middot; 14 min read</div>
+            <h3>Salesforce Async Apex: Queueable, Batch, and Future</h3>
+            <p>A practical Salesforce guide to asynchronous Apex, including Queueable, Batch, Scheduled, and Future methods, with limits, code examples, tradeoffs, and recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-chatgpt-mcp-guide.html" data-category="Salesforce" data-search="Connect Salesforce to ChatGPT with MCP A practical step-by-step guide to connecting Salesforce with ChatGPT using Salesforce Hosted MCP Servers, External Client Apps, OAuth, and real demo screenshots. Salesforce Agentic Enterprise - ChatGPT MCP Apr 24, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 24, 2026 &middot; 10 min read</div>
+            <h3>Connect Salesforce to ChatGPT with MCP</h3>
+            <p>A practical step-by-step guide to connecting Salesforce with ChatGPT using Salesforce Hosted MCP Servers, External Client Apps, OAuth, and real demo screenshots.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-headless-360-guide.html" data-category="Salesforce" data-search="Salesforce Headless 360: Practical Setup Guide A practical Salesforce Headless 360 guide covering what it is, why it matters, Hosted MCP Servers, Agentforce Vibes, setup steps, examples, code, best practices, limitations, and rollout recommendations. Salesforce Agentic Enterprise - Headless 360 Apr 19, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 19, 2026 &middot; 16 min read</div>
+            <h3>Salesforce Headless 360: Practical Setup Guide</h3>
+            <p>A practical Salesforce Headless 360 guide covering what it is, why it matters, Hosted MCP Servers, Agentforce Vibes, setup steps, examples, code, best practices, limitations, and rollout recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-hosted-mcp-servers-guide.html" data-category="Salesforce" data-search="Salesforce Hosted MCP Servers GA Guide A practical guide to Salesforce Hosted MCP Servers in general availability, including what Salesforce MCP is, use cases, supported features, migration considerations, and how admins and developers can use it safely. Salesforce AI Integration - MCP Apr 15, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 15, 2026 &middot; 12 min read</div>
+            <h3>Salesforce Hosted MCP Servers GA Guide</h3>
+            <p>A practical guide to Salesforce Hosted MCP Servers in general availability, including what Salesforce MCP is, use cases, supported features, migration considerations, and safe rollout guidance.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="apex-batch-vs-queueable-with-apex-cursors-spring26.html" data-category="Salesforce" data-search="Apex Batch vs Queueable with Apex Cursors in Spring &#39;26 A practical Salesforce architect guide to Batch Apex, Queueable Apex, and Apex Cursors in Spring &#39;26, including limits, patterns, tradeoffs, and when to choose each option. Salesforce Async Apex - Spring &#39;26 Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 11 min read</div>
+            <h3>Apex Batch vs Queueable with Apex Cursors in Spring &#39;26</h3>
+            <p>A practical Salesforce architect guide to Batch Apex, Queueable Apex, and Apex Cursors in Spring &#39;26, including limits, patterns, tradeoffs, and when to choose each option.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="devops-center-guide.html" data-category="Salesforce" data-search="DevOps Center in Salesforce A practical guide to Salesforce DevOps Center, including where it fits, setup expectations, and how to think about it in a real delivery model. Salesforce Delivery - Release Management Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 9 min read</div>
+            <h3>DevOps Center in Salesforce</h3>
+            <p>A practical guide to Salesforce DevOps Center, including where it fits, setup expectations, and how to think about it in a real delivery model.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="dynamic-forms-guide.html" data-category="Salesforce" data-search="Dynamic Forms in Salesforce A practical guide to Dynamic Forms in Salesforce, including migration, visibility rules, supported objects, and page architecture tradeoffs. Salesforce UX - Lightning App Builder Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 9 min read</div>
+            <h3>Dynamic Forms in Salesforce</h3>
+            <p>A practical guide to Dynamic Forms in Salesforce, including migration, visibility rules, supported objects, and page architecture tradeoffs.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="graphql-wire-adapter-lwc.html" data-category="Salesforce" data-search="GraphQL Wire Adapter for LWC A practical guide to the Salesforce GraphQL wire adapter for Lightning Web Components, including when to use lightning/graphql, limitations, pagination, and architecture fit. Salesforce LWC - Data Access Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 9 min read</div>
+            <h3>GraphQL Wire Adapter for LWC</h3>
+            <p>A practical guide to the Salesforce GraphQL wire adapter for Lightning Web Components, including when to use lightning/graphql, limitations, pagination, and architecture fit.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="lightning-web-security-vs-locker.html" data-category="Salesforce" data-search="Lightning Web Security vs Locker in Salesforce A practical guide to Lightning Web Security in Salesforce, including how it differs from Locker, what it enables, and what teams should evaluate before enabling it. Salesforce Security - Lightning Components Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 8 min read</div>
+            <h3>Lightning Web Security vs Locker in Salesforce</h3>
+            <p>A practical guide to Lightning Web Security in Salesforce, including how it differs from Locker, what it enables, and what teams should evaluate before enabling it.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="lwc-vs-aura-component-architecture.html" data-category="Salesforce" data-search="LWC vs Aura in Salesforce A practical comparison of Lightning Web Components and Aura for Salesforce teams, including architecture differences, side-by-side code examples, interoperability patterns, and migration guidance. Salesforce Salesforce UI Architecture Apr 10, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 10, 2026 &middot; 12 min read</div>
+            <h3>LWC vs Aura in Salesforce</h3>
+            <p>A practical comparison of Lightning Web Components and Aura for Salesforce teams, including architecture differences, side-by-side code examples, interoperability patterns, and migration guidance.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="named-credentials-and-external-credentials.html" data-category="Salesforce" data-search="Named Credentials and External Credentials in Salesforce An official-docs-first guide to Named Credentials and External Credentials in Salesforce, including principals, per-user auth, custom headers, packaging, and secure outbound callout design. Salesforce Integrations - Security Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 12 min read</div>
+            <h3>Named Credentials and External Credentials in Salesforce</h3>
+            <p>An official-docs-first guide to Named Credentials and External Credentials in Salesforce, including principals, per-user auth, custom headers, packaging, and secure outbound callout design.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="permission-set-groups-guide.html" data-category="Salesforce" data-search="Permission Set Groups in Salesforce A practical guide to Permission Set Groups in Salesforce, including access governance, muting strategy, session-based activation, and least-privilege design. Salesforce Security - Access Model Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 9 min read</div>
+            <h3>Permission Set Groups in Salesforce</h3>
+            <p>A practical guide to Permission Set Groups in Salesforce, including access governance, muting strategy, session-based activation, and least-privilege design.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="platform-events-vs-change-data-capture.html" data-category="Salesforce" data-search="Platform Events vs Change Data Capture in Salesforce A high-quality, docs-checked comparison of Salesforce Platform Events and Change Data Capture, with Apex examples, replay guidance, channel naming, and design recommendations. Salesforce Event-Driven Architecture Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 14 min read</div>
+            <h3>Platform Events vs Change Data Capture in Salesforce</h3>
+            <p>A high-quality, docs-checked comparison of Salesforce Platform Events and Change Data Capture, with Apex examples, replay guidance, channel naming, and design recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="graphql-api-overview.html" data-category="Salesforce" data-search="Salesforce GraphQL API Overview A docs-first overview of Salesforce GraphQL API with practical request examples, pagination guidance, schema patterns, limits, and current mutation support. Salesforce APIs - Data Access Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 12 min read</div>
+            <h3>Salesforce GraphQL API Overview</h3>
+            <p>A docs-first overview of Salesforce GraphQL API with practical request examples, pagination guidance, schema patterns, limits, and current mutation support.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="pub-sub-api-event-driven-integrations.html" data-category="Salesforce" data-search="Salesforce Pub/Sub API for Event-Driven Integrations A practical guide to Salesforce Pub/Sub API, including supported event types, durability, replay, deserialization, and where it fits in event-driven integration architecture. Salesforce Integrations - Events Apr 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Apr 13, 2026 &middot; 9 min read</div>
+            <h3>Salesforce Pub/Sub API for Event-Driven Integrations</h3>
+            <p>A practical guide to Salesforce Pub/Sub API, including supported event types, durability, replay, deserialization, and where it fits in event-driven integration architecture.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="future-of-ai-2030-predictions-guide.html" data-category="AI" data-search="Future of AI in 2030: Predictions and Risks A practical guide to the future of AI by 2030, including predictions, expert insights, business use cases, major risks, limitations, and recommendations for leaders, admins, and developers. AI AI Strategy - 2030 Outlook Mar 29, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 29, 2026 &middot; 18 min read</div>
+            <h3>Future of AI in 2030: Predictions and Risks</h3>
+            <p>A practical guide to the future of AI by 2030, including predictions, expert insights, business use cases, major risks, limitations, and recommendations for leaders, admins, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="will-ai-replace-jobs-or-create-new-ones.html" data-category="AI" data-search="Will AI Replace Jobs or Create New Ones? A practical guide to whether AI will replace jobs or create new ones, including economic and workforce trends, role-level examples, risks, and recommendations for workers, admins, and leaders. AI AI Workforce - Employment Trends Mar 26, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 26, 2026 &middot; 17 min read</div>
+            <h3>Will AI Replace Jobs or Create New Ones?</h3>
+            <p>A practical guide to whether AI will replace jobs or create new ones, including economic and workforce trends, role-level examples, risks, and recommendations for workers, admins, and leaders.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="how-ai-will-change-education-forever.html" data-category="AI" data-search="How AI Will Change Education in 2030 A practical guide to how AI will change education, including teaching, learning, tutoring, assessment, accessibility, policy, risks, and recommendations for educators, admins, and developers. AI AI Education - Teaching and Learning Mar 23, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 23, 2026 &middot; 17 min read</div>
+            <h3>How AI Will Change Education in 2030</h3>
+            <p>A practical guide to how AI will change education, including teaching, learning, tutoring, assessment, accessibility, policy, risks, and recommendations for educators, admins, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="rise-of-generative-ai-what-it-means-for-you.html" data-category="AI" data-search="Rise of Generative AI for Business A practical guide to the rise of generative AI, including what it is, why it matters, core capabilities, examples, risks, and recommendations for individuals, businesses, admins, and developers. AI AI Productivity - Generative AI Mar 20, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 20, 2026 &middot; 16 min read</div>
+            <h3>Rise of Generative AI for Business</h3>
+            <p>A practical guide to the rise of generative AI, including what it is, why it matters, core capabilities, examples, risks, and recommendations for individuals, businesses, admins, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="hiclaw-explained.html" data-category="AI" data-search="HiClaw Explained: Alibaba AI Multi-Agent OS A detailed look at HiClaw&#39;s manager-workers model, Matrix-room transparency, MCP gateway security, and enterprise use cases. AI Multi-Agent Systems | HiClaw Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 8 min read</div>
+            <h3>HiClaw Explained: Alibaba AI Multi-Agent OS</h3>
+            <p>A detailed look at HiClaw&#39;s manager-workers model, Matrix-room transparency, MCP gateway security, and enterprise use cases.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="nemoclaw-explained.html" data-category="AI" data-search="NVIDIA NemoClaw Explained for Enterprise AI A deeper technical and strategic review of NemoClaw, OpenShell, NVIDIA Agent Toolkit, and why runtime safety is becoming central. AI Runtime Safety | NemoClaw Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 8 min read</div>
+            <h3>NVIDIA NemoClaw Explained for Enterprise AI</h3>
+            <p>A deeper technical and strategic review of NemoClaw, OpenShell, NVIDIA Agent Toolkit, and why runtime safety is becoming central.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="oneclaw-explained.html" data-category="AI" data-search="OneClaw Explained: AI Agent Discovery A detailed analysis of OneClaw as the governance layer for OpenClaw-style deployments, and why security teams care. AI AI Governance | OneClaw Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 8 min read</div>
+            <h3>OneClaw Explained: AI Agent Discovery</h3>
+            <p>A detailed analysis of OneClaw as the governance layer for OpenClaw-style deployments, and why security teams care.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="ai-claw-article.html" data-category="AI" data-search="OneClaw, OpenClaw, and the New AI Claw Wave A practical guide to OneClaw, OpenClaw, and the fast-growing AI claw ecosystem in 2026. AI AI Agents | 2026 Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 8 min read</div>
+            <h3>OneClaw, OpenClaw, and the New AI Claw Wave</h3>
+            <p>A practical guide to OneClaw, OpenClaw, and the fast-growing AI claw ecosystem in 2026.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="openclaw-explained.html" data-category="AI" data-search="OpenClaw Explained: AI Agent Architecture A deeper look at OpenClaw&#39;s self-hosted gateway model, workspace design, plugin architecture, and the real workflows it unlocks. AI AI Agents | OpenClaw Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 9 min read</div>
+            <h3>OpenClaw Explained: AI Agent Architecture</h3>
+            <p>A deeper look at OpenClaw&#39;s self-hosted gateway model, workspace design, plugin architecture, and the real workflows it unlocks.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="qclaw-explained.html" data-category="AI" data-search="QClaw Explained: Tencent AI Agent Platform A publish-ready analysis of what QClaw is, how Tencent is positioning it, and why distribution may be its biggest advantage. AI Consumer AI | QClaw Mar 18, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 18, 2026 &middot; 8 min read</div>
+            <h3>QClaw Explained: Tencent AI Agent Platform</h3>
+            <p>A publish-ready analysis of what QClaw is, how Tencent is positioning it, and why distribution may be its biggest advantage.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="ai-future-of-work-skills-you-need-to-learn.html" data-category="AI" data-search="AI Skills for the Future of Work A practical guide to the skills you need for the AI future of work, including AI literacy, analytical thinking, data skills, communication, workflow design, and future-proof career advice. AI AI Career - Future Work Skills Mar 17, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 17, 2026 &middot; 16 min read</div>
+            <h3>AI Skills for the Future of Work</h3>
+            <p>A practical guide to the skills you need for the AI future of work, including AI literacy, analytical thinking, data skills, communication, workflow design, and future-proof career advice.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="machine-learning-vs-deep-learning-difference.html" data-category="AI" data-search="Machine Learning vs Deep Learning Explained A practical guide to machine learning vs deep learning in 2026, including what each means, the differences, examples, use cases, limitations, and recommendations for admins and developers. AI AI Fundamentals - Machine Learning Mar 14, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 14, 2026 &middot; 17 min read</div>
+            <h3>Machine Learning vs Deep Learning Explained</h3>
+            <p>A practical guide to machine learning vs deep learning in 2026, including what each means, the differences, examples, use cases, limitations, and recommendations for admins and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-approval-vs-flow-approval.html" data-category="Salesforce" data-search="Salesforce Approval Process vs Flow Approval A practical comparison of Salesforce Approval Process and Flow Approval Processes, including pros, cons, audit trail design, field history tracking, and enterprise architecture guidance. Salesforce Approvals - Salesforce Platform Mar 13, 2026">
+          <div class="story">
+            <div class="byline"><span>Salesforce</span> Mar 13, 2026 &middot; 12 min read</div>
+            <h3>Salesforce Approval Process vs Flow Approval</h3>
+            <p>A practical comparison of Salesforce Approval Process and Flow Approval Processes, including pros, cons, audit trail design, field history tracking, and enterprise architecture guidance.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="salesforce-ai-tools-comparison.html" data-category="AI" data-search="Best AI Tools for Salesforce Developers A comparison of Claude, Codex, Agentforce, and Gemini for Salesforce development, architecture, testing, documentation, and agent delivery. AI AI Mar 12, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 12, 2026 &middot; 13 min read</div>
+            <h3>Best AI Tools for Salesforce Developers</h3>
+            <p>A comparison of Claude, Codex, Agentforce, and Gemini for Salesforce development, architecture, testing, documentation, and agent delivery.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-admin-development-and-automation.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce Admin, Apex, LWC, and Flow A practical guide for implementation teams using AI in Salesforce admin work, Apex development, Lightning Web Components, and Flow automation. Enterprise Guide Salesforce Build Work May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 13 min read</div>
+            <h3>Codex vs Claude for Salesforce Admin, Apex, LWC, and Flow</h3>
+            <p>A practical guide for implementation teams using AI in Salesforce admin work, Apex development, Lightning Web Components, and Flow automation.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-discovery-and-architecture.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce Discovery and Architecture A practical guide for business analysts, admins, solution architects, and developers using AI for discovery workshops, process maps, solution design, and technical planning. Enterprise Guide Salesforce Discovery and Design May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 11 min read</div>
+            <h3>Codex vs Claude for Salesforce Discovery and Architecture</h3>
+            <p>A practical guide for business analysts, admins, solution architects, and developers using AI for discovery workshops, process maps, solution design, and technical planning.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-documentation-operations-and-prompts.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce Documentation, Support, and Prompts A practical guide for Salesforce teams using AI for documentation, support operations, prompt engineering, and operational communication. Enterprise Guide Documentation and Operations May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 12 min read</div>
+            <h3>Codex vs Claude for Salesforce Documentation, Support, and Prompts</h3>
+            <p>A practical guide for Salesforce teams using AI for documentation, support operations, prompt engineering, and operational communication.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-governance-roadmap-and-appendices.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce AI Governance and Roadmap A practical guide for enterprise architects, platform owners, security teams, and delivery leaders building a safe operating model for Salesforce AI adoption. Enterprise Guide Governance and Rollout May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 13 min read</div>
+            <h3>Codex vs Claude for Salesforce AI Governance and Roadmap</h3>
+            <p>A practical guide for enterprise architects, platform owners, security teams, and delivery leaders building a safe operating model for Salesforce AI adoption.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-integrations-quality-and-delivery.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce Integrations, QA, DevOps, and Delivery A practical guide for integration leads, release managers, QA teams, and Salesforce developers using AI for mapping, migration, testing, deployment planning, and support readiness. Enterprise Guide Delivery and Operations May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 12 min read</div>
+            <h3>Codex vs Claude for Salesforce Integrations, QA, DevOps, and Delivery</h3>
+            <p>A practical guide for integration leads, release managers, QA teams, and Salesforce developers using AI for mapping, migration, testing, deployment planning, and support readiness.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="codex-claude-salesforce-overview.html" data-category="Enterprise Guide" data-search="Codex vs Claude for Salesforce Teams A practical guide for Salesforce admins, developers, architects, and delivery leads deciding when Codex is better for execution and when Claude is better for synthesis. Enterprise Guide Salesforce AI Strategy May 2, 2026">
+          <div class="story">
+            <div class="byline"><span>Enterprise Guide</span> May 2, 2026 &middot; 12 min read</div>
+            <h3>Codex vs Claude for Salesforce Teams</h3>
+            <p>A practical guide for Salesforce admins, developers, architects, and delivery leads deciding when Codex is better for execution and when Claude is better for synthesis.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="how-neural-networks-work-beginner-guide.html" data-category="AI" data-search="How Neural Networks Work for Beginners A beginner-friendly guide to how neural networks work, including nodes, layers, activation functions, backpropagation, examples, limitations, and practical recommendations. AI AI Fundamentals - Neural Networks Mar 10, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 10, 2026 &middot; 16 min read</div>
+            <h3>How Neural Networks Work for Beginners</h3>
+            <p>A beginner-friendly guide to how neural networks work, including nodes, layers, activation functions, backpropagation, examples, limitations, and practical recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="natural-language-processing-explained-examples.html" data-category="AI" data-search="Natural Language Processing Explained A practical guide to natural language processing in 2026, including what NLP is, why it matters, common tasks, real examples, limitations, and recommendations for admins and developers. AI AI Fundamentals - Natural Language Processing Mar 6, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Mar 6, 2026 &middot; 17 min read</div>
+            <h3>Natural Language Processing Explained</h3>
+            <p>A practical guide to natural language processing in 2026, including what NLP is, why it matters, common tasks, real examples, limitations, and recommendations for admins and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="how-to-build-your-first-ai-model-guide.html" data-category="AI" data-search="How to Build Your First AI Model A step-by-step guide to building your first AI model in 2026, including problem framing, data preparation, training, evaluation, limitations, and practical recommendations. AI AI Fundamentals - First Model Guide Feb 28, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Feb 28, 2026 &middot; 18 min read</div>
+            <h3>How to Build Your First AI Model</h3>
+            <p>A step-by-step guide to building your first AI model in 2026, including problem framing, data preparation, training, evaluation, limitations, and practical recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="top-programming-languages-for-ai-2026.html" data-category="AI" data-search="Top Programming Languages for AI in 2026 A practical guide to the top programming languages for AI development in 2026, including Python, JavaScript, C++, Java, Julia, and where each fits best. AI AI Development - Language Choice Feb 24, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Feb 24, 2026 &middot; 16 min read</div>
+            <h3>Top Programming Languages for AI in 2026</h3>
+            <p>A practical guide to the top programming languages for AI development in 2026, including Python, JavaScript, C++, Java, Julia, and where each fits best.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="saas-tools-list-guide.html" data-category="Software" data-search="Best SaaS Tools by Category in 2026 A practical SaaS tools list for 2026 covering collaboration, CRM, work management, payments, ecommerce, design, engineering, and document workflows with examples, limitations, and recommendations. Software Software SaaS - Business Software Feb 20, 2026">
+          <div class="story">
+            <div class="byline"><span>Software</span> Feb 20, 2026 &middot; 19 min read</div>
+            <h3>Best SaaS Tools by Category in 2026</h3>
+            <p>A practical SaaS tools list for 2026 covering collaboration, CRM, work management, payments, ecommerce, design, engineering, and document workflows with examples, limitations, and recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="no-code-tools-guide.html" data-category="Software" data-search="Best No-Code Tools in 2026 A practical guide to no-code tools in 2026, including app builders, website builders, portals, internal tools, examples, limitations, and recommendations for operators, founders, admins, and developers. Software Software No-Code - App Builders Feb 16, 2026">
+          <div class="story">
+            <div class="byline"><span>Software</span> Feb 16, 2026 &middot; 18 min read</div>
+            <h3>Best No-Code Tools in 2026</h3>
+            <p>A practical guide to no-code tools in 2026, including app builders, website builders, portals, internal tools, examples, limitations, and recommendations for operators, founders, admins, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="automation-tools-guide.html" data-category="Software" data-search="Best Automation Tools in 2026 A practical guide to automation tools in 2026, including workflow automation, AI automation, RPA, orchestration, examples, limitations, and recommendations for admins, operators, and developers. Software Software Automation - Workflow Tools Feb 12, 2026">
+          <div class="story">
+            <div class="byline"><span>Software</span> Feb 12, 2026 &middot; 18 min read</div>
+            <h3>Best Automation Tools in 2026</h3>
+            <p>A practical guide to automation tools in 2026, including workflow automation, AI automation, RPA, orchestration, examples, limitations, and recommendations for admins, operators, and developers.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="ai-image-generator-guide.html" data-category="AI" data-search="Best AI Image Generators in 2026 A practical guide to the best AI image generators in 2026, including ChatGPT, Midjourney, Adobe Firefly, Ideogram, Gemini, and Leonardo, with what they are, why they matter, key features, examples, limitations, and recommendations. AI AI Creativity - Image Generation Feb 8, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Feb 8, 2026 &middot; 18 min read</div>
+            <h3>Best AI Image Generators in 2026</h3>
+            <p>A practical guide to the best AI image generators in 2026, including ChatGPT, Midjourney, Adobe Firefly, Ideogram, Gemini, and Leonardo, with what they are, why they matter, key features, examples, limitations, and recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="ai-content-generator-guide.html" data-category="AI" data-search="Best AI Content Generators in 2026 A practical guide to AI content generators in 2026, including what they are, why they matter, key features, the best AI content generator tools, many examples, limitations, and recommendations for teams. AI AI Productivity - Content Generation Feb 4, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Feb 4, 2026 &middot; 17 min read</div>
+            <h3>Best AI Content Generators in 2026</h3>
+            <p>A practical guide to AI content generators in 2026, including what they are, why they matter, key features, the best AI content generator tools, many examples, limitations, and recommendations for teams.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="chatgpt-prompts-guide.html" data-category="AI" data-search="Best ChatGPT Prompts for Work, Writing, and Coding A practical guide to ChatGPT prompts in 2026, including what prompts are, why they matter, the anatomy of a strong prompt, best prompt examples, admin and developer guidance, and common limitations. AI AI Productivity - ChatGPT Prompting Jan 31, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Jan 31, 2026 &middot; 16 min read</div>
+            <h3>Best ChatGPT Prompts for Work, Writing, and Coding</h3>
+            <p>A practical guide to ChatGPT prompts in 2026, including what prompts are, why they matter, the anatomy of a strong prompt, best prompt examples, admin and developer guidance, and common limitations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="article-card" href="best-ai-tools-guide.html" data-category="AI" data-search="Best AI Tools in 2026 A practical guide to the best AI tools in 2026, including ChatGPT, Claude, Canva AI, Midjourney, and Grammarly, with what each tool does, where it fits best, limitations, and recommendations. AI AI Productivity - Tool Comparison Jan 27, 2026">
+          <div class="story">
+            <div class="byline"><span>AI</span> Jan 27, 2026 &middot; 14 min read</div>
+            <h3>Best AI Tools in 2026</h3>
+            <p>A practical guide to the best AI tools in 2026, including ChatGPT, Claude, Canva AI, Midjourney, and Grammarly, with what each tool does, where it fits best, limitations, and recommendations.</p>
+          </div>
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
       </div>
-      <p class="no-results" id="noResults" hidden>No articles match that search.</p>
+      <p id="noResults" hidden>No matching articles. <button type="button">Clear filters</button></p>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></p>
+  <footer class="site-footer">
+    <span>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></span>
+    <div><a href="../tools/">Tools</a><a href="./">Articles</a><a href="../#privacy">Privacy</a><a href="feed.xml">RSS feed</a></div>
   </footer>
-  <script>
-    const articleSearch = document.getElementById('articleSearch');
-    const articleCards = Array.from(document.querySelectorAll('.article-card'));
-    const articleCount = document.getElementById('articleCount');
-    const noResults = document.getElementById('noResults');
-    function updateArticles() {
-      const query = articleSearch.value.trim().toLowerCase();
-      let visible = 0;
-      articleCards.forEach((card) => {
-        const match = !query || card.dataset.search.toLowerCase().includes(query);
-        card.hidden = !match;
-        if (match) visible += 1;
-      });
-      articleCount.textContent = visible + (visible === 1 ? ' article' : ' articles');
-      noResults.hidden = visible !== 0;
-    }
-    articleSearch.addEventListener('input', updateArticles);
-  </script>
 </body>
 </html>
-
-
