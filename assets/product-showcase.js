@@ -42,7 +42,8 @@
 
   function setPlaying(value) {
     playing = value;
-    rotation.textContent = value ? 'Pause' : 'Play';
+    rotation.dataset.playing = String(value);
+    rotation.title = value ? 'Pause rotation' : 'Start rotation';
     rotation.setAttribute('aria-label', value ? 'Pause product preview rotation' : 'Start product preview rotation');
     schedule();
   }
