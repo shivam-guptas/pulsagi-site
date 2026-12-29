@@ -187,7 +187,7 @@ summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; color: var(--site-accent); font-size: 22px; line-height: 1; }
 details[open] summary::after { content: "−"; }
 .site-footer { color: var(--site-muted); font-size: 14px; border-top: 1px solid var(--site-rule); padding-block: 34px; }
-.site-footer div { display: flex; gap: 20px; }
+.site-footer div { display: flex; flex-wrap: wrap; gap: 20px; }
 
 /* Directories */
 .directory-hero { position: relative; isolation: isolate; padding-block: clamp(48px,5vw,78px); }
@@ -263,6 +263,7 @@ button[aria-pressed]:hover { color: white; border-color: #ffffff63; }
   .filters { flex-basis: 100%; margin-bottom: 4px; }
   .filters button { font-size: 13px; padding: 7px 12px; }
   .site-footer { flex-direction: column-reverse; gap: 18px; font-size: 13px; }
+  .site-footer div { justify-content: center; }
   .slides button { padding: 7px 9px; font-size: 12px; }
   kbd { display: none; }
 }
