@@ -40,18 +40,7 @@
       toggle.focus();
     }
   });
-  document.querySelectorAll('[data-chat-link]').forEach(link => {
-    link.addEventListener('click', () => {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'chat_link_click',
-        destination_url: link.href,
-        link_source: link.dataset.chatLink,
-        link_text: link.textContent.trim(),
-        page_location: location.href
-      });
-    });
-  });
+
 })();
 const showcase = document.querySelector('.showcase');
 if (showcase) {
