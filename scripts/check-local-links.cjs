@@ -5,7 +5,7 @@ const { pathToFileURL, fileURLToPath } = require('node:url');
 
 const root = path.resolve(__dirname, '..');
 const pages = ['index.html', '404.html'];
-for (const dir of ['articles', 'tools']) {
+for (const dir of ['articles', 'tools', 'privacy', 'terms', 'security', 'trust', 'about', 'contact']) {
   for (const name of fs.readdirSync(path.join(root, dir))) {
     if (name.endsWith('.html')) pages.push(path.join(dir, name));
   }
@@ -14,7 +14,8 @@ for (const dir of ['articles', 'tools']) {
 let checked = 0;
 function check(file, ref, isAnchor = false) {
   if (!ref || ref.startsWith('#')) return;
-  const url = new URL(ref, pathToFileURL(path.join(root, file)));
+  const localRef = ref.startsWith('/') && !ref.startsWith('//') ? pathToFileURL(path.join(root, ref.slice(1))).href + (ref.endsWith('/') ? '/' : '') : ref;
+  const url = new URL(localRef, pathToFileURL(path.join(root, file)));
   if (url.protocol !== 'file:') return;
   if (isAnchor && url.pathname.endsWith('/')) url.pathname += 'index.html';
   const target = fileURLToPath(url);

@@ -1,223 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="author" content="Shivam Gupta" />
-  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-  <meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-  <meta name="theme-color" content="#070a11" />
-  <meta name="color-scheme" content="dark" />
-  <title>Pulsagi - Private AI Chat and Practical Browser Tools</title>
-  <meta name="description" content="Pulsagi offers private AI chat that runs in your browser plus practical tools for JSON, Salesforce, scam checks, and everyday digital work." />
-  <link rel="canonical" href="https://pulsagi.com/" />
-  <link rel="alternate" type="application/atom+xml" title="Pulsagi Articles Feed" href="https://pulsagi.com/articles/feed.xml" />
-  <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Pulsagi - Private AI Chat and Practical Browser Tools" />
-  <meta property="og:description" content="Explore private AI chat that runs in your browser along with practical tools for JSON, Salesforce, scam checks, and everyday digital work." />
-  <meta property="og:url" content="https://pulsagi.com/" />
-  <meta property="og:image" content="https://pulsagi.com/assets/images/pulsagi-chat/pulsagi-chat-hero.png" />
-  <meta property="og:image:alt" content="Pulsagi Chat showing a private AI interface running in the browser." />
-  <meta property="og:image:width" content="1536" />
-  <meta property="og:image:height" content="1024" />
-  <meta property="og:site_name" content="Pulsagi" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pulsagi - Private AI Chat and Practical Browser Tools" />
-  <meta name="twitter:description" content="Private browser AI chat plus practical tools for JSON, Salesforce workflows, scam checks, and everyday digital work." />
-  <meta name="twitter:image" content="https://pulsagi.com/assets/images/pulsagi-chat/pulsagi-chat-hero.png" />
-  <meta name="twitter:image:alt" content="Pulsagi Chat showing a private AI interface running in the browser." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Pulsagi",
-    "url": "https://pulsagi.com/",
-    "inLanguage": "en",
-    "description": "Private AI chat that runs in your browser, plus practical browser tools for developers and everyday digital work.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Pulsagi",
-      "url": "https://pulsagi.com"
-    }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Pulsagi - Private AI Chat and Practical Browser Tools",
-    "url": "https://pulsagi.com/",
-    "inLanguage": "en",
-    "description": "Pulsagi offers private AI chat that runs in your browser plus practical tools for JSON, Salesforce, scam checks, and everyday digital work.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Pulsagi",
-      "url": "https://pulsagi.com/"
-    },
-    "primaryImageOfPage": {
-      "@type": "ImageObject",
-      "url": "https://pulsagi.com/assets/images/pulsagi-chat/pulsagi-chat-hero.png"
-    },
-    "about": [
-      "Private AI chat",
-      "Browser AI tools",
-      "Salesforce productivity tools",
-      "JSON utilities",
-      "Scam checking tools"
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Pulsagi",
-    "url": "https://pulsagi.com",
-    "logo": "https://pulsagi.com/favicon.svg",
-    "email": "contact@pulsagi.com"
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Pulsagi Chat",
-    "applicationCategory": "CommunicationApplication",
-    "operatingSystem": "Web Browser",
-    "description": "Private AI chat that runs in the browser with local models, WebGPU acceleration, offline-ready support, and no cloud API fees.",
-    "url": "https://chat.pulsagi.com/",
-    "isAccessibleForFree": true,
-    "featureList": [
-      "Private browser-based AI chat",
-      "Local-first inference",
-      "Offline-ready after model download",
-      "No signup required",
-      "No API key required"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Does Pulsagi send messages to servers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pulsagi Chat runs the AI model on your device. The browser processes your messages locally and stores your chat history there."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need an account?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. You can start a conversation without an account or API key."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does first load take time?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Your browser downloads a compatible AI model the first time you use it. Later sessions can reuse the cached model."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it work on all devices?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on your available memory and browser support for WebGPU. Pulsagi Chat checks compatibility and helps you choose a model."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Pulsagi only for chat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pulsagi also offers browser tools and articles about AI, Salesforce, and software development."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What tools does Pulsagi include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You can check suspicious messages, inspect JSON, convert JSON to TOON, format Apex and SOQL, and analyze Salesforce logs and governor limits."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do the tools run in the browser?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The tools open in your browser. Some features, such as domain reputation checks, use online services."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need an account to use Pulsagi tools?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Open any tool from the directory to get started."
-      }
-    }
-  ]
-}
-  </script>
-
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag("js", new Date());
-    gtag("config", "G-S55MNPYJF8");
-  </script>
-  <script>
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-NFJXRZSV");
-  </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S55MNPYJF8"></script>
-  <link rel="stylesheet" href="assets/site-nav.css" />
-  <link rel="stylesheet" href="assets/portal.css" />
-  <script defer src="assets/site.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="author" content="Shivam Gupta">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f7faf5">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Pulsagi | Privacy-first technology, secure vault and private AI</title>
+<meta name="description" content="Protect your digital life with Pulsagi Vault, private AI chat and practical browser tools. Explore our security practices and privacy-first product ecosystem.">
+<link rel="canonical" href="https://pulsagi.com/">
+<link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Pulsagi Articles Feed" href="https://pulsagi.com/articles/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulsagi">
+<meta property="og:title" content="Pulsagi | Privacy-first technology, secure vault and private AI">
+<meta property="og:description" content="Protect your digital life with Pulsagi Vault, private AI chat and practical browser tools. Explore our security practices and privacy-first product ecosystem.">
+<meta property="og:url" content="https://pulsagi.com/">
+<meta property="og:image" content="https://pulsagi.com/assets/images/pulsagi-brand-social.png">
+<meta property="og:image:alt" content="Pulsagi: privacy-first products and an illustrative Vault preview using demo data">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pulsagi | Privacy-first technology, secure vault and private AI">
+<meta name="twitter:description" content="Protect your digital life with Pulsagi Vault, private AI chat and practical browser tools. Explore our security practices and privacy-first product ecosystem.">
+<meta name="twitter:image" content="https://pulsagi.com/assets/images/pulsagi-brand-social.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://pulsagi.com/#organization", "name": "Pulsagi", "url": "https://pulsagi.com/", "logo": "https://pulsagi.com/favicon.svg", "email": "contact@pulsagi.com", "founder": {"@type": "Person", "name": "Shivam Gupta", "url": "https://shivam.pulsagi.com/"}}, {"@type": "WebSite", "@id": "https://pulsagi.com/#website", "name": "Pulsagi", "url": "https://pulsagi.com/", "description": "Privacy-first products, encrypted personal storage, local-first AI and browser tools.", "publisher": {"@id": "https://pulsagi.com/#organization"}}, {"@type": "WebApplication", "name": "Pulsagi Vault", "url": "https://vault.pulsagi.com/", "applicationCategory": "SecurityApplication", "operatingSystem": "Web browser", "description": "Invitation-only beta for passwords, secure notes and sensitive text, with browser-side AES-256-GCM encryption.", "publisher": {"@id": "https://pulsagi.com/#organization"}}, {"@type": "WebApplication", "name": "Pulsagi Chat", "url": "https://chat.pulsagi.com/", "applicationCategory": "CommunicationApplication", "operatingSystem": "Web browser", "description": "Local-first browser AI with on-device inference on compatible devices.", "isAccessibleForFree": true}]}</script>
+<link rel="stylesheet" href="assets/site-nav.css">
+<link rel="stylesheet" href="assets/portal.css">
+<link rel="stylesheet" href="assets/brand.css">
+<script defer src="assets/site.js"></script>
+<script defer src="assets/analytics.js" data-analytics="public"></script>
 </head>
-<body>
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJXRZSV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <nav class="site-nav" aria-label="Main navigation">
+<body class="brand-page"><a class="skip-link" href="#main">Skip to content</a><nav class="site-nav" aria-label="Main navigation">
     <a class="nav-brand" href="./">Pulsagi</a>
     <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-links" aria-label="Toggle menu"></button>
     <ul class="site-nav-list" id="site-links">
-      <li><a href="./" aria-current="page">Home</a></li>
+      <li><a href="#products">Products</a></li>
       <li><a href="tools/">Tools</a></li>
       <li><a href="articles/">Articles</a></li>
-      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="trust/">Trust Center</a></li>
     </ul>
-    <a class="nav-chat" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="nav-cta">Open Chat</a>
-  </nav>
-  <main>
-    <section class="welcome" id="about">
-      <img class="pulse" srcset="assets/images/pulse-small.webp 800w, assets/images/pulse.webp 2000w" sizes="(max-width: 760px) 104vw, min(57vw, 781px)" src="assets/images/pulse.webp" width="2000" height="1480" fetchpriority="high" alt="" />
-      <div class="intro">
-        <div class="eyeline">Local-first AI</div>
-        <h1>Private AI chat.<br /><span>In your browser.</span></h1>
-        <p>Chat with AI that runs on your device. Explore free browser tools for JSON, Salesforce, and online safety.</p>
-        <div class="actions">
-          <a class="action primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="hero-start-chatting"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/></svg> Start chatting</a>
-          <a class="action" href="#tools-ecosystem"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> Explore tools</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="tools-ecosystem">
+    <a class="nav-chat nav-vault" href="https://vault.pulsagi.com/">Explore Vault</a>
+  </nav><main id="main" class="brand-main"><section class="brand-hero" id="about"><div class="hero-copy"><p class="brand-kicker">Privacy-first technology</p><h1>Your digital life <em>deserves privacy.</em></h1><p class="hero-lead">Protect what matters with encrypted personal storage, private AI and useful browser tools. Technology that puts you in control.</p><div class="brand-actions"><a class="brand-button primary" href="https://vault.pulsagi.com/">Explore Pulsagi Vault</a><a class="brand-button secondary" href="#products">Explore products</a></div><p class="micro">Pulsagi Vault is currently in invitation-only beta.</p></div><div class="vault-visual" aria-label="Illustrative preview of Pulsagi Vault, with sample records">
+  <div class="vault-window"><div class="window-chrome"><span class="dots" aria-hidden="true">● ● ●</span><span>vault.pulsagi.com</span><span class="demo">Demo data</span></div>
+  <div class="window-body"><div class="window-sidebar"><div class="window-brand"><img src="assets/vault-mark.svg" width="28" height="28" alt=""> Vault</div><span class="selected">All records</span><span>Passwords</span><span>Notes</span><span>Sensitive info</span><span class="window-bottom">Settings</span></div><div class="window-content"><div class="window-title">All records</div><div class="fake-search">Search your vault</div>
+  <div class="record"><span class="record-mark">E</span><div><b>Personal email</b><small>Login · demo@example.com</small></div><span class="masked">••••</span></div>
+  <div class="record"><span class="record-mark note">N</span><div><b>Travel checklist</b><small>Secure note</small></div><span>›</span></div>
+  <div class="record"><span class="record-mark secret">W</span><div><b>Home Wi-Fi</b><small>Sensitive information</small></div><span class="masked">••••</span></div>
+  </div></div></div><div class="encryption-note"><span aria-hidden="true">✓</span><div><b>Encrypted before syncing</b><small>AES-256-GCM in your browser</small></div></div></div></section><section class="assurance-strip" aria-label="Our security principles"><div><strong>Browser-side encryption</strong><small>For Vault contents</small></div><div><strong>Local-first AI</strong><small>For supported Chat models</small></div><div><strong>Transparent practices</strong><small>Security and privacy documentation</small></div></section><section class="brand-section" id="products"><div class="brand-heading"><h2>One brand. More control.</h2><p>Find the right product for your digital life.</p></div><div class="products-grid"><article class="product-card vault-card"><div class="product-name"><img src="assets/vault-mark.svg" width="46" height="46" alt=""><div><h3>Pulsagi Vault</h3><p class="product-status">Flagship · Private beta</p></div></div><p>Keep passwords, private notes and sensitive text in a personal encrypted vault.</p><ul><li>AES-256-GCM browser-side encryption</li><li>Optional authenticator-based MFA</li><li>Encrypted backups and offline recovery</li></ul><a class="brand-button primary" href="https://vault.pulsagi.com/">Visit Vault</a></article><article class="product-card"><div class="product-name"><span class="feature-icon" aria-hidden="true">✦</span><h3>Pulsagi Chat</h3></div><p>Run AI models directly in a compatible browser. Conversations and inference stay on your device in local-model mode.</p><p class="product-detail">Works offline after a compatible model is cached.</p><a class="text-link" href="https://chat.pulsagi.com/">Explore private AI →</a></article><article class="product-card"><div class="product-name"><span class="feature-icon" aria-hidden="true">{}</span><h3>Pulsagi Tools</h3></div><p>Practical utilities for JSON, Salesforce development and online safety. Some features use online services.</p><p class="product-detail">No account required for the tool directory.</p><a class="text-link" href="tools/">Explore browser tools →</a></article></div></section><section class="brand-section privacy-band" id="privacy"><div><p class="brand-kicker">Trust & transparency</p><h2>Privacy by design.<br>Security by default.</h2><p>We document how our products handle data, what safeguards they implement, and where their limitations lie. Our goal is to help you make informed decisions.</p><a class="brand-button secondary" href="trust/">Visit the Trust Center</a></div><div class="trust-list"><a href="security/"><strong>Security practices</strong><span>Encryption, account protection and reporting vulnerabilities.</span></a><a href="privacy/"><strong>Privacy Policy</strong><span>What information we process and how you control analytics.</span></a><a href="https://vault.pulsagi.com/security"><strong>Vault technical documentation</strong><span>Architecture, cryptographic reference and recovery options.</span></a><a href="terms/"><strong>Terms of Service</strong><span>Scope, responsibilities and beta limitations.</span></a></div></section><section class="block" id="tools-ecosystem">
       <div class="block-heading">
         <h2>Browser tools</h2>
         <a href="tools/">View all tools <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
@@ -248,9 +80,7 @@
           <p>Find potential Salesforce governor limit issues in Apex code.</p>
         </a>
       </div>
-    </section>
-
-    <section class="block" id="latest-articles">
+    </section><section class="block" id="latest-articles">
       <div class="block-heading">
         <h2>Latest articles</h2>
         <a href="articles/">All articles <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
@@ -284,71 +114,4 @@
           <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </a>
       </div>
-    </section>
-
-    <section class="block split" id="privacy">
-      <div>
-        <div class="eyeline">Privacy</div>
-        <h2>Your chats stay on your device.</h2>
-        <p>Choose a model that fits your device and download it once. Your browser runs the model, generates replies, and saves your chat history locally.</p>
-        <p>Once the model is cached, you can keep chatting offline. Clearing your browser data can remove your model and conversations.</p>
-        <a class="action primary" href="https://chat.pulsagi.com/" target="_blank" rel="noopener noreferrer" data-chat-link="privacy-chat">Open Pulsagi Chat <svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-      </div>
-      <div class="showcase" aria-label="Pulsagi Chat screenshots">
-        <img src="assets/images/pulsagi-chat/pulsagi-chat-answer.png" alt="Pulsagi Chat answering a Python question with a private browser chat interface." width="1586" height="992" loading="lazy" decoding="async" />
-        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-hero.png" alt="Pulsagi Chat model selection view showing local model recommendations for the browser." width="1536" height="1024" loading="lazy" decoding="async" />
-        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-conversation.png" alt="Pulsagi Chat conversation view with a local explanation about transformers." width="1536" height="1024" loading="lazy" decoding="async" />
-        <img hidden src="assets/images/pulsagi-chat/pulsagi-chat-benefits.png" alt="Pulsagi Chat landing screen highlighting privacy, offline use, transparency, and fast performance." width="1536" height="1024" loading="lazy" decoding="async" />
-        <div class="slides">
-          <button type="button" aria-pressed="true">Answers</button>
-          <button type="button" aria-pressed="false">Models</button>
-          <button type="button" aria-pressed="false">Chat</button>
-          <button type="button" aria-pressed="false">Features</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="block split questions">
-      <h2>Common questions</h2>
-      <div>
-        <details name="faq">
-          <summary>Does Pulsagi send messages to servers?</summary>
-          <p>Pulsagi Chat runs the AI model on your device. The browser processes your messages locally and stores your chat history there.</p>
-        </details>
-        <details name="faq">
-          <summary>Do I need an account?</summary>
-          <p>No. You can start a conversation without an account or API key.</p>
-        </details>
-        <details name="faq">
-          <summary>Why does first load take time?</summary>
-          <p>Your browser downloads a compatible AI model the first time you use it. Later sessions can reuse the cached model.</p>
-        </details>
-        <details name="faq">
-          <summary>Does it work on all devices?</summary>
-          <p>It depends on your available memory and browser support for WebGPU. Pulsagi Chat checks compatibility and helps you choose a model.</p>
-        </details>
-        <details name="faq">
-          <summary>Is Pulsagi only for chat?</summary>
-          <p>Pulsagi also offers browser tools and articles about AI, Salesforce, and software development.</p>
-        </details>
-        <details name="faq">
-          <summary>What tools does Pulsagi include?</summary>
-          <p>You can check suspicious messages, inspect JSON, convert JSON to TOON, format Apex and SOQL, and analyze Salesforce logs and governor limits.</p>
-        </details>
-        <details name="faq">
-          <summary>Do the tools run in the browser?</summary>
-          <p>Yes. The tools open in your browser. Some features, such as domain reputation checks, use online services.</p>
-        </details>
-        <details name="faq">
-          <summary>Do I need an account to use Pulsagi tools?</summary>
-          <p>No. Open any tool from the directory to get started.</p>
-        </details>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <span>&copy; 2026 Pulsagi &middot; Built by <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></span>
-    <div><a href="tools/">Tools</a><a href="articles/">Articles</a><a href="#privacy">Privacy</a><a href="articles/feed.xml">RSS feed</a><a href="mailto:contact@pulsagi.com">Contact</a></div>
-  </footer>
-</body>
-</html>
+    </section><section class="brand-section brand-faq"><div class="brand-heading"><h2>Common questions</h2></div><div><details><summary>Can I use Pulsagi Vault today?</summary><p>Vault is an invitation-only beta. Public registrations and paid plans are not enabled. <a href="https://vault.pulsagi.com/">Visit the product page</a> for details.</p></details><details><summary>Are all Pulsagi products entirely offline?</summary><p>No. Pulsagi Chat uses supported local models; Vault uses encrypted cloud synchronization and sign-in services. Some browser tools use external services. See our <a href="privacy/">Privacy Policy</a> and each product’s documentation.</p></details><details><summary>Can Pulsagi recover my Vault master passphrase?</summary><p>No server-side master passphrase recovery is available. Keep a strong passphrase and encrypted backup. See the <a href="https://vault.pulsagi.com/security">Vault security overview</a>.</p></details><details><summary>Has Vault been independently audited?</summary><p>Not yet. Vault is in private beta. We publish its security design and limitations, and welcome responsible vulnerability reports.</p></details></div></section></main><footer class="site-footer brand-footer"><div class="footer-identity"><a class="footer-brand" href="./">Pulsagi</a><span>Privacy by design. Security by default.</span><span>&copy; 2026 Pulsagi · <a href="https://shivam.pulsagi.com" rel="author">Shivam Gupta</a></span></div><div class="footer-directory"><a href="tools/">Tools</a><a href="articles/">Articles</a><a href="articles/feed.xml">RSS feed</a></div><div class="brand-footer-links"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="security/">Security</a><a href="trust/">Trust Center</a><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/#analytics-settings">Analytics settings</a></div></footer></body></html>
