@@ -9,7 +9,7 @@ Pulsagi publishes browser-based tools and long-form technical articles by Shivam
 - **Website**: https://pulsagi.com
 - **Founded**: 2026
 - **Focus**: AI tools, Salesforce architecture, developer utilities, software delivery, and practical safety workflows
-- **Contact**: er.shivam.guptas@gmail.com
+- **Contact**: contact@pulsagi.com
 
 ## Links
 
@@ -23,7 +23,7 @@ Pulsagi publishes browser-based tools and long-form technical articles by Shivam
 - Salesforce Governor Limit Analyzer: https://pulsagi.com/tools/salesforce-governor-limit-analyzer.html
 - Salesforce Apex Log Analyzer: https://pulsagi.com/tools/apex-log-analyzer.html
 - Founder profile: https://shivam.pulsagi.com
-- Contact: mailto:er.shivam.guptas@gmail.com
+- Contact: mailto:contact@pulsagi.com
 
 ## Tools
 
