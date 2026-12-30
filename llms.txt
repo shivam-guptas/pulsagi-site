@@ -2,7 +2,7 @@
 
 > Privacy-first technology: encrypted personal storage, private AI, developer utilities and technical articles.
 
-Pulsagi is a privacy-first technology project by Shivam Gupta. Its flagship Pulsagi Vault is an invitation-only beta with encrypted personal storage, browser-side AES-256-GCM encryption and portable backups. Pulsagi Chat runs compatible local models in the browser.
+Pulsagi is a privacy-first technology project by Shivam Gupta. Its flagship Pulsagi Vault is an invitation-only beta with browser-side AES-256-GCM encryption, Argon2id passphrase protection and portable encrypted backups. Supported browser-to-Cloudflare connections can negotiate hybrid post-quantum TLS (X25519 + ML-KEM-768); this is separate from vault-record encryption and is not a guarantee of whole-system quantum resistance. Pulsagi Chat runs compatible local models in the browser.
 
 ## About Pulsagi
 
