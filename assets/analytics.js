@@ -81,7 +81,7 @@
     const anchor = event.target.closest?.('a[href]');
     if(!anchor) return;
     const target = new URL(anchor.href);
-    const product = target.origin === 'https://vault.pulsagi.com' ? 'vault' : target.origin === 'https://chat.pulsagi.com' ? 'chat' : null;
+    const product = (target.origin === 'https://vault.pulsagi.com' || (target.origin === location.origin && target.pathname === '/vault/')) ? 'vault' : (target.origin === 'https://chat.pulsagi.com' || (target.origin === location.origin && target.pathname === '/chat/')) ? 'chat' : null;
     if(product) send('event',product === 'chat' ? 'chat_link_click' : 'vault_link_click',{send_to:property,product,link_source:anchor.classList.contains('nav-vault')?'navigation':'page',page_location:location.origin+location.pathname,page_referrer:''});
   });
   window.addEventListener('storage', event => {
