@@ -110,14 +110,18 @@ body.workspace-dark {
 
 /* Safety checks and the converter use light report surfaces. */
 body.workspace-light {
-  background: #f3f6fb;
-  --ink: #131a29;
-  --muted: #4f6076;
-  --line: #dce3ee;
+  --site-bg: #e5f0e7;
+  --site-ink: #153b31;
+  --site-accent: #176b50;
+  --site-muted: #536b61;
+  background: #f7faf5;
+  --ink: #153b31;
+  --muted: #536b61;
+  --line: #d7e2d9;
   --border: var(--line);
   --surface: white;
-  --accent: #165d98;
-  --accent-dark: #103c6a;
+  --accent: #176b50;
+  --accent-dark: #155b4b;
 }
 .workspace-light > :is(.wrap,.tool-guide,.tool-related-articles) {
   width: min(var(--site-width),90%);
@@ -135,24 +139,10 @@ body.workspace-light {
   border: 0;
   box-shadow: none;
 }
-.workspace-light .hero::before {
-  content: "";
-  display: block;
-  position: absolute;
-  inset: 0 0 0 37%;
-  width: auto;
-  height: auto;
-  transform: none;
-  z-index: -1;
-  pointer-events: none;
-  border: 0;
-  border-radius: 0;
-  background: url(images/wave.webp) center / cover no-repeat;
-  mask-image: linear-gradient(90deg,transparent 8%,#000 90%);
-  opacity: .7;
-  mix-blend-mode: screen;
-}
-.workspace-light .hero::after { display: none; }
+.workspace-light .hero::before,.workspace-light .hero::after { display: none; }
+.workspace-light :is(.hero,.tool-header) p { color:#435e51; }
+body.workspace-light :is(button.primary,.btn.primary,.btn-primary,#analyzeBtn,.mode-btn.active) { background:#155b4b; color:white; }
+body.workspace-light :is(button.primary,.btn.primary,.btn-primary,#analyzeBtn,.mode-btn.active):hover { background:#20745c; color:white; }
 .workspace-light .hero :is(.hero-content,.hero-copy) {
   padding: 0;
   max-width: 760px;
@@ -168,7 +158,7 @@ body.workspace-light {
   color: var(--site-accent);
   margin: 0 0 16px;
 }
-.workspace-light .hero :is(.trust-row,.hero-badges) { color: #b3bfd0; }
+.workspace-light .hero :is(.trust-row,.hero-badges) { color: #536b61; }
 .workspace-light .hero .btn-primary { margin-top: 22px; border-radius: 28px; }
 .workspace-light :is(.workspace-card,.results-card,.section-card,.tool-guide,.tool-related-articles) {
   border-color: var(--line);
@@ -182,14 +172,13 @@ body.workspace-light {
 .workspace-light :is(.tool-guide,.tool-related-articles) :is(p,li,dt,dd) { color: var(--muted); }
 .workspace-light .tool-related-articles a { color: var(--accent); }
 .workspace-light .hero .eyebrow svg { color: inherit; }
-.workspace-light .mode-btn:not(.active) { background: #ffffff12; color: white; border-color: #ffffff45; }
+.workspace-light .mode-btn:not(.active) { background: #fff; color: #155b4b; border-color: #b5cfbf; }
 .workspace-light .mode-switch { justify-content: flex-start; }
 
 @media (max-width: 800px) {
   .workspace-dark > :is(.wrap,.container), .workspace-light > :is(.wrap,.tool-guide,.tool-related-articles) { width: 92%; }
   .workspace-light > .wrap { padding-top: 18px; }
   .workspace-light .hero { padding: 24px 20px; }
-  .workspace-light .hero::before { opacity: .24; }
   .workspace-dark :is(.layout,.grid,.tool-workspace) { grid-template-columns: minmax(0,1fr); }
   body :is(.hero,.tool-header) p { font-size: .94rem; }
   body :is(.controls,.toolbar,.input-tools,.tool-actions,.panelHead,.actions) { flex-wrap: wrap; }

@@ -1,9 +1,2 @@
-/* Shared product navigation with the existing Vault color palette. */
-.vault-product-page nav.site-nav{position:relative; color:#163d32;background:#f7faf5;border-color:#dce5dc}
-.vault-product-page nav.site-nav a,.vault-product-page nav.site-nav a:visited{color:#3c5c50}
-.vault-product-page nav.site-nav .nav-brand,.vault-product-page nav.site-nav .nav-brand:visited{color:#143b32}
-.vault-product-page nav.site-nav .nav-vault,.vault-product-page nav.site-nav .nav-vault:visited{background:#155b4b;color:white;border-color:#155b4b}
-.vault-product-page nav.site-nav a:hover,.vault-product-page nav.site-nav a[aria-current]{color:#176b50}
-.vault-product-page nav.site-nav .nav-vault:hover{color:white;background:#20745c}
-@media(max-width:900px){.vault-product-page nav.site-nav .site-nav-list{background:#f7faf5;border-bottom:1px solid #c9dccd;z-index:10}}
-@media(max-width:400px){.vault-product-page nav.site-nav .nav-brand{font-size:19px}.vault-product-page nav.site-nav .nav-chat{padding:0 10px}}
+/* Allow space for the fixed navigation shared by all public pages. */
+body.vault-product-page { padding-top: var(--nav-height); }
