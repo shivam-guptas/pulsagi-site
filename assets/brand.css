@@ -1,12 +1,6 @@
-/* Standalone brand and trust pages; legacy tool/article layouts retain their CSS. */
+/* Shared styles for the public product, directory and trust pages. */
 html:has(body.brand-page) { color-scheme:light; scroll-behavior:smooth; }
 body.brand-page { --site-bg:#f7faf5; --site-ink:#153b31; --site-muted:#536b61; --site-accent:#176b50; --site-rule:#d7e2d9; --site-width:1200px; background:var(--site-bg); color:var(--site-ink); }
-.brand-page nav.site-nav { color:#163d32; background:rgb(247 250 245 / .96); border-color:#dce5dc; }
-.brand-page nav.site-nav a,.brand-page nav.site-nav a:visited { color:#3c5c50; }
-.brand-page nav.site-nav .nav-brand, .brand-page nav.site-nav .nav-brand:visited {color:#143b32;}
-.brand-page nav.site-nav a:hover,.brand-page nav.site-nav a[aria-current] {color:#176b50;}
-.brand-page nav.site-nav .nav-vault,.brand-page nav.site-nav .nav-vault:visited {background:#155b4b;color:white;border-color:#155b4b;}
-.brand-page nav.site-nav .nav-vault:hover {background:#20745c;}
 .brand-page .skip-link {position:absolute;left:20px;top:-200px;padding:12px;background:#fff;color:#155b4b;border-radius:8px;z-index:1300;}
 .brand-page .skip-link:focus {top:80px;}
 .brand-main { overflow:visible; min-height:60vh; }
@@ -131,7 +125,6 @@ body.brand-page { --site-bg:#f7faf5; --site-ink:#153b31; --site-muted:#536b61; -
 .contact-grid a{display:block;margin-top:12px;}
 @media(max-width:1000px){.brand-hero{gap:28px}.window-sidebar{font-size:10px;padding-inline:6px}.window-content{padding:18px 12px}.products-grid{grid-template-columns:1.15fr 1fr 1fr}.product-card{padding:22px 18px}.product-name h3{font-size:20px}.privacy-band{padding:28px}}
 @media(max-width:900px){
-  .brand-page nav.site-nav .site-nav-list{background:#f7faf5;border-bottom:1px solid #c9dccd;}
   .brand-hero{grid-template-columns:1fr;padding:45px 0 34px;gap:28px;}
   .hero-copy h1{font-size:clamp(44px,10vw,65px);}
   .hero-lead{margin-top:17px;}
@@ -238,4 +231,34 @@ body.brand-page { --site-bg:#f7faf5; --site-ink:#153b31; --site-muted:#536b61; -
 }
 @media(prefers-reduced-motion:reduce) {
   .product-showcase.is-enhanced .product-showcase-slide { transition:none; }
+}
+
+/* Public Tools and Articles directories */
+.directory-page .directory-hero { padding-block:clamp(32px,5vw,60px) 28px; text-align:left; }
+.directory-page .directory-hero::before { display:none; }
+.directory-page .directory-hero h1 { font-size:clamp(38px,5vw,64px); font-weight:680; letter-spacing:-.055em; }
+.directory-page .directory-hero p { color:var(--site-muted); max-width:680px; margin:14px 0 0; }
+.directory-page .search-box { background:white; border-color:#b7cdbf; color:#536b61; margin:24px 0 0; }
+.directory-page .search-box:focus-within { border-color:#176b50; box-shadow:0 0 0 3px #176b5022; }
+.directory-page .search-box input { color:#153b31; }
+.directory-page .search-box input::placeholder { color:#61776a; }
+.directory-page kbd { border-color:#d1ded3; }
+.directory-page .filters button { background:white; border-color:#c7d8ca; color:#3c5c50; min-height:42px; }
+.directory-page .filters button[aria-pressed=true] { background:#155b4b; border-color:#155b4b; color:white; }
+.directory-page .filters button[aria-pressed=false]:hover { background:#e5f0e7; border-color:#93b9a5; color:#155b4b; }
+.directory-page .tool-card:hover > svg,.directory-page .article-card:hover > svg { color:#176b50; }
+.directory-page .article-card img { mix-blend-mode:normal; filter:none; }
+.directory-page .article-card .byline { color:#536b61; }
+.directory-page .feed:hover { color:#104c3a; }
+.directory-page .directory { padding-bottom:44px; }
+.directory-page .eyeline::before { background:#176b50; box-shadow:0 0 0 4px #176b5018; }
+.directory-page .actions { justify-content:flex-start; }
+.directory-page .action { background:white; border-color:#bfd2c4; color:#155b4b; }
+.directory-page .action.primary { background:#155b4b; color:white; }
+.directory-page .recovery section { background:white; border-color:#d7e2d9; }
+@media(max-width:760px) {
+  .directory-page .directory-hero { padding-block:32px 22px; }
+  .directory-page .directory-hero .eyeline { justify-content:flex-start; }
+  .directory-page .search-box { width:100%; }
+  .directory-page .toolbar { padding-block:18px; }
 }
