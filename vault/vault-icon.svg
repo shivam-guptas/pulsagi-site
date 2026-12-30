@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pulsagi Vault">
+  <rect width="64" height="64" rx="15" fill="#155b4b"/>
+  <path d="M19 12h15c11 0 18 7.2 18 17.7C52 40.1 44.8 47 34 47h-5v6H19a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z" fill="#c7f6dc"/>
+  <path d="M34 21.5a6.5 6.5 0 0 0-2.9 12.3l-2.2 7h10.2l-2.2-7A6.5 6.5 0 0 0 34 21.5Z" fill="#155b4b"/>
+</svg>

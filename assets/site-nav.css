@@ -103,7 +103,7 @@ nav.site-nav .nav-chat::after {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 13 13 3M3 3h10v10' fill='none' stroke='white' stroke-linecap='round' stroke-width='1.7'/%3E%3C/svg%3E");
 }
 nav.site-nav .menu-button { display: none; }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   :root { --site-pad: 5vw; --nav-height: 66px; }
   nav.site-nav { grid-template-columns: 1fr auto auto; gap: 12px; }
   nav.site-nav .nav-brand, nav.site-nav .nav-brand:visited { font-size: 21px; gap: 4px; }
@@ -141,7 +141,7 @@ nav.site-nav .menu-button { display: none; }
   nav.site-nav .nav-chat { grid-column: 2; grid-row: 1; }
   nav.site-nav .menu-button { grid-column: 3; grid-row: 1; }
 }
-@media (max-width: 760px) and (scripting: none) {
+@media (max-width: 900px) and (scripting: none) {
   :root { --nav-height: 108px; }
   nav.site-nav { padding-bottom: 42px; }
   nav.site-nav .menu-button { display: none; }
@@ -175,7 +175,7 @@ nav.site-nav .nav-vault:hover { background: #207761; border-color: #72c9ac; }
   nav.site-nav .nav-chat, nav.site-nav .nav-chat:visited { padding-inline:11px; font-size:12px; }
   nav.site-nav a { font-size:13px; }
 }
-@media(max-width:760px) {
+@media(max-width:900px) {
   nav.site-nav .site-nav-list { gap:4px; }
   .site-footer.brand-footer { align-items:center; text-align:center; }
   .site-footer.brand-footer .brand-footer-links { justify-content:center; }
@@ -185,7 +185,7 @@ nav.site-nav .nav-vault:hover { background: #207761; border-color: #72c9ac; }
   nav.site-nav .nav-chat,nav.site-nav .nav-chat:visited {padding-inline:9px}
   nav.site-nav {gap:6px}
 }
-@media (max-width:760px) and (scripting:none) {
+@media (max-width:900px) and (scripting:none) {
   nav.site-nav .menu-button[aria-expanded=false] ~ ul { display:flex; gap:6px; }
   nav.site-nav li a { font-size:12px; }
 }
@@ -198,3 +198,5 @@ nav.site-nav .nav-vault:hover { background: #207761; border-color: #72c9ac; }
 .pulsagi-analytics-notice div {display:flex; gap:8px; flex-wrap:wrap;}
 .pulsagi-analytics-notice button {border:1px solid #a8c9bc; border-radius:8px; background:white; color:#155b4b; padding:9px 13px; cursor:pointer; font:650 14px/1.3 var(--site-font);}
 .pulsagi-analytics-notice button:first-child {background:#155b4b; color:white;}
+
+@media (max-width: 900px) and (scripting: none) { nav.site-nav .site-nav-list { gap: 5px; } nav.site-nav li a { font-size: 12px; line-height: 1.15; text-align: center; } }

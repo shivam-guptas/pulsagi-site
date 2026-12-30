@@ -14,8 +14,10 @@ Pulsagi is a privacy-first technology project by Shivam Gupta. Its flagship Puls
 ## Links
 
 - Homepage: https://pulsagi.com
-- Pulsagi Vault (invitation-only beta): https://vault.pulsagi.com/
-- Pulsagi Chat: https://chat.pulsagi.com/
+- Pulsagi Vault (invitation-only beta): https://pulsagi.com/vault/
+- Pulsagi Chat: https://pulsagi.com/chat/
+- Vault application: https://vault.pulsagi.com/app
+- Chat application: https://chat.pulsagi.com/
 - Privacy: https://pulsagi.com/privacy/
 - Terms: https://pulsagi.com/terms/
 - Security: https://pulsagi.com/security/

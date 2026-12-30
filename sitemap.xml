@@ -450,4 +450,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://pulsagi.com/vault/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/chat/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/privacy/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/terms/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/security/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/security/continuity/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/security/disclosure/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://pulsagi.com/vault/security/whitepaper.md</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
