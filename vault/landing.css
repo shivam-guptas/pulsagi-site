@@ -19,12 +19,10 @@
 .hero h1{font-size:clamp(3.05rem,4.8vw,4.6rem);font-weight:760;line-height:1.03;letter-spacing:-.057em;max-width:620px;color:#152b2b}
 .hero h1 em{color:#247358;display:block;font-weight:760}
 .hero .lead{font-size:18px;color:#48645d;line-height:1.58;max-width:510px;margin-top:21px}
-.hero-pricing{margin-top:25px;column-gap:16px;row-gap:6px;align-items:center;container-type:inline-size}
+.hero-pricing{margin-top:25px;gap:8px 16px;align-items:center}
 .hero-price{font-size:39px;color:#152b2b;letter-spacing:-.055em;white-space:nowrap}
 .hero-price small{font-size:16px;font-weight:600;color:#47645a}
-.hero-pricing .hero-price{display:inline-flex;align-items:baseline;gap:9px}
-.hero-plus{display:inline-flex;align-items:baseline;white-space:nowrap;font-size:16px;font-weight:650;color:var(--green);border-left:1px solid #abcabb;padding-left:16px}
-.hero-plus strong{font-size:23px;letter-spacing:-.045em;margin-left:7px}
+.trial-label{background:#d3efdc;color:#15533e;border:1px solid #b6dfc6;border-radius:100px;padding:5px 12px;font-size:14px;font-weight:700;white-space:nowrap}
 .cta-row{margin-top:23px;gap:11px}
 .hero .btn-primary{background:#175c4b;color:white;border-color:#175c4b;padding:16px 23px;border-radius:12px;min-height:52px;box-shadow:0 8px 18px #10553c24}
 .hero .btn-outline{background:#ffffffa8;border-color:#a6c8b4;color:#205944;padding:16px 23px;border-radius:12px;min-height:52px}
@@ -38,52 +36,32 @@
 .trust{background:#fff;border-bottom:1px solid #dce8dc}.trust-grid{padding:21px 0}
 .section{padding:73px 0}.feature{min-height:222px}.sect-head{margin-bottom:31px}
 .pricing{background:linear-gradient(180deg,#fff,#f3f9f5)}
-.pricing .sect-head p{max-width:545px;margin-inline:auto}
-.pricing .plan{background:white;border:1px solid #cedfd6;box-shadow:0 10px 35px #143c2f09;gap:0}
-.pricing .plan.featured{background:linear-gradient(135deg,#185947,#103c35 78%);border-color:#164d40;color:white;box-shadow:0 12px 32px #143c2f1a}
-.plan-heading{display:flex;align-items:center;gap:9px;flex-wrap:wrap;min-height:30px}
-.plan-heading svg{fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.featured .plan-heading svg{stroke:var(--mint)}
-.plan-heading h3{font-size:24px;letter-spacing:-.035em}
-.plan-heading .plan-tag{align-self:center;margin-left:auto;background:#cbf8db;color:#174936}
-.pricing .plan-price{font-size:clamp(49px,5vw,62px);margin:18px 0 21px;line-height:1.05}
-.pricing .plan-price small{font-size:16px;font-weight:500}
-.pricing .plan .btn{border-radius:100px;min-height:50px;margin:0}
-.plan .btn-outline:hover{background:#eff8f1}
-.plan .btn-light:hover{background:#d5ffe7}
-.pricing .plan ul{margin:24px 0;gap:13px;font-size:16px;line-height:1.45}
-.pricing .plan li{align-items:flex-start}
-.pricing .plan p{border-top:1px solid #dce8df;margin-top:auto;padding-top:17px;line-height:1.5}
-.pricing .featured ul{color:white}
-.pricing .featured p,.pricing .featured small{color:#d1ebe0;border-color:#ffffff38}
-.featured .check{background:#ffffff1c;color:#acfac8}
+.vault-offer{display:grid;grid-template-columns:42% 58%;max-width:912px;margin:auto;overflow:hidden;border-radius:24px;background:#fff;border:1px solid #cedfd6;box-shadow:0 12px 32px #143c2f10}
+.offer-details,.offer-features{padding:clamp(28px,3.6vw,48px);display:flex;flex-direction:column;justify-content:center}
+.offer-details{background:linear-gradient(135deg,#185947,#103c35 82%);color:#fff}
+.offer-brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:700;letter-spacing:-.025em}
+.offer-price{margin:22px 0 14px;font-size:72px;font-weight:700;letter-spacing:-.06em;line-height:1}
+.offer-price span{font-size:16px;letter-spacing:0;font-weight:500;color:#d1ebe0;white-space:nowrap}
+.offer-trial{color:#d1ebe0;font-size:15px}
+.offer-trial strong{font-size:19px;color:#fff}
+.offer-details .btn{border-radius:100px;min-height:50px;margin:25px 0 10px}
+.offer-details .btn:hover{background:#d5ffe7}
+#trial-status{color:#d1ebe0;text-align:center;font-size:13px}
+.offer-features ul{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:15px;color:#304d45}
+.offer-features li{display:flex;align-items:flex-start;gap:12px;line-height:1.45}
 .pricing .price-note{max-width:850px;margin-top:22px;font-size:14px}
 @media(max-width:800px){
- .pricing .plans{max-width:520px}
- .pricing .sect-head{max-width:520px}
- .pricing .sect-head p{margin-left:0}
+ .pricing .sect-head,.vault-offer{max-width:520px}
+ .vault-offer{grid-template-columns:100%}
+ .offer-details,.offer-features{padding:26px}
+ .offer-price{font-size:60px;margin:16px 0 12px}
+ .offer-features ul{margin-top:17px;gap:12px;font-size:15px}
 }
-@container (max-width:425px){
- .hero-pricing .hero-price{font-size:31px;gap:6px}
- .hero-price small,.hero-plus{font-size:14px}
- .hero-plus{padding-left:9px}
- .hero-plus strong{font-size:19px;margin-left:5px}
-}
-@container (max-width:339px){
- .hero-pricing .hero-price{width:100%}
- .hero-plus{border:0;padding:0}
-}
-@media(max-width:480px){
+@media(max-width:390px){
  .hero-pricing{column-gap:10px}
- .pricing .plan{padding:23px}
- .pricing .plan ul{font-size:15px}
- .plan-heading h3{font-size:21px}
- .plan-heading .plan-tag{font-size:11px;padding:4px 9px}
-}
-@media(max-width:365px){
- .hero-pricing{row-gap:2px}
- .pricing .plan{padding:19px}
- .plan-heading{gap:6px}
+ .trial-label{padding:4px 9px;font-size:13px}
+ .offer-details,.offer-features{padding:21px}
+ .hero .cta-row .btn{padding-inline:12px;font-size:14px}
 }
 @media(max-width:1050px){.navlinks{gap:14px}.nav{gap:14px}.region-select{max-width:104px;padding:8px}.nav-actions{gap:8px}.hero-grid{gap:29px}.hero h1{font-size:clamp(2.9rem,5vw,4.2rem)}}
 @media(max-width:800px){.nav-actions .signin{display:none}.nav-actions .btn{padding:10px 12px}.nav{min-height:69px;gap:8px}.region-wrap{font-size:12px}.region-select{max-width:94px;min-height:39px}.hero-grid{grid-template-columns:1fr;padding:43px 0 44px;min-height:auto;gap:16px}.hero h1{font-size:clamp(3rem,9.6vw,4.4rem)}.hero .lead{font-size:17px}.hero-pricing{margin-top:21px}.hero-price{font-size:36px}.hero .btn-primary,.hero .btn-outline{padding:14px 17px;min-height:49px}.hero-kicker{font-size:11px}.visual{padding:22px 2px 26px}.section{padding:53px 0}.trust-grid{padding:16px 0}.feature{min-height:auto}.nav .logo{font-size:18px}}
