@@ -247,6 +247,7 @@ body.brand-page { --site-bg:#f7faf5; --site-ink:#153b31; --site-muted:#536b61; -
 .directory-page .filters button[aria-pressed=true] { background:#155b4b; border-color:#155b4b; color:white; }
 .directory-page .filters button[aria-pressed=false]:hover { background:#e5f0e7; border-color:#93b9a5; color:#155b4b; }
 .directory-page .tool-card:hover > svg,.directory-page .article-card:hover > svg { color:#176b50; }
+#latest-articles .article-card img,
 .directory-page .article-card img { mix-blend-mode:normal; filter:none; }
 .directory-page .article-card .byline { color:#536b61; }
 .directory-page .feed:hover { color:#104c3a; }
