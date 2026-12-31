@@ -24,7 +24,7 @@
 <meta name="twitter:image" content="https://pulsagi.com/assets/images/pulsagi-brand-social.png">
 <title>Pulsagi Vault | Affordable Encrypted Password Vault & Secure Notes</title>
 <link rel="stylesheet" href="/assets/site-nav.css?v=20261230b">
-<link rel="stylesheet" href="/vault/landing.css?v=5">
+<link rel="stylesheet" href="/vault/landing.css?v=6">
 <link rel="stylesheet" href="/vault/product-nav.css?v=20261230b">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pulsagi Vault","url":"https://pulsagi.com/vault/","applicationCategory":"SecurityApplication","operatingSystem":"Web browser","description":"Browser-based personal vault for passwords, secure notes and private text records, using AES-256-GCM encryption and Argon2id passphrase protection, with hybrid post-quantum TLS on supported connections. Currently invitation-only beta."}</script>
@@ -46,7 +46,7 @@
     </ul>
     <a class="nav-chat nav-vault" href="https://vault.pulsagi.com/app">Open Vault</a>
   </nav>
-<div class="notice">Invitation-only beta · Paid plans coming soon</div>
+<div class="notice">Invitation-only beta · <a href="#pricing">Preview our plans</a></div>
 <main id="main">
 <section class="hero" id="top">
  <div class="wrap hero-grid">
@@ -54,9 +54,12 @@
   <div class="hero-kicker">Encrypted password vault</div>
   <h1>Your secrets.<em>Your control.</em></h1>
   <p class="lead">Keep your passwords, private notes and sensitive information in one place. Your device locks your secrets before saving them online, and your master passphrase unlocks them.</p>
-  <div class="hero-pricing"><span class="hero-price">$1<small> / month</small></span><span class="price-or">or <span class="lifetime-accent"><strong>$30</strong> once for lifetime access</span></span></div>
-  <div class="cta-row"><a class="btn btn-primary" href="#monthly-option">Start monthly</a><a class="btn btn-outline" href="#lifetime-option">Get lifetime access</a></div>
-  <p class="hero-micro"><span>Invitation-only beta today.</span></p>
+  <div class="hero-pricing">
+   <span class="hero-price">Free <small>for 3 passwords</small></span>
+   <span class="hero-plus">Vault Plus <strong>$1</strong>/month</span>
+  </div>
+  <div class="cta-row"><a class="btn btn-primary" href="#pricing">Compare plans</a><a class="btn btn-outline" href="https://vault.pulsagi.com/app">Open Vault</a></div>
+  <p class="hero-micro"><span>Planned pricing in USD.</span> Vault Plus is coming soon.</p>
  </div>
  <div class="visual" aria-label="Illustrative preview of Pulsagi Vault using sample entries; not a live vault">
   <div class="visual-back" aria-hidden="true"></div>
@@ -127,20 +130,44 @@
   <div class="security-technical"><p>Security is not a guarantee against every threat. Use a trusted, up-to-date device, keep your passphrase private, and save an encrypted backup in a safe place. Vault is in invitation-only beta and has not been independently audited.</p><a class="btn btn-outline" href="/vault/security/">Explore our security design</a></div>
  </div>
 </section>
-<section class="section pricing" id="pricing">
+<section class="section pricing" id="pricing" aria-labelledby="pricing-heading">
  <div class="wrap">
-  <div class="sect-head"><h2>One plan. Your choice of payment.</h2><p>All the same features whether you subscribe or pay once.</p></div>
-  <div class="single-plan">
-   <div class="plan-intro">
-    <h3>Pulsagi Personal</h3><p>One private, encrypted vault for your everyday essentials.</p>
-    <ul><li><span class="check">✓</span>Passwords, secure notes and private text records</li><li><span class="check">✓</span>Access from compatible browsers</li><li><span class="check">✓</span>Local search and strong password generator</li><li><span class="check">✓</span>Encrypted sync and downloadable backups</li><li><span class="check">✓</span>Automatic vault lock</li></ul>
-   </div>
-   <div class="billing-options">
-    <article class="bill-choice" id="monthly-option"><div class="bill-top"><span class="bill-name">Monthly subscription</span><span class="bill-price">$1<small> / mo</small></span></div><p>Planned monthly billing. Cancel future renewal.</p><button class="btn btn-outline" data-plan="Monthly subscription">Choose monthly</button></article>
-    <article class="bill-choice lifetime" id="lifetime-option"><div class="bill-top"><span class="bill-name">Lifetime access</span><span class="bill-price">$30<small> once</small></span></div><p>Planned one-time payment. No recurring subscription fees.</p><button class="btn btn-primary" data-plan="Lifetime access">Pay once</button></article>
-   </div>
+  <div class="sect-head">
+   <h2 id="pricing-heading">Compare Vault plans</h2>
+   <p>Save up to three passwords for free. Choose Plus for unlimited passwords, notes and private records.</p>
   </div>
-  <p class="price-note">Planned USD pricing. Payments and public registration are not yet open. Lifetime access will mean access while the service operates, subject to final terms; it is not unlimited storage. The current beta supports approximately 600 KB of plaintext per vault.</p>
+  <div class="plans">
+   <article class="plan" aria-labelledby="free-plan">
+    <div class="plan-heading">
+     <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="5"/><path d="m11.5 11.5 9-9m-3 3 3 3m-6 0 2 2"/></svg>
+     <h3 id="free-plan">Free</h3>
+    </div>
+    <div class="plan-price">$0 <small>forever</small></div>
+    <a class="btn btn-outline" href="https://vault.pulsagi.com/app">Open beta vault</a>
+    <ul>
+     <li><span class="check" aria-hidden="true">✓</span><strong>Up to 3 passwords</strong></li>
+     <li><span class="check" aria-hidden="true">✓</span>Two-factor authentication</li>
+     <li><span class="check" aria-hidden="true">✓</span>Encrypted backups</li>
+    </ul>
+    <p>Free stores passwords only. Secure notes and other private records are included with Plus.</p>
+   </article>
+   <article class="plan featured" aria-labelledby="plus-plan">
+    <div class="plan-heading">
+     <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3.5 5.5V11c0 5.2 4.1 9.1 8.5 11 4.4-1.9 8.5-5.8 8.5-11V5.5Z"/><path d="M12 8v7m-3.5-3.5h7"/></svg>
+     <h3 id="plus-plan">Vault Plus</h3>
+     <span class="plan-tag" id="plus-status">Coming soon</span>
+    </div>
+    <div class="plan-price">$1 <small>per month</small></div>
+    <button type="button" class="btn btn-light" data-plan="Vault Plus" aria-haspopup="dialog" aria-describedby="plus-status">Upgrade to Plus</button>
+    <ul>
+     <li><span class="check" aria-hidden="true">✓</span><strong>Unlimited passwords</strong></li>
+     <li><span class="check" aria-hidden="true">✓</span>Unlimited secure notes</li>
+     <li><span class="check" aria-hidden="true">✓</span>Unlimited private records</li>
+    </ul>
+    <p>Includes every Vault feature, from two-factor authentication to the password generator.</p>
+   </article>
+  </div>
+  <p class="price-note">Both plans include encryption and automatic locking. Prices shown are planned USD rates for launch.</p>
  </div>
 </section>
 <section class="section faq" id="faq">
@@ -155,16 +182,17 @@
    <details><summary>What is post-quantum protection?</summary><p>Future quantum computers could threaten some methods used to secure internet connections today. Supported browsers can use hybrid post-quantum TLS to help protect the connection to Cloudflare from these future attacks. This is separate from your encrypted records and does not make the entire vault quantum-proof. <a href="/vault/security/">Read the security overview</a>.</p></details>
    <details><summary>Where is my vault data stored?</summary><p>Cloudflare stores your encrypted records and account identifier. Supabase handles your sign-in and session information, not your saved passwords or notes.</p></details>
    <details><summary>Can I use my vault on different devices?</summary><p>Yes. Use a compatible browser, sign in to your authorized Google account and unlock with your master passphrase. There are no native apps or browser extensions in the current beta.</p></details>
+   <details><summary>Will the Free plan limit my current beta vault?</summary><p>No. These plans are a preview. Your beta access and saved records stay the same. The beta supports up to 5,000 records or about 600 KB of text per vault, whichever comes first.</p></details>
    <details><summary>Is Pulsagi Vault available to everyone today?</summary><p>Not yet. The current beta is invitation-only and has not been independently audited. Public access and payments are not yet available.</p></details>
    <details><summary>How can I get support?</summary><p>Email <a href="mailto:support@pulsagi.com">support@pulsagi.com</a> for help with Vault. For privacy requests or security reports, see our <a href="/vault/privacy/#contact">contact information</a>. Never send your master passphrase, passwords or vault records by email.</p></details>
   </div>
  </div>
 </section>
 <section class="privacy" id="privacy"><div class="wrap"><h2>Privacy and analytics</h2><p>The vault encrypts your records in your browser before syncing. Google and Supabase handle sign-in; Cloudflare stores the encrypted vault and account identifier. Your master passphrase is not sent to our servers.</p><p>Optional Google Analytics on selected public pages at pulsagi.com measures visits with your consent. The dedicated Vault application at vault.pulsagi.com, including authentication routes and vault APIs, does not load analytics. If you accept, Google receives standard website usage information (including device/browser and network information). You can decline or change your choice at any time via Analytics preferences. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's privacy policy</a>.</p><p><a class="policy-link" href="/vault/privacy/">Read our Privacy Policy</a> · <a class="policy-link" href="/vault/terms/">Terms of Service</a> · <a class="policy-link" href="/vault/security/">Security</a> · <a class="policy-link" href="mailto:contact@pulsagi.com">Contact us</a></p></div></section>
-<section class="bottom"><div class="wrap bottom-inner"><div><h2>Make room for peace of mind.</h2><p>A simpler way to keep your private information organized.</p></div><a class="btn btn-light" href="#pricing">Choose your payment</a></div></section>
+<section class="bottom"><div class="wrap bottom-inner"><div><h2>Make room for peace of mind.</h2><p>A simpler way to keep your private information organized.</p></div><a class="btn btn-light" href="#pricing">Compare plans</a></div></section>
 </main>
 <footer class="footer"><div class="wrap footer-layout"><nav class="footer-links" aria-label="Legal and security"><a class="footer-privacy" href="/vault/privacy/">Privacy Policy</a><a class="footer-terms" href="/vault/terms/">Terms of Service</a><a href="/vault/security/">Security</a><a href="https://pulsagi.com/trust/">Trust Center</a><a href="mailto:contact@pulsagi.com">Contact</a><a href="/privacy/#analytics-settings">Analytics preferences</a></nav><div class="footer-identity"><a class="logo footer-brand" href="/vault/"><img class="mark" src="/vault/vault-icon.svg?v=2" alt="" aria-hidden="true" width="36" height="36">Pulsagi Vault</a><span class="footer-copyright">© 2026 Pulsagi Vault · Private beta</span></div></div></footer>
-<dialog id="plan-dialog" aria-labelledby="plan-title"><h2 id="plan-title">Paid plans coming soon</h2><p id="plan-detail">Payments are not available yet. If you have an invitation, you can open your existing beta vault.</p><a class="btn btn-primary" href="https://vault.pulsagi.com/app">Open beta vault</a><button class="btn btn-outline" id="close-dialog" type="button">Close</button></dialog>
+<dialog id="plan-dialog" aria-labelledby="plan-title"><h2 id="plan-title">Vault Plus is coming soon</h2><p id="plan-detail">Vault Plus will include unlimited passwords, secure notes and private records for $1 per month. Upgrades aren’t open yet. If you’re invited, you can keep using the beta.</p><a class="btn btn-primary" href="https://vault.pulsagi.com/app">Open beta vault</a><button class="btn btn-outline" id="close-dialog" type="button">Close</button></dialog>
 
 
 </body>
