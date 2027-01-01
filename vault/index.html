@@ -24,11 +24,11 @@
 <meta name="twitter:image" content="https://pulsagi.com/assets/images/pulsagi-brand-social.png">
 <title>Pulsagi Vault | Affordable Encrypted Password Vault & Secure Notes</title>
 <link rel="stylesheet" href="/assets/site-nav.css?v=20261230b">
-<link rel="stylesheet" href="/vault/landing.css?v=7">
+<link rel="stylesheet" href="/vault/landing.css?v=20270101">
 <link rel="stylesheet" href="/vault/product-nav.css?v=20261230b">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pulsagi Vault","url":"https://pulsagi.com/vault/","applicationCategory":"SecurityApplication","operatingSystem":"Web browser","description":"Browser-based personal vault for passwords, secure notes and private text records, using AES-256-GCM encryption and Argon2id passphrase protection, with hybrid post-quantum TLS on supported connections. Currently invitation-only beta."}</script>
-<script src="/vault/landing.js" defer></script>
+<script src="/vault/landing.js?v=20270101" defer></script>
 <script defer src="/assets/site.js"></script>
 <script defer src="/assets/analytics.js" data-analytics="public"></script>
 </head>
@@ -46,59 +46,101 @@
     </ul>
     <a class="nav-chat nav-vault" href="https://vault.pulsagi.com/app">Open Vault</a>
   </nav>
-<div class="notice">Invitation-only beta · <a href="#pricing">See pricing</a></div>
 <main id="main">
 <section class="hero" id="top">
  <div class="wrap hero-grid">
  <div>
-  <div class="hero-kicker">Encrypted password vault</div>
-  <h1>Your secrets.<em>Your control.</em></h1>
-  <p class="lead">Keep your passwords, private notes and sensitive information in one place. Your device locks your secrets before saving them online, and your master passphrase unlocks them.</p>
-  <div class="hero-pricing">
-   <span class="hero-price">$1 <small>per month</small></span>
-   <span class="trial-label">14-day free trial</span>
-  </div>
-  <div class="cta-row"><a class="btn btn-primary" href="#pricing">See what’s included</a><a class="btn btn-outline" href="https://vault.pulsagi.com/app">Open Vault</a></div>
-  <p class="hero-micro"><span>Coming soon.</span> No credit card required for the trial.</p>
+  <div class="hero-kicker">Pulsagi Vault</div>
+  <h1><span>Your passwords and</span> <span>private information.</span> <em>All in one place.</em></h1>
+  <p class="lead">Stop searching through emails, WhatsApp chats and screenshots. Save your logins, insurance IDs and travel details in one searchable, encrypted vault.</p>
+  <div class="cta-row"><button type="button" class="btn btn-primary" data-invite aria-haspopup="dialog">Request early access</button><a class="btn btn-outline" href="#examples">See how it works</a></div>
+  <p class="hero-micro">Private beta <span aria-hidden="true">·</span> <a href="#pricing"><strong>$1/month</strong> at launch</a></p>
  </div>
- <div class="visual" aria-label="Illustrative preview of Pulsagi Vault using sample entries; not a live vault">
+ <div class="visual" role="img" aria-label="Illustrative preview of Pulsagi Vault using sample entries; not a live vault">
   <div class="visual-back" aria-hidden="true"></div>
   <div class="product">
     <div class="product-top"><div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div><div class="address">vault.pulsagi.com</div><div class="demo-label">DEMO DATA</div></div>
     <div class="app">
     <div class="app-side"><div class="app-brand"><img class="mark" src="/vault/vault-icon.svg?v=2" alt="" aria-hidden="true" width="25" height="25"> Pulsagi Vault</div><div class="app-tab active">▦ &nbsp; All records</div><div class="app-tab">● &nbsp; Passwords</div><div class="app-tab">▤ &nbsp; Notes</div><div class="app-tab">◆ &nbsp; Sensitive info</div><div class="side-bottom">Settings<br>Lock vault</div></div>
     <div class="app-body"><div class="app-title">All records <span class="app-add">+ Add record</span></div><div class="search">Search your vault</div>
-      <div class="record"><div class="record-icon">E</div><div class="record-text"><b>Personal email</b><small>Login · hello@example.com</small></div><span class="record-end">••••</span></div>
-      <div class="record"><div class="record-icon note">≡</div><div class="record-text"><b>Travel checklist</b><small>Secure note</small></div><span class="record-end">›</span></div>
-      <div class="record"><div class="record-icon secret">◆</div><div class="record-text"><b>Home Wi-Fi</b><small>Sensitive information</small></div><span class="record-end">›</span></div>
-      <div class="record"><div class="record-icon">W</div><div class="record-text"><b>Work portal</b><small>Login · demo@example.com</small></div><span class="record-end">••••</span></div>
+      <div class="record"><div class="record-icon">E</div><div class="record-text"><b>Electricity account</b><small>Login · hello@example.com</small></div><span class="record-end">••••</span></div>
+      <div class="record"><div class="record-icon note">≡</div><div class="record-text"><b>Frequent flyer number</b><small>Secure note</small></div><span class="record-end">›</span></div>
+      <div class="record"><div class="record-icon secret">◆</div><div class="record-text"><b>Health insurance ID</b><small>Sensitive information</small></div><span class="record-end">›</span></div>
+      <div class="record"><div class="record-icon">W</div><div class="record-text"><b>Guest Wi-Fi</b><small>Network password</small></div><span class="record-end">••••</span></div>
     </div>
     </div>
   </div>
-  <div class="floating"><div class="float-lock" aria-hidden="true">✓</div><div><b>Locked before leaving your device</b><small>Encrypted with AES-256-GCM</small></div></div>
+  <div class="floating"><div class="float-lock" aria-hidden="true">✓</div><div><b>Locked before leaving your device</b><small>Only your master passphrase unlocks it</small></div></div>
  </div>
  </div>
 </section>
 <section class="trust" aria-label="Core product controls"><div class="wrap trust-grid">
  <div class="trust-item"><span class="check" aria-hidden="true">✓</span> Encrypted before leaving your device</div>
- <div class="trust-item"><span class="check" aria-hidden="true">✓</span> Future-ready connections with hybrid post-quantum TLS on supported browsers</div>
- <div class="trust-item"><span class="check" aria-hidden="true">✓</span> Your own encrypted backups</div>
+ <div class="trust-item"><span class="check" aria-hidden="true">✓</span> Locks automatically when idle</div>
+ <div class="trust-item"><span class="check" aria-hidden="true">✓</span> Downloadable encrypted backups</div>
 </div></section>
-<section class="section features" id="features">
- <div class="wrap">
-  <div class="sect-head"><h2>Everything important. In one place.</h2><p>Bring your important information together and find it quickly when you need it.</p></div>
-  <div class="feature-grid">
-   <article class="feature"><div class="f-icon" aria-hidden="true">✦</div><h3>Passwords</h3><p>Store login details, generate strong passwords and search across your saved accounts.</p></article>
-   <article class="feature"><div class="f-icon" aria-hidden="true">≡</div><h3>Secure notes</h3><p>Keep personal notes and important details in one encrypted, searchable space.</p></article>
-   <article class="feature"><div class="f-icon" aria-hidden="true">◇</div><h3>Sensitive information</h3><p>Organize private text records separately from ordinary notes and website logins.</p></article>
-  </div>
- </div>
-</section>
+<section id="examples"><div class="wrap">
+<h2>Where did I <span>save that?</span></h2><p class="intro-line">Was it in Gmail, a WhatsApp chat, Notes or a screenshot?</p><div class="example-buttons" role="group" aria-label="Choose an everyday example">
+  <button type="button" aria-pressed="true" aria-controls="situation" data-example="0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12a6.3 6.3 0 1 1 3 3L10 18H7V21H2V17ZM17 7h.02" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Passwords</button>
+  <button type="button" aria-pressed="false" aria-controls="situation" data-example="1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L21 5V11Q21 18 12 22Q3 18 3 11V5ZM8 12L11 15L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Insurance</button>
+  <button type="button" aria-pressed="false" aria-controls="situation" data-example="2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3Q19 1 16 4L12 8L4 6L2 8L9 12L5.5 16.5L2.5 16L1.5 17L5 19L7 22.5L8 21.5L7.5 18.5L12 15L16 22L18 20L16 12L20 8Q23 5 21 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Travel</button>
+  <button type="button" aria-pressed="false" aria-controls="situation" data-example="3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8Q12 -1 22 8M5 12Q12 5.5 19 12M8.5 16Q12 13 15.5 16M11.5 20h1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Personal</button></div>
+<div id="situation" aria-live="polite" aria-atomic="true">
+ <p class="situation-text"><span class="variant" data-for="0" aria-hidden="false">The electricity bill is due. Which password did you use?</span><span class="variant" data-for="1" aria-hidden="true">You’re at the doctor’s office. What’s your insurance member ID?</span><span class="variant" data-for="2" aria-hidden="true">You’re checking in for a family trip. What’s your frequent flyer number?</span><span class="variant" data-for="3" aria-hidden="true">Friends are visiting. What’s the guest Wi-Fi password?</span></p>
+ <div class="artwork">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 75" class="quick-apps" role="img" aria-label="Gmail, WhatsApp, Notes, Gallery"><defs><filter id="app0" x="-40%" y="-50%" width="180%" height="230%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter></defs><g transform="translate(49 0) scale(1) rotate(0)"><g opacity="0.09" filter="url(#app0)"><rect x="-22" y="4" width="44" height="44" rx="13" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="-23" y="0" width="46" height="46" rx="13" fill="white" stroke="#deeadf" stroke-width="1"/><g transform="translate(-15 8) scale(0.83) rotate(0)"><path fill="#4285f4" d="M2 9v19q0 2 2 2h5V14z"/><path fill="#34a853" d="M34 9v19q0 2-2 2h-5V14z"/><path fill="#ea4335" d="M9 7l9 7 9-7 1 8-10 7-10-7z"/><path fill="#c5221f" d="M2 11V8q0-6 5-3l2 2v9z"/><path fill="#fbbc04" d="M34 11V8q0-6-5-3l-2 2v9z"/></g><text x="0" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#47645d" font-size="14">Gmail</text></g><g transform="translate(143 0) scale(1) rotate(0)"><g opacity="0.09" filter="url(#app0)"><rect x="-22" y="4" width="44" height="44" rx="13" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="-23" y="0" width="46" height="46" rx="13" fill="white" stroke="#deeadf" stroke-width="1"/><g transform="translate(-15 8) scale(0.83) rotate(0)"><path fill="#20be61" d="M2 34L4.3 26A16 16 0 1 1 10 31.6Z"/><path d="M11 9q-5 4 1 12t13 6q4-3 1-5l-4-2q-1-1-3 2-5-2-6-6 3-2 2-3l-2-4Z" fill="white"/></g><text x="0" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#47645d" font-size="14">WhatsApp</text></g><g transform="translate(237 0) scale(1) rotate(0)"><g opacity="0.09" filter="url(#app0)"><rect x="-22" y="4" width="44" height="44" rx="13" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="-23" y="0" width="46" height="46" rx="13" fill="white" stroke="#deeadf" stroke-width="1"/><g transform="translate(-15 8) scale(0.83) rotate(0)"><rect x="2" y="2" width="32" height="32" rx="6" fill="#fffefa" stroke="#e0dfd0" stroke-width="1"/><path fill="#ffca32" d="M2 12V8Q2 2 8 2H28Q34 2 34 8V12Z"/><path d="M6 17h24M6 22h24M6 27h19" fill="none" stroke="#bdbbab" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g><text x="0" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#47645d" font-size="14">Notes</text></g><g transform="translate(331 0) scale(1) rotate(0)"><g opacity="0.09" filter="url(#app0)"><rect x="-22" y="4" width="44" height="44" rx="13" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="-23" y="0" width="46" height="46" rx="13" fill="white" stroke="#deeadf" stroke-width="1"/><g transform="translate(-15 8) scale(0.83) rotate(0)"><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(0 18 18)" fill="#ffb300" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(45 18 18)" fill="#92c823" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(90 18 18)" fill="#31bf76" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(135 18 18)" fill="#28afd4" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(180 18 18)" fill="#615ce8" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(225 18 18)" fill="#bc4dc2" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(270 18 18)" fill="#ff3f58" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(315 18 18)" fill="#ff7b14" opacity=".85"/><circle cx="18" cy="18" r="3.8" fill="white"/></g><text x="0" y="66" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#47645d" font-size="14">Gallery</text></g></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 350" role="img" aria-label="Was it in Gmail, WhatsApp, Notes or a screenshot in your gallery?" class="then"><defs><filter id="soft0" x="-40%" y="-50%" width="180%" height="230%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter></defs><g stroke="#89b79e" fill="none" stroke-dasharray="5 7" stroke-width="2.2" stroke-linecap="round"><path d="M60 37Q497 -8 439 94C400 164 316 187 250 194S-22 214 27 288Q64 342 162 302"/></g><g transform="translate(24 32) scale(1) rotate(-4)"><g opacity="0.105" filter="url(#soft0)"><rect x="1" y="7" width="354" height="70" rx="15" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="0" y="0" width="356" height="72" rx="15" fill="white" stroke="#dbe6df" stroke-width="1"/><g transform="translate(17 18) scale(1) rotate(0)"><path fill="#4285f4" d="M2 9v19q0 2 2 2h5V14z"/><path fill="#34a853" d="M34 9v19q0 2-2 2h-5V14z"/><path fill="#ea4335" d="M9 7l9 7 9-7 1 8-10 7-10-7z"/><path fill="#c5221f" d="M2 11V8q0-6 5-3l2 2v9z"/><path fill="#fbbc04" d="M34 11V8q0-6-5-3l-2 2v9z"/></g><text x="68" y="29" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#142e2a" font-size="18">Gmail</text>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Another password reset</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Plan renewal email</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Flight confirmation</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Router setup email</text></g></g><g transform="translate(95 89) scale(1) rotate(3)"><g opacity="0.105" filter="url(#soft0)"><rect x="1" y="7" width="354" height="70" rx="15" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="0" y="0" width="356" height="72" rx="15" fill="white" stroke="#dbe6df" stroke-width="1"/><g transform="translate(17 18) scale(1) rotate(0)"><path fill="#20be61" d="M2 34L4.3 26A16 16 0 1 1 10 31.6Z"/><path d="M11 9q-5 4 1 12t13 6q4-3 1-5l-4-2q-1-1-3 2-5-2-6-6 3-2 2-3l-2-4Z" fill="white"/></g><text x="68" y="29" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#142e2a" font-size="18">WhatsApp</text>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">“Did we change it again?”</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">“Can you send my card?”</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">“I sent it in this chat…”</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">“Is it still the same?”</text></g></g><g transform="translate(34 183) scale(1) rotate(-3)"><g opacity="0.105" filter="url(#soft0)"><rect x="1" y="7" width="354" height="70" rx="15" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="0" y="0" width="356" height="72" rx="15" fill="white" stroke="#dbe6df" stroke-width="1"/><g transform="translate(17 18) scale(1) rotate(0)"><rect x="2" y="2" width="32" height="32" rx="6" fill="#fffefa" stroke="#e0dfd0" stroke-width="1"/><path fill="#ffca32" d="M2 12V8Q2 2 8 2H28Q34 2 34 8V12Z"/><path d="M6 17h24M6 22h24M6 27h19" fill="none" stroke="#bdbbab" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g><text x="68" y="29" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#142e2a" font-size="18">Notes</text>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Three old passwords</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Doctor’s phone number</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Packing list and seats</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Old network name</text></g></g><g transform="translate(84 247) scale(1) rotate(2)"><g opacity="0.105" filter="url(#soft0)"><rect x="1" y="7" width="354" height="70" rx="15" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="0" y="0" width="356" height="72" rx="15" fill="white" stroke="#dbe6df" stroke-width="1"/><g transform="translate(17 18) scale(1) rotate(0)"><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(0 18 18)" fill="#ffb300" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(45 18 18)" fill="#92c823" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(90 18 18)" fill="#31bf76" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(135 18 18)" fill="#28afd4" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(180 18 18)" fill="#615ce8" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(225 18 18)" fill="#bc4dc2" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(270 18 18)" fill="#ff3f58" opacity=".85"/><rect x="13" y="1" width="10" height="17" rx="5" transform="rotate(315 18 18)" fill="#ff7b14" opacity=".85"/><circle cx="18" cy="18" r="3.8" fill="white"/></g><text x="68" y="29" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0" fill="#142e2a" font-size="18">Gallery</text>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">A screenshot from July</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Last year’s card</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Hundreds of screenshots</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="68" y="52" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="17">Photo of the router</text></g></g><path d="M409 48l12 -13m-2 29 20 -5m-44 -18 2 -16M58 286l-14 -1m16 12-10 8" fill="none" stroke="#38a274" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 62" class="link-doodle" aria-hidden="true"><g stroke="#529a76" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="4 7"><path d="M6 39Q89 -7 82 34C75 65 28 30 63 21Q84 14 122 34"/></g><path d="M111 20L125 35L105 39" fill="none" stroke="#529a76" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 350" role="img" aria-label="Pulsagi Vault sample result for electricity. Electricity account, Login password, •••• •••• ••••." class="now"><defs><filter id="glow0" x="-40%" y="-50%" width="180%" height="230%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="14"/></filter></defs><g opacity="0.2" filter="url(#glow0)"><rect x="34" y="38" width="418" height="281" rx="24" fill="#134b38" stroke="none" stroke-width="1"/></g><rect x="24" y="18" width="438" height="294" rx="23" fill="#114d40" stroke="none" stroke-width="1"/><g transform="translate(46 35) scale(0.57) rotate(0)">
+  <rect width="64" height="64" rx="15" fill="#145442"/>
+  <path d="M19 12h15c11 0 18 7.2 18 17.7C52 40.1 44.8 47 34 47h-5v6H19a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z" fill="#d1f7de"/>
+  <path d="M34 21.5a6.5 6.5 0 0 0-2.9 12.3l-2.2 7h10.2l-2.2-7A6.5 6.5 0 0 0 34 21.5Z" fill="#145442"/>
+</g><text x="92" y="61" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="-0.7" fill="white" font-size="22">Pulsagi Vault</text><text x="436" y="59" text-anchor="end" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#c1e9d5" font-size="14">Sample data</text><rect x="46" y="88" width="394" height="46" rx="12" fill="#ffffff" stroke="none" stroke-width="1"/><circle cx="70" cy="110" r="7" fill="none" stroke="#487466" stroke-width="2"/><path d="M75 115l6 6" fill="none" stroke="#487466" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="93" y="117" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#142e2a" font-size="17">electricity</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="93" y="117" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#142e2a" font-size="17">insurance</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="93" y="117" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#142e2a" font-size="17">frequent flyer</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="93" y="117" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#142e2a" font-size="17">guest</text></g><rect x="46" y="148" width="394" height="142" rx="15" fill="#f2fcf5" stroke="none" stroke-width="1"/><rect x="65" y="167" width="42" height="42" rx="12" fill="#cff2dd" stroke="none" stroke-width="1"/>
+  <g class="variant" data-for="0" aria-hidden="false"><g transform="translate(74 176) scale(1) rotate(0)"><path d="M10 12a6.3 6.3 0 1 1 3 3L10 18H7V21H2V17ZM17 7h.02" fill="none" stroke="#17634e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="variant" data-for="1" aria-hidden="true"><g transform="translate(74 176) scale(1) rotate(0)"><path d="M12 2L21 5V11Q21 18 12 22Q3 18 3 11V5ZM8 12L11 15L16 9" fill="none" stroke="#17634e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="variant" data-for="2" aria-hidden="true"><g transform="translate(74 176) scale(1) rotate(0)"><path d="M21 3Q19 1 16 4L12 8L4 6L2 8L9 12L5.5 16.5L2.5 16L1.5 17L5 19L7 22.5L8 21.5L7.5 18.5L12 15L16 22L18 20L16 12L20 8Q23 5 21 3Z" fill="none" stroke="#17634e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="variant" data-for="3" aria-hidden="true"><g transform="translate(74 176) scale(1) rotate(0)"><path d="M2 8Q12 -1 22 8M5 12Q12 5.5 19 12M8.5 16Q12 13 15.5 16M11.5 20h1" fill="none" stroke="#17634e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="121" y="183" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="-0.4" fill="#142e2a" font-size="19">Electricity account</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="121" y="183" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="-0.4" fill="#142e2a" font-size="19">Health insurance</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="121" y="183" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="-0.4" fill="#142e2a" font-size="19">Frequent flyer number</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="121" y="183" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="-0.4" fill="#142e2a" font-size="19">Guest Wi-Fi</text></g>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="121" y="205" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="15">Login password</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="121" y="205" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="15">Member ID</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="121" y="205" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="15">Skyway Rewards</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="121" y="205" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="400" letter-spacing="0" fill="#47645d" font-size="15">Network password</text></g><path d="M66 224H420" fill="none" stroke="#d4e9dc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="variant" data-for="0" aria-hidden="false"><text x="67" y="266" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0.75" fill="#154d3d" font-size="25">•••• •••• ••••</text></g>
+  <g class="variant" data-for="1" aria-hidden="true"><text x="67" y="266" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0.75" fill="#154d3d" font-size="25">HLT 735 291 64</text></g>
+  <g class="variant" data-for="2" aria-hidden="true"><text x="67" y="266" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0.75" fill="#154d3d" font-size="25">SW 482 916 305</text></g>
+  <g class="variant" data-for="3" aria-hidden="true"><text x="67" y="266" text-anchor="start" font-family="DM Sans,sans-serif" font-weight="700" letter-spacing="0.75" fill="#154d3d" font-size="25">•••• •••• ••••</text></g><circle cx="398" cy="255" r="14" fill="#d2f4df"/><path d="M392 255l4 4 8-9" fill="none" stroke="#17634e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <p class="resolution" aria-live="polite" aria-atomic="true"><span class="variant" data-for="0" aria-hidden="false">Save your login once. Next month, search Vault for “electricity.”</span><span class="variant" data-for="1" aria-hidden="true">Save your member ID once. At the front desk, search Vault for “insurance.”</span><span class="variant" data-for="2" aria-hidden="true">Save your number in Vault. Search for “frequent flyer” at check-in.</span><span class="variant" data-for="3" aria-hidden="true">Save your Wi-Fi password once. When friends visit, search Vault for “guest.”</span></p>
+</div>
+<ul id="features" class="items" aria-label="What you can save"><li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12a6.3 6.3 0 1 1 3 3L10 18H7V21H2V17ZM17 7h.02" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Passwords</h3><p>Generate and save passwords.</p></div></li><li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v10l-6 6H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM15 21v-6h6M7 8h10M7 12h6" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Secure notes</h3><p>Keep important notes in one place.</p></div></li><li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM14 10h5M14 14h4M6 16q2.5-4 5 0M8.5 8a2 2 0 1 0 .01 0Z" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Personal details</h3><p>Save policy and membership IDs.</p></div></li></ul></div></section>
 <section class="section security" id="security">
  <div class="wrap">
-  <div class="sect-head security-intro"><h2>Think of it as your personal digital locker.</h2><p>Your Google account verifies who you are. A separate master passphrase unlocks your private information. Pulsagi is designed so that even our servers do not receive your readable vault records or master passphrase.</p></div>
+  <div class="sect-head security-intro"><h2>Your personal digital locker.</h2><p>Sign in with Google. Unlock your saved information with a separate master passphrase. Your browser encrypts each entry before it leaves your device.</p></div>
   <figure class="encryption-example" id="how-encryption-works" aria-labelledby="encryption-title">
-   <figcaption><h3 id="encryption-title">Your data. Protected by design.</h3></figcaption>
+   <figcaption><h3 id="encryption-title">What happens when you save a note?</h3></figcaption>
    <div class="encryption-comparison">
     <div class="comparison-card">
      <span class="comparison-icon phone-icon" aria-hidden="true"></span>
@@ -112,34 +154,32 @@
     </div>
    </div>
    <div class="comparison-takeaway">
-    <p class="comparison-lockline"><span class="comparison-lock" aria-hidden="true"></span>Encrypted before leaving your device.</p>
+    <p class="comparison-lockline"><span class="comparison-lock" aria-hidden="true"></span>Your note is readable only after you unlock your vault.</p>
     <p class="comparison-caption">Your master passphrase is never sent to our servers. Example data shown.</p>
    </div>
   </figure>
   <div class="security-benefits" aria-labelledby="benefits-title">
-   <h3 id="benefits-title">Built to protect what matters most.</h3>
-   <div class="benefit-grid">
-    <article class="security-benefit"><h4>Your private information stays private</h4><p>Records are encrypted before they leave your device, including passwords and notes.</p><small>AES-256-GCM encryption</small></article>
-    <article class="security-benefit"><h4>Harder for attackers to guess your passphrase</h4><p>Modern protection makes repeated guesses more expensive, even for attackers using powerful computers. Choose a long, unique passphrase.</p><small>Argon2id passphrase protection</small></article>
-    <article class="security-benefit"><h4>Separate sign-in and vault access</h4><p>Google sign-in alone cannot read your records. Use your master passphrase to unlock them. Optional authenticator codes add account protection.</p><small>Separate authentication and encryption</small></article>
-    <article class="security-benefit"><h4>Preparing for future quantum threats</h4><p>Compatible browsers can use additional protection for the connection to Cloudflare against future quantum attacks. Your records are separately encrypted on your device.</p><small>Hybrid post-quantum TLS on supported connections</small></article>
-    <article class="security-benefit"><h4>Locks when you're away</h4><p>Your vault locks after three minutes of inactivity or when you leave the tab.</p><small>Automatic locking</small></article>
-    <article class="security-benefit"><h4>Keep your own backup</h4><p>Download an encrypted backup and our offline reader. Open the backup with the matching master passphrase without relying on our website.</p><small>Encrypted backups and offline recovery</small></article>
-   </div>
-  </div>
-  <div class="security-technical"><p>Security is not a guarantee against every threat. Use a trusted, up-to-date device, keep your passphrase private, and save an encrypted backup in a safe place. Vault is in invitation-only beta and has not been independently audited.</p><a class="btn btn-outline" href="/vault/security/">Explore our security design</a></div>
+<h3 id="benefits-title">You control access.</h3><div class="benefit-grid">
+
+  <article class="security-benefit"><h4>Extra sign-in protection</h4><p>Add a code from an authenticator app as an extra check when you sign in.</p></article>
+
+  <article class="security-benefit"><h4>Automatic locking</h4><p>Your vault locks when you leave the tab or after three minutes of inactivity.</p></article>
+
+  <article class="security-benefit"><h4>Your own backup</h4><p>Download an encrypted backup and the offline reader. Use your passphrase to open that copy even if Pulsagi is unavailable.</p></article>
+</div></div>
+<div class="security-technical"><p>Vault is in private beta and hasn’t been independently audited. Keep your passphrase safe. Pulsagi can’t reset it for you.</p><a class="btn btn-outline" href="/vault/security/">How Vault protects your information</a></div>
  </div>
 </section>
 <section class="section pricing" id="pricing" aria-labelledby="pricing-heading">
  <div class="wrap">
-  <div class="sect-head"><h2 id="pricing-heading">One plan. Every feature.</h2></div>
+  <div class="sect-head"><h2 id="pricing-heading">One plan at launch.</h2></div>
   <div class="vault-offer">
    <div class="offer-details">
     <div class="offer-brand"><img src="/vault/vault-icon.svg?v=2" width="32" height="32" alt="">Pulsagi Vault</div>
     <p class="offer-price">$1 <span>USD per month</span></p>
     <p class="offer-trial"><strong>14-day free trial</strong><br>No credit card required.</p>
-    <button class="btn btn-light" type="button" data-plan="14-day free trial" aria-haspopup="dialog" aria-describedby="trial-status">How the trial works</button>
-    <p id="trial-status">Coming soon · Currently invite-only</p>
+    <button class="btn btn-light" type="button" data-invite aria-haspopup="dialog" aria-describedby="trial-status">Request early access</button>
+    <p id="trial-status">By invitation only</p>
    </div>
    <div class="offer-features">
     <h3>What’s included</h3>
@@ -154,14 +194,16 @@
     </ul>
    </div>
   </div>
-  <p class="price-note">Planned pricing and features for launch. Trials and payments haven’t opened yet.</p>
+  <p class="price-note">Pricing and features shown are planned for launch. Trials and payments haven’t started.</p>
  </div>
 </section>
 <section class="section faq" id="faq">
  <div class="wrap faq-grid">
-  <div><h2>Good questions deserve clear answers.</h2><p>Know what you can expect before putting your information into a vault.</p></div>
+  <div><h2>Before you start</h2><p>How to get access, what you can store and how to keep your information safe.</p></div>
   <div class="accordion">
-   <details open><summary>Can Pulsagi see my passwords?</summary><p>Our servers store encrypted vault records. Your browser makes them readable when you unlock the vault, and does not send your master passphrase to our servers. Use a trusted device and keep your browser up to date.</p></details>
+   <details open><summary>How do I get access?</summary><p>Choose <strong>Request early access</strong> to prepare an email to the Pulsagi team. If you already have an invitation, select <a href="https://vault.pulsagi.com/app">Open Vault</a> and sign in with your invited Google account.</p></details>
+   <details><summary>Does Vault search my email, chats or photos?</summary><p>No. Vault searches only the text you choose to save. You can type or paste details such as an insurance ID or a frequent flyer number. The beta doesn’t support uploading screenshots or documents.</p></details>
+   <details><summary>Can Pulsagi see my passwords?</summary><p>Our servers store encrypted vault records. Your browser makes them readable when you unlock the vault, and does not send your master passphrase to our servers. Use a trusted device and keep your browser up to date.</p></details>
    <details><summary>What if Pulsagi gets hacked?</summary><p>If someone steals the vault database, they would obtain encrypted records and account metadata, not readable passwords and notes. A long, unique master passphrase makes guessing it harder. Encryption reduces risk but cannot protect against every attack, including a compromised device or a malicious application update.</p></details>
    <details><summary>What if someone accesses my Google account?</summary><p>Google account access alone does not decrypt your vault. Your separate master passphrase still unlocks your records. Protect your Google account with two-step verification and consider enabling the optional authenticator in Vault.</p></details>
    <details><summary>What happens if I forget my master passphrase?</summary><p>There is no master passphrase reset or decryption service, and Google sign-in cannot recover your existing records. Keep a long, unique passphrase and an encrypted backup securely and separately.</p></details>
@@ -176,11 +218,21 @@
  </div>
 </section>
 <section class="privacy" id="privacy"><div class="wrap"><h2>Privacy and analytics</h2><p>The vault encrypts your records in your browser before syncing. Google and Supabase handle sign-in; Cloudflare stores the encrypted vault and account identifier. Your master passphrase is not sent to our servers.</p><p>Optional Google Analytics on selected public pages at pulsagi.com measures visits with your consent. The dedicated Vault application at vault.pulsagi.com, including authentication routes and vault APIs, does not load analytics. If you accept, Google receives standard website usage information (including device/browser and network information). You can decline or change your choice at any time via Analytics preferences. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's privacy policy</a>.</p><p><a class="policy-link" href="/vault/privacy/">Read our Privacy Policy</a> · <a class="policy-link" href="/vault/terms/">Terms of Service</a> · <a class="policy-link" href="/vault/security/">Security</a> · <a class="policy-link" href="mailto:contact@pulsagi.com">Contact us</a></p></div></section>
-<section class="bottom"><div class="wrap bottom-inner"><div><h2>Make room for peace of mind.</h2><p>A simpler way to keep your private information organized.</p></div><a class="btn btn-light" href="#pricing">See pricing</a></div></section>
+<section class="bottom"><div class="wrap bottom-inner"><div><h2>Try Pulsagi Vault.</h2><p>Request an invitation to the private beta.</p></div><button type="button" class="btn btn-light" data-invite aria-haspopup="dialog">Request early access</button></div></section>
 </main>
-<footer class="footer"><div class="wrap footer-layout"><nav class="footer-links" aria-label="Legal and security"><a class="footer-privacy" href="/vault/privacy/">Privacy Policy</a><a class="footer-terms" href="/vault/terms/">Terms of Service</a><a href="/vault/security/">Security</a><a href="https://pulsagi.com/trust/">Trust Center</a><a href="mailto:contact@pulsagi.com">Contact</a><a href="/privacy/#analytics-settings">Analytics preferences</a></nav><div class="footer-identity"><a class="logo footer-brand" href="/vault/"><img class="mark" src="/vault/vault-icon.svg?v=2" alt="" aria-hidden="true" width="36" height="36">Pulsagi Vault</a><span class="footer-copyright">© 2026 Pulsagi Vault · Private beta</span></div></div></footer>
-<dialog id="plan-dialog" aria-labelledby="plan-title"><h2 id="plan-title">14-day free trial — coming soon</h2><p id="plan-detail">When the trial opens, you’ll be able to try every Vault feature for 14 days without a credit card. After that, you can choose to subscribe for $1 USD per month. There’s no automatic charge.</p><a class="btn btn-primary" href="https://vault.pulsagi.com/app">Open beta vault</a><button class="btn btn-outline" id="close-dialog" type="button">Close</button></dialog>
-
-
+<footer class="footer"><div class="wrap footer-layout"><nav class="footer-links" aria-label="Legal and security"><a class="footer-privacy" href="/vault/privacy/">Privacy Policy</a><a class="footer-terms" href="/vault/terms/">Terms of Service</a><a href="/vault/security/">Security</a><a href="https://pulsagi.com/trust/">Trust Center</a><a href="mailto:contact@pulsagi.com">Contact</a><a href="/privacy/#analytics-settings">Analytics preferences</a></nav><div class="footer-identity"><a class="logo footer-brand" href="/vault/"><img class="mark" src="/vault/vault-icon.svg?v=2" alt="" aria-hidden="true" width="36" height="36">Pulsagi Vault</a><span class="footer-copyright">© 2027 Pulsagi Vault · Private beta</span></div></div></footer>
+<dialog aria-labelledby="invite-heading" aria-describedby="invite-description">
+<div class="invite-top"><div class="identity"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+  <rect width="64" height="64" rx="15" fill="#155b4b"/>
+  <path d="M19 12h15c11 0 18 7.2 18 17.7C52 40.1 44.8 47 34 47h-5v6H19a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z" fill="#c7f6dc"/>
+  <path d="M34 21.5a6.5 6.5 0 0 0-2.9 12.3l-2.2 7h10.2l-2.2-7A6.5 6.5 0 0 0 34 21.5Z" fill="#155b4b"/>
+</svg>Pulsagi Vault</div><button class="close" aria-label="Close invitation" type="button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<div class="invite-body"><h2 id="invite-heading">Request a beta invite</h2>
+<p id="invite-description">Send your request from the Google account you’ll use for Vault. You can review the email before sending it.</p>
+<a class="action" href="mailto:support@pulsagi.com?subject=Pulsagi%20Vault%20beta%20request&amp;body=Hi%20Pulsagi%20team%2C%0A%0AI%27d%20like%20to%20request%20access%20to%20the%20Pulsagi%20Vault%20private%20beta%20with%20this%20email%20address.%0A%0AThank%20you."><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2ZM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>Open email draft</a>
+<div class="address-row"><div><p>Or email us directly</p><a id="address" href="mailto:support@pulsagi.com">support@pulsagi.com</a></div>
+<button class="copy-address" aria-label="Copy support email address" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg><span>Copy</span></button></div>
+<p role="status" id="copy-status"></p>
+<p class="invite-note">Never email passwords or private records.</p></div></dialog>
 </body>
 </html>
