@@ -1,6 +1,6 @@
 # Pulsagi Vault — technical security whitepaper
 
-Version 1.5 · December 30, 2026 · Invitation-only beta
+Version 1.6 · January 1, 2027 · Invitation-only beta
 Canonical security overview: https://pulsagi.com/vault/security/
 
 This document describes the implemented v2 architecture, not a certification or
@@ -16,19 +16,34 @@ New online vaults use only version 2: Argon2id v19 (64 MiB, three passes, four l
 
 ## Architecture and data flow
 
-The browser is the encryption boundary. Google OAuth and Supabase Auth establish
+The browser is the encryption boundary. Supabase Auth uses Google OAuth or an email code to establish
 an account identity, while a separate master passphrase derives a wrapping key locally
 that unlocks the random data encryption key. The Cloudflare Worker validates the access token with Supabase, checks
 beta eligibility, and uses the authenticated UUID as the D1 owner key. The
 browser sends encrypted envelopes and expected revisions over HTTPS.
 
 Cloudflare D1 holds one encrypted envelope per account, with owner and revision.
-Supabase and Google process account identity, confirmed email, profile and
+Supabase and, for Google sign-in, Google process identity, email, profile and
 authentication metadata as appropriate. The Worker sets host-only Secure,
 HttpOnly, SameSite=Lax cookies. OAuth uses a temporary 10-minute PKCE verifier
 cookie and S256; the access cookie expires no later than one hour. Refresh tokens
 are not persisted by the vault app. Sign-out clears the local cookie and attempts
 upstream session revocation.
+
+### Email sign-in
+
+The Worker checks eligibility before requesting a code. Supabase generates and
+verifies it. Zoho CPaaS processes the recipient, message and
+delivery metadata. The Worker applies network limits and uses an atomic D1
+counter per hashed address with a random challenge ID, timestamp and state.
+It enforces a 60-second resend interval, five attempts per challenge and a
+five-minute expiry. Daily cleanup removes expired challenge rows. Codes stay
+out of D1. Supabase rate limits also apply independently.
+
+The Worker validates the returned session and confirmed address before issuing
+a cookie. Only the authenticated UUID selects a vault. Email access alone may
+allow account sign-in, so protect the inbox and enable an authenticator.
+Signing in again cannot recover the master passphrase.
 
 ### Optional authenticator-based two-factor authentication
 
